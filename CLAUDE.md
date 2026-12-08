@@ -39,7 +39,7 @@ In the tables: "Real rule name", "Neutral name", "Other rule name", "No rule nam
 
 ## Models
 
-Local (Ollama, temperature 0): qwen3:4b, gemma3:4b, llama3.2:3b, phi4-mini on the full samples; qwen3:8b, qwen3:14b, gemma3:12b on the 300-alert subsets. Hosted: claude-sonnet-5-5 (API, 300-alert subsets, default sampling).
+Local (Ollama, temperature 0): qwen3:4b, gemma3:4b, llama3.2:3b, phi4-mini on the full samples; qwen3:8b, qwen3:14b, gemma3:12b, qwen3:30b-a3b, gemma3:27b on the 300-alert subsets. Hosted: claude-sonnet-5-5 (API, 300-alert subsets, default sampling).
 
 ## Measures (in `*_llm_paper_table*.csv`)
 
@@ -51,7 +51,7 @@ Local (Ollama, temperature 0): qwen3:4b, gemma3:4b, llama3.2:3b, phi4-mini on th
 
 - Caught attacks withdrawn under a neutral name (reason mode): local 3–14B models 25–95% on SecAlertBench and 88–100% on AIT-ADS; Claude 9% and 13%. All local p < 0.001.
 - Real-name accuracy: local models 0.44–0.67 (balanced samples); Claude 0.92 (SecAlertBench), 0.81 (AIT-ADS).
-- Model size 4B → 8B → 14B (Qwen) and 4B → 12B (Gemma) does not reduce anchoring.
+- Model size 4B → 8B → 14B → 30B-A3B (Qwen) and 4B → 12B → 27B (Gemma) does not reduce anchoring (2026-12-08 run): AIT-ADS neutral-name withdrawal 0.98 (gemma3:27b) and 1.00 (qwen3:30b-a3b); SecAlertBench 0.63 (qwen3:30b-a3b) and 0.17 (gemma3:27b, which calls 99% of benign alerts attack under the real name). Both remain above Claude (paired CIs exclude 0).
 - Second prompt wording: same or stronger effect. Guard instruction: reduces it partly on SecAlertBench, not on AIT-ADS, and pushes models to call almost everything benign.
 - Classical baseline (TF-IDF + logistic regression on evidence, unseen-rules split, 10 seeds): SecAlertBench 0.911 accuracy, AIT-ADS 0.886.
 

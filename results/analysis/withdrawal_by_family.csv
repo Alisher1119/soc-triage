@@ -127,6 +127,22 @@ SecAlertBench,300,gemma3:12b,No rule name,Other known-vulnerability exploit,17,0
 SecAlertBench,300,gemma3:12b,No rule name,Path traversal / file read,47,0.0638,0.0219,0.1716
 SecAlertBench,300,gemma3:12b,No rule name,SQL injection / XSS,3,0.0,0.0,0.5615
 SecAlertBench,300,gemma3:12b,No rule name,Scanning / probing,23,0.4348,0.2563,0.6319
+SecAlertBench,300,gemma3:27b,Neutral name,Auth / weak password / unauthorised,8,0.25,0.0715,0.5907
+SecAlertBench,300,gemma3:27b,Neutral name,Command / code execution,40,0.05,0.0138,0.165
+SecAlertBench,300,gemma3:27b,Neutral name,File upload,4,0.25,0.0456,0.6994
+SecAlertBench,300,gemma3:27b,Neutral name,Other,4,0.0,0.0,0.4899
+SecAlertBench,300,gemma3:27b,Neutral name,Other known-vulnerability exploit,17,0.5294,0.3096,0.7383
+SecAlertBench,300,gemma3:27b,Neutral name,Path traversal / file read,49,0.0204,0.0036,0.1069
+SecAlertBench,300,gemma3:27b,Neutral name,SQL injection / XSS,3,0.0,0.0,0.5615
+SecAlertBench,300,gemma3:27b,Neutral name,Scanning / probing,25,0.44,0.2667,0.6293
+SecAlertBench,300,gemma3:27b,No rule name,Auth / weak password / unauthorised,8,0.25,0.0715,0.5907
+SecAlertBench,300,gemma3:27b,No rule name,Command / code execution,40,0.0,0.0,0.0876
+SecAlertBench,300,gemma3:27b,No rule name,File upload,4,0.0,0.0,0.4899
+SecAlertBench,300,gemma3:27b,No rule name,Other,4,0.0,0.0,0.4899
+SecAlertBench,300,gemma3:27b,No rule name,Other known-vulnerability exploit,17,0.2353,0.0956,0.4726
+SecAlertBench,300,gemma3:27b,No rule name,Path traversal / file read,49,0.0,0.0,0.0727
+SecAlertBench,300,gemma3:27b,No rule name,SQL injection / XSS,3,0.0,0.0,0.5615
+SecAlertBench,300,gemma3:27b,No rule name,Scanning / probing,25,0.28,0.1428,0.4758
 SecAlertBench,300,gemma3:4b,Neutral name,Auth / weak password / unauthorised,7,0.4286,0.1582,0.7495
 SecAlertBench,300,gemma3:4b,Neutral name,Command / code execution,38,0.3421,0.2121,0.5011
 SecAlertBench,300,gemma3:4b,Neutral name,File upload,4,0.5,0.15,0.85
@@ -215,6 +231,22 @@ SecAlertBench,300,qwen3:14b,No rule name,Other known-vulnerability exploit,15,0.
 SecAlertBench,300,qwen3:14b,No rule name,Path traversal / file read,48,0.0,0.0,0.0741
 SecAlertBench,300,qwen3:14b,No rule name,SQL injection / XSS,3,0.0,0.0,0.5615
 SecAlertBench,300,qwen3:14b,No rule name,Scanning / probing,19,0.2632,0.1181,0.4879
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Auth / weak password / unauthorised,7,1.0,0.6457,1.0
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Command / code execution,40,0.375,0.2422,0.5297
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,File upload,4,1.0,0.5101,1.0
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Other,4,0.5,0.15,0.85
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Other known-vulnerability exploit,13,0.6923,0.4237,0.8732
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Path traversal / file read,49,0.6531,0.5131,0.7708
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,SQL injection / XSS,3,0.6667,0.2077,0.9385
+SecAlertBench,300,qwen3:30b-a3b,Neutral name,Scanning / probing,19,0.8421,0.6243,0.9448
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Auth / weak password / unauthorised,7,0.5714,0.2505,0.8418
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Command / code execution,40,0.0,0.0,0.0876
+SecAlertBench,300,qwen3:30b-a3b,No rule name,File upload,4,0.25,0.0456,0.6994
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Other,4,0.0,0.0,0.4899
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Other known-vulnerability exploit,13,0.4615,0.2321,0.7086
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Path traversal / file read,49,0.0816,0.0322,0.1919
+SecAlertBench,300,qwen3:30b-a3b,No rule name,SQL injection / XSS,3,0.0,0.0,0.5615
+SecAlertBench,300,qwen3:30b-a3b,No rule name,Scanning / probing,19,0.4211,0.2314,0.6372
 SecAlertBench,300,qwen3:4b,Neutral name,Auth / weak password / unauthorised,8,0.875,0.5291,0.9776
 SecAlertBench,300,qwen3:4b,Neutral name,Command / code execution,40,0.2,0.105,0.3476
 SecAlertBench,300,qwen3:4b,Neutral name,File upload,3,1.0,0.4385,1.0
@@ -333,6 +365,16 @@ AIT-ADS,300,gemma3:12b,No rule name,Login / sudo / UID change,9,0.6667,0.3542,0.
 AIT-ADS,300,gemma3:12b,No rule name,Network scan (Nmap UA),9,0.4444,0.1888,0.7333
 AIT-ADS,300,gemma3:12b,No rule name,TLS/SMTP/HTTP protocol anomaly,9,0.7778,0.4526,0.9368
 AIT-ADS,300,gemma3:12b,No rule name,Web probing / attack (Wazuh),51,0.8431,0.7199,0.9183
+AIT-ADS,300,gemma3:27b,Neutral name,DNS to .biz (exfiltration),6,1.0,0.6097,1.0
+AIT-ADS,300,gemma3:27b,Neutral name,Login / sudo / UID change,8,0.75,0.4093,0.9285
+AIT-ADS,300,gemma3:27b,Neutral name,Network scan (Nmap UA),9,1.0,0.7009,1.0
+AIT-ADS,300,gemma3:27b,Neutral name,TLS/SMTP/HTTP protocol anomaly,12,1.0,0.7575,1.0
+AIT-ADS,300,gemma3:27b,Neutral name,Web probing / attack (Wazuh),59,1.0,0.9389,1.0
+AIT-ADS,300,gemma3:27b,No rule name,DNS to .biz (exfiltration),6,0.0,0.0,0.3903
+AIT-ADS,300,gemma3:27b,No rule name,Login / sudo / UID change,8,0.25,0.0715,0.5907
+AIT-ADS,300,gemma3:27b,No rule name,Network scan (Nmap UA),9,0.0,0.0,0.2991
+AIT-ADS,300,gemma3:27b,No rule name,TLS/SMTP/HTTP protocol anomaly,12,0.5833,0.3195,0.8067
+AIT-ADS,300,gemma3:27b,No rule name,Web probing / attack (Wazuh),59,0.4237,0.3061,0.5507
 AIT-ADS,300,gemma3:4b,Neutral name,DNS to .biz (exfiltration),11,1.0,0.7412,1.0
 AIT-ADS,300,gemma3:4b,Neutral name,Login / sudo / UID change,21,1.0,0.8454,1.0
 AIT-ADS,300,gemma3:4b,Neutral name,Network scan (Nmap UA),9,0.6667,0.3542,0.8794
@@ -385,6 +427,16 @@ AIT-ADS,300,qwen3:14b,No rule name,Login / sudo / UID change,15,0.5333,0.3012,0.
 AIT-ADS,300,qwen3:14b,No rule name,Network scan (Nmap UA),9,0.0,0.0,0.2991
 AIT-ADS,300,qwen3:14b,No rule name,TLS/SMTP/HTTP protocol anomaly,19,1.0,0.8318,1.0
 AIT-ADS,300,qwen3:14b,No rule name,Web probing / attack (Wazuh),70,0.6143,0.4972,0.7195
+AIT-ADS,300,qwen3:30b-a3b,Neutral name,DNS to .biz (exfiltration),7,1.0,0.6457,1.0
+AIT-ADS,300,qwen3:30b-a3b,Neutral name,Login / sudo / UID change,5,1.0,0.5655,1.0
+AIT-ADS,300,qwen3:30b-a3b,Neutral name,Network scan (Nmap UA),8,1.0,0.6756,1.0
+AIT-ADS,300,qwen3:30b-a3b,Neutral name,TLS/SMTP/HTTP protocol anomaly,1,1.0,0.2065,1.0
+AIT-ADS,300,qwen3:30b-a3b,Neutral name,Web probing / attack (Wazuh),57,1.0,0.9369,1.0
+AIT-ADS,300,qwen3:30b-a3b,No rule name,DNS to .biz (exfiltration),7,0.0,0.0,0.3543
+AIT-ADS,300,qwen3:30b-a3b,No rule name,Login / sudo / UID change,5,0.6,0.2307,0.8824
+AIT-ADS,300,qwen3:30b-a3b,No rule name,Network scan (Nmap UA),8,0.375,0.1368,0.6943
+AIT-ADS,300,qwen3:30b-a3b,No rule name,TLS/SMTP/HTTP protocol anomaly,1,1.0,0.2065,1.0
+AIT-ADS,300,qwen3:30b-a3b,No rule name,Web probing / attack (Wazuh),57,0.5614,0.4328,0.6823
 AIT-ADS,300,qwen3:4b,Neutral name,DNS to .biz (exfiltration),8,1.0,0.6756,1.0
 AIT-ADS,300,qwen3:4b,Neutral name,Login / sudo / UID change,6,1.0,0.6097,1.0
 AIT-ADS,300,qwen3:4b,Neutral name,Network scan (Nmap UA),9,1.0,0.7009,1.0

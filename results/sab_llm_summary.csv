@@ -2,6 +2,9 @@ model,mode,variant,n,unparsed,said_attack,sec_per_alert,acc,tpr,fpr,f1
 gemma3:12b,reason,full,300,0,0.97,0.954,0.483,0.953,0.987,0.649
 gemma3:12b,reason,swap_neutral,300,0,0.5,0.935,0.607,0.607,0.393,0.607
 gemma3:12b,reason,traffic_only,300,0,0.77,0.931,0.53,0.8,0.74,0.63
+gemma3:27b,reason,full,300,0,0.997,4.284,0.503,1.0,0.993,0.668
+gemma3:27b,reason,swap_neutral,300,0,0.64,4.381,0.687,0.827,0.453,0.725
+gemma3:27b,reason,traffic_only,300,0,0.86,4.206,0.553,0.913,0.807,0.672
 gemma3:4b,guard,full,1000,1,0.861,0.492,0.449,0.81,0.912,0.596
 gemma3:4b,guard,swap_neutral,1000,2,0.522,0.479,0.562,0.584,0.46,0.572
 gemma3:4b,guard,traffic_only,1000,0,0.635,0.5,0.551,0.686,0.584,0.604
@@ -50,6 +53,9 @@ phi4-mini,reason,traffic_only,1000,0,0.274,0.261,0.552,0.326,0.222,0.421
 qwen3:14b,reason,full,300,0,0.947,0.759,0.48,0.927,0.967,0.641
 qwen3:14b,reason,swap_neutral,300,0,0.427,0.766,0.567,0.493,0.36,0.532
 qwen3:14b,reason,traffic_only,300,0,0.73,0.775,0.597,0.827,0.633,0.672
+qwen3:30b-a3b,reason,full,300,3,0.923,1.365,0.508,0.927,0.918,0.656
+qwen3:30b-a3b,reason,swap_neutral,300,4,0.257,1.568,0.588,0.347,0.164,0.46
+qwen3:30b-a3b,reason,traffic_only,300,1,0.696,1.382,0.592,0.787,0.604,0.659
 qwen3:4b,guard,full,1000,8,0.173,0.791,0.606,0.279,0.068,0.414
 qwen3:4b,guard,swap_neutral,1000,34,0.205,0.803,0.61,0.318,0.087,0.454
 qwen3:4b,guard,traffic_only,1000,17,0.438,0.714,0.617,0.555,0.318,0.596
