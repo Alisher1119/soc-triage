@@ -69,4 +69,4 @@ Local (Ollama, temperature 0): qwen3:4b, gemma3:4b, llama3.2:3b, phi4-mini on th
 - Never edit or delete anything in `runs/`, and never edit the notebook's experiment code without being asked.
 - Write new analysis scripts to `src/analysis/` and their outputs to `results/analysis/`.
 - Report numbers with their n and confidence interval, and say which machine's answers they come from when it matters.
-- Never send data from `data/` or `runs/` to any external service. Any data from the author's own organisations (UzCORE) must stay on this machine and must never be sent to an API.
+- Public benchmark alerts (SecAlertBench, AIT-ADS, CIC-IDS2018) may be sent to hosted model APIs for experiments (author's decision, 2026-12-08). Nothing else from `data/` or `runs/` goes to any external service, and nothing derived from them that quotes alert content goes to GitHub. Any data from the author's own organisations (UzCORE) must stay on this machine and must never be sent to an API.

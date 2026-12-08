@@ -20,3 +20,5 @@ __pycache__/
 # model reasons quoting alert evidence (derived from runs/); keep local
 results/analysis/qualitative_examples.csv
 results/analysis/qualitative_examples_top.md
+results/analysis/machine_check_cache.jsonl
+work/
