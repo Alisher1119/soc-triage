@@ -59,3 +59,23 @@ Also new: no published LLM study on AIT-ADS found.
 Must-cite: Liu et al. 2612.00086; SecAlertBench (authors/venue still unknown: check the repository or ask the dataset authors); Landauer et al. CSET '24 (AIT-ADS, arXiv:2308.12627); Tsegai et al. 2610.10608; Turpin et al. NeurIPS 2023; Sharma et al. ICLR 2024 (sycophancy); Lou 2025; Tilbury & Flowerday, Computers 2024 (automation bias in SOCs); Alam 2026; Zhou et al. 2311.08648.
 
 Action: submit Paper 1 soon. The static-analysis paper shows the topic is live, and the SOC-alert version is still open.
+
+## First fine-tuning result (2026-12-09)
+
+Qwen3-4B, LoRA r=16, 1 epoch over 8,600 counterfactual examples (2,150 SecAlertBench alerts × 4 conditions), ~100 min on an RTX 4080 Super. Label mode, P(Attack) from next-token log-probs. Files: `results/mitigation/eval_base.csv`, `eval_qwen3-4b-crt.csv`.
+
+| Test set | Model | J, real name | J, no name | Withdrawn, neutral name | Accuracy range over 4 conditions |
+|---|---|---|---|---|---|
+| SecAlertBench, unseen rules (n=500, 68 rules) | base | +0.00 | +0.36 | 0.70 [0.64, 0.75] | 0.50–0.68 |
+| | fine-tuned | +0.68 | +0.73 | 0.01 [0.00, 0.04] | 0.84–0.86 |
+| SecAlertBench, seen rules (n=890) | base | −0.01 | +0.06 | 0.83 [0.79, 0.87] | 0.47–0.59 |
+| | fine-tuned | +0.97 | +0.97 | 0.00 [0.00, 0.01] | 0.99 |
+| AIT-ADS 300 (other dataset, not trained on) | base | +0.03 | −0.21 | 1.00 [0.95, 1.00] | 0.39–0.52 |
+| | fine-tuned | +0.30 | +0.41 | 0.17 [0.09, 0.29] | 0.65–0.70 |
+
+Reading:
+- Withdrawal under a name change falls to ≈0 in-domain and from 1.00 to 0.13–0.17 across datasets. Verdicts no longer depend on the name.
+- Unseen-rule accuracy 0.84–0.86 is still below the TF-IDF + logistic regression baseline (0.911, different split). The paper must report this: the fine-tuned LLM is cue-robust, not yet better than a classical classifier.
+- On AIT-ADS the fine-tuned model is conservative (TPR 0.35–0.46, FPR 0.05). Below Claude (0.81 accuracy).
+- Rule-prior fusion: the fitted weight is 0 for the fine-tuned model (prior adds nothing); for the base model fusion lifts seen-rule J to ≈0.55.
+- Single seed, single run. Needed before the paper: 3 seeds, a no-counterfactual fine-tune (same alerts, real name only) as the ablation, and the training loss reached 0.0002, so check for overfitting with a smaller lr or fewer steps.
