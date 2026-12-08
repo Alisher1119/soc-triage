@@ -31,7 +31,7 @@ a = ap.parse_args()
 
 torch.manual_seed(0); random.seed(0)
 tok = AutoTokenizer.from_pretrained(a.base)
-model = AutoModelForCausalLM.from_pretrained(a.base, torch_dtype=torch.bfloat16, device_map="cuda")
+model = AutoModelForCausalLM.from_pretrained(a.base, torch_dtype=torch.bfloat16, device_map="cuda", use_kernels=False)  # Hub kernels need Triton, absent on Windows
 model.gradient_checkpointing_enable(); model.enable_input_require_grads()
 model = get_peft_model(model, LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, task_type="CAUSAL_LM",
                                          target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]))

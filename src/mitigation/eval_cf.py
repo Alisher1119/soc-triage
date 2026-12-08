@@ -31,7 +31,7 @@ tag = a.adapter or "base"
 g = notebook_context(ait=True)
 sets = json.load(open(WORK / "eval_sets.json", encoding="utf-8"))
 tok = AutoTokenizer.from_pretrained(a.base)
-model = AutoModelForCausalLM.from_pretrained(a.base, torch_dtype=torch.bfloat16, device_map="cuda")
+model = AutoModelForCausalLM.from_pretrained(a.base, torch_dtype=torch.bfloat16, device_map="cuda", use_kernels=False)  # Hub kernels need Triton, absent on Windows
 if a.adapter:
     from peft import PeftModel
     model = PeftModel.from_pretrained(model, WORK / a.adapter)
