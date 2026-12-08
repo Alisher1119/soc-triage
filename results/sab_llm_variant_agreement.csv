@@ -1,0 +1,3 @@
+model,mode,full==meta_only,full==traffic_only
+qwen3:4b,label,1.0,0.946
+qwen3:4b,reason,0.946,0.698

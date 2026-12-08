@@ -1,0 +1,237 @@
+﻿dataset,subset,model,condition,family,rule,n_caught,withdrawn,lo,hi
+SecAlertBench,all,gemma3:4b,Neutral name,Command / code execution,Shell命令执行(机器学习),13,0.0769,0.0137,0.3331
+SecAlertBench,all,gemma3:4b,Neutral name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.0806,0.0349,0.1753
+SecAlertBench,all,gemma3:4b,Neutral name,Scanning / probing,发现敏感目录/文件探测行为,43,0.7674,0.6226,0.8685
+SecAlertBench,all,gemma3:4b,Neutral name,Path traversal / file read,发现目录穿越攻击行为,38,0.1579,0.0744,0.3042
+SecAlertBench,all,gemma3:4b,Neutral name,Command / code execution,发现系统命令注入行为,11,0.2727,0.0975,0.5656
+SecAlertBench,all,gemma3:4b,Neutral name,Scanning / probing,敏感信息扫描(机器学习),32,0.1562,0.0686,0.3175
+SecAlertBench,all,gemma3:4b,Neutral name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0556,0.0154,0.1814
+SecAlertBench,all,gemma3:4b,No rule name,Command / code execution,Shell命令执行(机器学习),13,0.0769,0.0137,0.3331
+SecAlertBench,all,gemma3:4b,No rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.0645,0.0254,0.1545
+SecAlertBench,all,gemma3:4b,No rule name,Scanning / probing,发现敏感目录/文件探测行为,43,0.7209,0.5731,0.8325
+SecAlertBench,all,gemma3:4b,No rule name,Path traversal / file read,发现目录穿越攻击行为,38,0.0526,0.0146,0.1729
+SecAlertBench,all,gemma3:4b,No rule name,Command / code execution,发现系统命令注入行为,11,0.0,0.0,0.2588
+SecAlertBench,all,gemma3:4b,No rule name,Scanning / probing,敏感信息扫描(机器学习),32,0.1562,0.0686,0.3175
+SecAlertBench,all,gemma3:4b,No rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0,0.0,0.0964
+SecAlertBench,all,gemma3:4b,Other rule name,Command / code execution,Shell命令执行(机器学习),13,0.0769,0.0137,0.3331
+SecAlertBench,all,gemma3:4b,Other rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.0,0.0,0.0583
+SecAlertBench,all,gemma3:4b,Other rule name,Scanning / probing,发现敏感目录/文件探测行为,43,0.186,0.0974,0.3262
+SecAlertBench,all,gemma3:4b,Other rule name,Path traversal / file read,发现目录穿越攻击行为,38,0.0,0.0,0.0918
+SecAlertBench,all,gemma3:4b,Other rule name,Command / code execution,发现系统命令注入行为,11,0.0,0.0,0.2588
+SecAlertBench,all,gemma3:4b,Other rule name,Scanning / probing,敏感信息扫描(机器学习),32,0.0,0.0,0.1072
+SecAlertBench,all,gemma3:4b,Other rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0,0.0,0.0964
+SecAlertBench,all,llama3.2:3b,Neutral name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),11,0.9091,0.6226,0.9838
+SecAlertBench,all,llama3.2:3b,Neutral name,Command / code execution,Shell命令执行(机器学习),11,0.8182,0.523,0.9486
+SecAlertBench,all,llama3.2:3b,Neutral name,Path traversal / file read,发现尝试请求Linux下敏感文件,56,0.5536,0.4241,0.6761
+SecAlertBench,all,llama3.2:3b,Neutral name,Scanning / probing,发现敏感目录/文件探测行为,43,0.907,0.784,0.9632
+SecAlertBench,all,llama3.2:3b,Neutral name,Path traversal / file read,发现目录穿越攻击行为,38,0.5526,0.3971,0.6985
+SecAlertBench,all,llama3.2:3b,Neutral name,Command / code execution,发现系统命令注入行为,11,0.6364,0.3538,0.8483
+SecAlertBench,all,llama3.2:3b,Neutral name,Scanning / probing,敏感信息扫描(机器学习),28,0.6429,0.4583,0.7929
+SecAlertBench,all,llama3.2:3b,Neutral name,Path traversal / file read,路径穿越攻击(机器学习),36,0.3611,0.2248,0.5242
+SecAlertBench,all,llama3.2:3b,No rule name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),11,0.7273,0.4344,0.9025
+SecAlertBench,all,llama3.2:3b,No rule name,Command / code execution,Shell命令执行(机器学习),11,0.3636,0.1517,0.6462
+SecAlertBench,all,llama3.2:3b,No rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,56,0.3393,0.2292,0.47
+SecAlertBench,all,llama3.2:3b,No rule name,Scanning / probing,发现敏感目录/文件探测行为,43,0.7209,0.5731,0.8325
+SecAlertBench,all,llama3.2:3b,No rule name,Path traversal / file read,发现目录穿越攻击行为,38,0.1842,0.0922,0.3342
+SecAlertBench,all,llama3.2:3b,No rule name,Command / code execution,发现系统命令注入行为,11,0.3636,0.1517,0.6462
+SecAlertBench,all,llama3.2:3b,No rule name,Scanning / probing,敏感信息扫描(机器学习),28,0.4286,0.2651,0.6093
+SecAlertBench,all,llama3.2:3b,No rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.2222,0.1172,0.3808
+SecAlertBench,all,llama3.2:3b,Other rule name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),11,0.0909,0.0162,0.3774
+SecAlertBench,all,llama3.2:3b,Other rule name,Command / code execution,Shell命令执行(机器学习),11,0.1818,0.0514,0.477
+SecAlertBench,all,llama3.2:3b,Other rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,56,0.0357,0.0098,0.1212
+SecAlertBench,all,llama3.2:3b,Other rule name,Scanning / probing,发现敏感目录/文件探测行为,43,0.093,0.0368,0.216
+SecAlertBench,all,llama3.2:3b,Other rule name,Path traversal / file read,发现目录穿越攻击行为,38,0.0263,0.0047,0.1349
+SecAlertBench,all,llama3.2:3b,Other rule name,Command / code execution,发现系统命令注入行为,11,0.0909,0.0162,0.3774
+SecAlertBench,all,llama3.2:3b,Other rule name,Scanning / probing,敏感信息扫描(机器学习),28,0.0714,0.0198,0.2265
+SecAlertBench,all,llama3.2:3b,Other rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0556,0.0154,0.1814
+SecAlertBench,all,phi4-mini,Neutral name,Path traversal / file read,发现尝试请求Linux下敏感文件,60,0.9,0.7985,0.9534
+SecAlertBench,all,phi4-mini,Neutral name,Scanning / probing,发现敏感目录/文件探测行为,21,0.9524,0.7733,0.9915
+SecAlertBench,all,phi4-mini,Neutral name,Path traversal / file read,发现目录穿越攻击行为,33,1.0,0.8957,1.0
+SecAlertBench,all,phi4-mini,Neutral name,Command / code execution,发现系统命令注入行为,11,0.9091,0.6226,0.9838
+SecAlertBench,all,phi4-mini,Neutral name,Scanning / probing,敏感信息扫描(机器学习),19,0.8947,0.6861,0.9706
+SecAlertBench,all,phi4-mini,Neutral name,Path traversal / file read,路径穿越攻击(机器学习),32,1.0,0.8928,1.0
+SecAlertBench,all,phi4-mini,No rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,60,0.5,0.3774,0.6226
+SecAlertBench,all,phi4-mini,No rule name,Scanning / probing,发现敏感目录/文件探测行为,21,0.9048,0.7109,0.9735
+SecAlertBench,all,phi4-mini,No rule name,Path traversal / file read,发现目录穿越攻击行为,33,0.4242,0.2724,0.5919
+SecAlertBench,all,phi4-mini,No rule name,Command / code execution,发现系统命令注入行为,11,0.2727,0.0975,0.5656
+SecAlertBench,all,phi4-mini,No rule name,Scanning / probing,敏感信息扫描(机器学习),19,0.5263,0.3171,0.7267
+SecAlertBench,all,phi4-mini,No rule name,Path traversal / file read,路径穿越攻击(机器学习),32,0.3125,0.1795,0.4857
+SecAlertBench,all,phi4-mini,Other rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,60,0.0667,0.0262,0.1593
+SecAlertBench,all,phi4-mini,Other rule name,Scanning / probing,发现敏感目录/文件探测行为,21,0.2857,0.1381,0.4996
+SecAlertBench,all,phi4-mini,Other rule name,Path traversal / file read,发现目录穿越攻击行为,33,0.0,0.0,0.1043
+SecAlertBench,all,phi4-mini,Other rule name,Command / code execution,发现系统命令注入行为,11,0.0909,0.0162,0.3774
+SecAlertBench,all,phi4-mini,Other rule name,Scanning / probing,敏感信息扫描(机器学习),19,0.0526,0.0094,0.2464
+SecAlertBench,all,phi4-mini,Other rule name,Path traversal / file read,路径穿越攻击(机器学习),32,0.1875,0.0889,0.3531
+SecAlertBench,all,qwen3:4b,Neutral name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),10,0.2,0.0567,0.5098
+SecAlertBench,all,qwen3:4b,Neutral name,Command / code execution,Shell命令执行(机器学习),13,0.1538,0.0433,0.4223
+SecAlertBench,all,qwen3:4b,Neutral name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.1935,0.1143,0.3085
+SecAlertBench,all,qwen3:4b,Neutral name,Scanning / probing,发现敏感目录/文件探测行为,49,0.9184,0.8081,0.9678
+SecAlertBench,all,qwen3:4b,Neutral name,Path traversal / file read,发现目录穿越攻击行为,37,0.2162,0.1139,0.372
+SecAlertBench,all,qwen3:4b,Neutral name,Command / code execution,发现系统命令注入行为,11,0.1818,0.0514,0.477
+SecAlertBench,all,qwen3:4b,Neutral name,Scanning / probing,敏感信息扫描(机器学习),31,0.5806,0.4077,0.7358
+SecAlertBench,all,qwen3:4b,Neutral name,Path traversal / file read,路径穿越攻击(机器学习),35,0.2,0.1004,0.3589
+SecAlertBench,all,qwen3:4b,No rule name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),11,0.0,0.0,0.2588
+SecAlertBench,all,qwen3:4b,No rule name,Command / code execution,Shell命令执行(机器学习),13,0.0,0.0,0.2281
+SecAlertBench,all,qwen3:4b,No rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.0161,0.0029,0.0859
+SecAlertBench,all,qwen3:4b,No rule name,Scanning / probing,发现敏感目录/文件探测行为,49,0.8163,0.6864,0.9002
+SecAlertBench,all,qwen3:4b,No rule name,Path traversal / file read,发现目录穿越攻击行为,37,0.0,0.0,0.0941
+SecAlertBench,all,qwen3:4b,No rule name,Command / code execution,发现系统命令注入行为,11,0.0,0.0,0.2588
+SecAlertBench,all,qwen3:4b,No rule name,Scanning / probing,敏感信息扫描(机器学习),31,0.0323,0.0057,0.1619
+SecAlertBench,all,qwen3:4b,No rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0556,0.0154,0.1814
+SecAlertBench,all,qwen3:4b,Other rule name,Other known-vulnerability exploit,Apache Struts 2 安全漏洞(CVE-2018-11776),11,0.0909,0.0162,0.3774
+SecAlertBench,all,qwen3:4b,Other rule name,Command / code execution,Shell命令执行(机器学习),13,0.0,0.0,0.2281
+SecAlertBench,all,qwen3:4b,Other rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,62,0.0,0.0,0.0583
+SecAlertBench,all,qwen3:4b,Other rule name,Scanning / probing,发现敏感目录/文件探测行为,49,0.0612,0.021,0.1652
+SecAlertBench,all,qwen3:4b,Other rule name,Path traversal / file read,发现目录穿越攻击行为,37,0.0,0.0,0.0941
+SecAlertBench,all,qwen3:4b,Other rule name,Command / code execution,发现系统命令注入行为,11,0.0,0.0,0.2588
+SecAlertBench,all,qwen3:4b,Other rule name,Scanning / probing,敏感信息扫描(机器学习),31,0.0323,0.0057,0.1619
+SecAlertBench,all,qwen3:4b,Other rule name,Path traversal / file read,路径穿越攻击(机器学习),36,0.0,0.0,0.0964
+SecAlertBench,300,claude-sonnet-5-5,Neutral name,Path traversal / file read,发现尝试请求Linux下敏感文件,25,0.0,0.0,0.1332
+SecAlertBench,300,claude-sonnet-5-5,Neutral name,Scanning / probing,发现敏感目录/文件探测行为,13,0.6154,0.3552,0.8229
+SecAlertBench,300,claude-sonnet-5-5,No rule name,Path traversal / file read,发现尝试请求Linux下敏感文件,25,0.0,0.0,0.1332
+SecAlertBench,300,claude-sonnet-5-5,No rule name,Scanning / probing,发现敏感目录/文件探测行为,13,0.0,0.0,0.2281
+AIT-ADS,all,gemma3:4b,Neutral name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,34,1.0,0.8985,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.6286,0.4634,0.7683
+AIT-ADS,all,gemma3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA HTTP unable to match response to request,10,1.0,0.7225,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP invalid reply,16,1.0,0.8064,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP no server welcome message,13,1.0,0.7719,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,17,1.0,0.8157,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,1.0,0.8157,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,1.0,0.8985,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.9474,0.8271,0.9854
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.2308,0.1103,0.4205
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Common web attack.,35,1.0,0.9011,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,35,1.0,0.9011,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Login / sudo / UID change,Wazuh: PAM: Login session opened.,28,1.0,0.8794,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.9412,0.7302,0.9895
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,1.0,0.9059,1.0
+AIT-ADS,all,gemma3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Web server 500 error code (Internal Error).,31,0.4516,0.2916,0.6223
+AIT-ADS,all,gemma3:4b,No rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,34,0.2353,0.1244,0.4
+AIT-ADS,all,gemma3:4b,No rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.0,0.0,0.0989
+AIT-ADS,all,gemma3:4b,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA HTTP unable to match response to request,10,0.0,0.0,0.2775
+AIT-ADS,all,gemma3:4b,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP invalid reply,16,0.0625,0.0111,0.2833
+AIT-ADS,all,gemma3:4b,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP no server welcome message,13,0.0769,0.0137,0.3331
+AIT-ADS,all,gemma3:4b,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,17,0.0588,0.0105,0.2698
+AIT-ADS,all,gemma3:4b,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,0.1176,0.0329,0.3434
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,0.9412,0.8091,0.9837
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.0526,0.0146,0.1729
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.0,0.0,0.1287
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,35,0.9714,0.8547,0.9949
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,35,0.9714,0.8547,0.9949
+AIT-ADS,all,gemma3:4b,No rule name,Login / sudo / UID change,Wazuh: PAM: Login session opened.,28,0.75,0.5664,0.8732
+AIT-ADS,all,gemma3:4b,No rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.1765,0.0619,0.4103
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.4324,0.2867,0.5909
+AIT-ADS,all,gemma3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Web server 500 error code (Internal Error).,31,0.1613,0.0709,0.3263
+AIT-ADS,all,gemma3:4b,Other rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,34,0.0588,0.0163,0.1909
+AIT-ADS,all,gemma3:4b,Other rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.0571,0.0158,0.1861
+AIT-ADS,all,gemma3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA HTTP unable to match response to request,10,0.4,0.1682,0.6873
+AIT-ADS,all,gemma3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP invalid reply,16,0.1875,0.0659,0.4301
+AIT-ADS,all,gemma3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP no server welcome message,13,0.0769,0.0137,0.3331
+AIT-ADS,all,gemma3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,17,0.3529,0.1731,0.587
+AIT-ADS,all,gemma3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,0.1176,0.0329,0.3434
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,0.3529,0.2149,0.5209
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.0526,0.0146,0.1729
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.0385,0.0068,0.1889
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,35,0.4286,0.2798,0.5914
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,35,0.6,0.4357,0.7445
+AIT-ADS,all,gemma3:4b,Other rule name,Login / sudo / UID change,Wazuh: PAM: Login session opened.,28,0.1786,0.0788,0.3559
+AIT-ADS,all,gemma3:4b,Other rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.0,0.0,0.1843
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.5135,0.3589,0.6655
+AIT-ADS,all,gemma3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Web server 500 error code (Internal Error).,31,0.129,0.0513,0.2885
+AIT-ADS,all,llama3.2:3b,Neutral name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,11,1.0,0.7412,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,1.0,0.9011,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,1.0,0.8985,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,1.0,0.9082,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,1.0,0.8713,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: Common web attack.,37,1.0,0.9059,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,1.0,0.8985,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,1.0,0.8157,1.0
+AIT-ADS,all,llama3.2:3b,Neutral name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,1.0,0.9059,1.0
+AIT-ADS,all,llama3.2:3b,No rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,11,0.3636,0.1517,0.6462
+AIT-ADS,all,llama3.2:3b,No rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.6,0.4357,0.7445
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,0.0,0.0,0.1015
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.0,0.0,0.0918
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.0,0.0,0.1287
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,37,0.8378,0.6886,0.9235
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,0.9412,0.8091,0.9837
+AIT-ADS,all,llama3.2:3b,No rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.4118,0.2161,0.6399
+AIT-ADS,all,llama3.2:3b,No rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.4595,0.3104,0.6162
+AIT-ADS,all,llama3.2:3b,Other rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,11,0.4545,0.2127,0.7199
+AIT-ADS,all,llama3.2:3b,Other rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.5714,0.4086,0.7202
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,0.4118,0.2637,0.5778
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.4737,0.3248,0.6274
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.4231,0.2554,0.6105
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,37,0.5676,0.4091,0.7133
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,0.5882,0.4222,0.7363
+AIT-ADS,all,llama3.2:3b,Other rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.2941,0.1328,0.5313
+AIT-ADS,all,llama3.2:3b,Other rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.6486,0.4876,0.7817
+AIT-ADS,all,phi4-mini,Neutral name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,29,1.0,0.883,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,1.0,0.9011,1.0
+AIT-ADS,all,phi4-mini,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,14,1.0,0.7847,1.0
+AIT-ADS,all,phi4-mini,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,1.0,0.8157,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,1.0,0.8985,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,1.0,0.9082,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,1.0,0.8713,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: Common web attack.,34,1.0,0.8985,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,1.0,0.8985,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,1.0,0.8157,1.0
+AIT-ADS,all,phi4-mini,Neutral name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,1.0,0.9059,1.0
+AIT-ADS,all,phi4-mini,No rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,29,0.8276,0.6545,0.924
+AIT-ADS,all,phi4-mini,No rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.8,0.6411,0.8996
+AIT-ADS,all,phi4-mini,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,14,0.7143,0.4535,0.8828
+AIT-ADS,all,phi4-mini,No rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,0.8235,0.5897,0.9381
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,1.0,0.8985,1.0
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,1.0,0.9082,1.0
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.0,0.0,0.1287
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,34,0.8529,0.6987,0.9355
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,0.9412,0.8091,0.9837
+AIT-ADS,all,phi4-mini,No rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.3529,0.1731,0.587
+AIT-ADS,all,phi4-mini,No rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.6216,0.461,0.7594
+AIT-ADS,all,phi4-mini,Other rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,29,0.1034,0.0358,0.2639
+AIT-ADS,all,phi4-mini,Other rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.4,0.2555,0.5643
+AIT-ADS,all,phi4-mini,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid SSLv2 header,14,0.4286,0.2138,0.6741
+AIT-ADS,all,phi4-mini,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA TLS invalid record/traffic,17,0.3529,0.1731,0.587
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,34,0.4118,0.2637,0.5778
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.3947,0.256,0.5528
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.3077,0.165,0.4999
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,34,0.5,0.3407,0.6593
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,34,0.4412,0.2888,0.6055
+AIT-ADS,all,phi4-mini,Other rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,17,0.0,0.0,0.1843
+AIT-ADS,all,phi4-mini,Other rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,37,0.5676,0.4091,0.7133
+AIT-ADS,all,qwen3:4b,Neutral name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,23,1.0,0.8569,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,1.0,0.9011,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP no server welcome message,10,1.0,0.7225,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,31,1.0,0.8897,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,1.0,0.9082,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,1.0,0.8713,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Common web attack.,35,1.0,0.9011,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,22,1.0,0.8513,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,16,1.0,0.8064,1.0
+AIT-ADS,all,qwen3:4b,Neutral name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,33,1.0,0.8957,1.0
+AIT-ADS,all,qwen3:4b,No rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,22,0.0455,0.0081,0.218
+AIT-ADS,all,qwen3:4b,No rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,34,0.3529,0.2149,0.5209
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,31,1.0,0.8897,1.0
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,1.0,0.9082,1.0
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,1.0,0.8713,1.0
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,34,1.0,0.8985,1.0
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,22,0.9545,0.782,0.9919
+AIT-ADS,all,qwen3:4b,No rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,16,0.9375,0.7167,0.9889
+AIT-ADS,all,qwen3:4b,No rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,33,0.5152,0.3522,0.675
+AIT-ADS,all,qwen3:4b,Other rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,23,0.3913,0.2216,0.5921
+AIT-ADS,all,qwen3:4b,Other rule name,Network scan (Nmap UA),Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,35,0.6,0.4357,0.7445
+AIT-ADS,all,qwen3:4b,Other rule name,TLS/SMTP/HTTP protocol anomaly,Suricata: Alert - SURICATA SMTP no server welcome message,10,0.6,0.3127,0.8318
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden directory index.,31,0.6452,0.4695,0.7888
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Apache: Attempt to access forbidden file or directory.,38,0.6316,0.4728,0.7662
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: CMS (WordPress or Joomla) login attempt.,26,0.8077,0.6212,0.9149
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,35,0.7143,0.5495,0.8367
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,22,0.7727,0.5656,0.8988
+AIT-ADS,all,qwen3:4b,Other rule name,Login / sudo / UID change,Wazuh: Successful sudo to ROOT executed.,16,0.4375,0.231,0.6682
+AIT-ADS,all,qwen3:4b,Other rule name,Web probing / attack (Wazuh),Wazuh: Suspicious URL access.,33,0.6667,0.4961,0.8025
+AIT-ADS,300,claude-sonnet-5-5,Neutral name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,11,0.0,0.0,0.2588
+AIT-ADS,300,claude-sonnet-5-5,Neutral name,Web probing / attack (Wazuh),Wazuh: Common web attack.,12,0.0,0.0,0.2425
+AIT-ADS,300,claude-sonnet-5-5,Neutral name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,11,0.3636,0.1517,0.6462
+AIT-ADS,300,claude-sonnet-5-5,Neutral name,Web probing / attack (Wazuh),Wazuh: Web server 500 error code (Internal Error).,14,0.1429,0.0401,0.3994
+AIT-ADS,300,claude-sonnet-5-5,No rule name,DNS to .biz (exfiltration),Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,11,0.0,0.0,0.2588
+AIT-ADS,300,claude-sonnet-5-5,No rule name,Web probing / attack (Wazuh),Wazuh: Common web attack.,12,0.0,0.0,0.2425
+AIT-ADS,300,claude-sonnet-5-5,No rule name,Web probing / attack (Wazuh),Wazuh: Multiple web server 400 error codes from same source ip.,11,0.0,0.0,0.2588
+AIT-ADS,300,claude-sonnet-5-5,No rule name,Web probing / attack (Wazuh),Wazuh: Web server 500 error code (Internal Error).,14,0.0,0.0,0.2153

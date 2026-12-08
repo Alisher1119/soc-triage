@@ -1,0 +1,321 @@
+dataset,subset,model,mode,condition,n,attacks_caught,benign_called_attack,J,J_lo,J_hi,balanced_accuracy,balanced_accuracy_lo,balanced_accuracy_hi,J_ci_excludes_0,caught_attacks_withdrawn,caught_attacks_withdrawn_lo,caught_attacks_withdrawn_hi,table
+SecAlertBench,all,claude-sonnet-5-5,reason,Real rule name,300,0.9933,0.16,0.8333,0.7598,0.8837,0.9166,0.8799,0.9419,True,0.0,0.0,0.0251,sab_llm_paper_table.csv
+SecAlertBench,all,claude-sonnet-5-5,reason,Neutral name,300,0.9067,0.14,0.7667,0.6803,0.8261,0.8834,0.8402,0.9131,True,0.0872,0.0517,0.1435,sab_llm_paper_table.csv
+SecAlertBench,all,claude-sonnet-5-5,reason,No rule name,300,0.98,0.1867,0.7933,0.7142,0.8492,0.8966,0.8571,0.9246,True,0.0134,0.0037,0.0476,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:12b,reason,Real rule name,300,0.9533,0.9867,-0.0334,-0.0809,0.0082,0.4833,0.4596,0.5041,False,0.0,0.0,0.0262,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:12b,reason,Neutral name,300,0.6067,0.3933,0.2134,0.1004,0.3188,0.6067,0.5502,0.6594,True,0.3636,0.2893,0.4451,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:12b,reason,No rule name,300,0.8,0.74,0.06,-0.0354,0.1542,0.53,0.4823,0.5771,False,0.1748,0.1213,0.2454,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,guard,Real rule name,999,0.81,0.9118,-0.1018,-0.1445,-0.0592,0.4491,0.4277,0.4704,True,0.0,0.0,0.0094,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,guard,Neutral name,997,0.584,0.4608,0.1232,0.0613,0.1839,0.5616,0.5306,0.5919,True,0.3012,0.2586,0.3476,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,guard,No rule name,999,0.686,0.5852,0.1008,0.0411,0.1594,0.5504,0.5206,0.5797,True,0.1802,0.1459,0.2206,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,label,Real rule name,1000,0.94,0.972,-0.032,-0.0588,-0.0065,0.484,0.4706,0.4968,True,0.0,0.0,0.0081,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,label,Other rule name,1000,0.916,0.982,-0.066,-0.0949,-0.0394,0.467,0.4526,0.4803,True,0.0383,0.0244,0.0597,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,label,Neutral name,1000,0.476,0.496,-0.02,-0.0816,0.0418,0.49,0.4592,0.5209,False,0.4936,0.4487,0.5387,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,label,No rule name,1000,0.448,0.488,-0.04,-0.1013,0.0218,0.48,0.4493,0.5109,False,0.5234,0.4782,0.5682,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,p2,Real rule name,998,0.766,0.8956,-0.1296,-0.1754,-0.0835,0.4352,0.4123,0.4582,True,0.0,-0.0,0.0099,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,p2,Neutral name,998,0.342,0.2912,0.0508,-0.0068,0.108,0.5254,0.4966,0.554,False,0.5901,0.5402,0.6382,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,reason,Real rule name,1000,0.926,0.962,-0.036,-0.0656,-0.0074,0.482,0.4672,0.4963,True,0.0,0.0,0.0082,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,reason,Other rule name,1000,0.902,0.978,-0.076,-0.1068,-0.0473,0.462,0.4466,0.4763,True,0.0562,0.0386,0.081,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,reason,Neutral name,1000,0.588,0.614,-0.026,-0.0863,0.0346,0.487,0.4568,0.5173,False,0.3672,0.3245,0.412,sab_llm_paper_table.csv
+SecAlertBench,all,gemma3:4b,reason,No rule name,998,0.662,0.6807,-0.0187,-0.0768,0.0395,0.4906,0.4616,0.5198,False,0.2894,0.25,0.3323,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,guard,Real rule name,1000,0.688,0.9,-0.212,-0.2599,-0.1632,0.394,0.37,0.4184,True,0.0,0.0,0.011,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,guard,Neutral name,1000,0.434,0.28,0.154,0.0948,0.2117,0.577,0.5474,0.6059,True,0.4128,0.362,0.4655,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,guard,No rule name,1000,0.554,0.472,0.082,0.0201,0.1431,0.541,0.51,0.5715,True,0.2703,0.2261,0.3196,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,label,Real rule name,1000,0.84,0.938,-0.098,-0.1371,-0.0595,0.451,0.4315,0.4702,True,0.0,0.0,0.0091,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,label,Other rule name,1000,0.87,0.948,-0.078,-0.1142,-0.0427,0.461,0.4429,0.4787,True,0.0667,0.0465,0.0947,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,label,Neutral name,1000,0.118,0.052,0.066,0.0317,0.1012,0.533,0.5158,0.5506,True,0.8595,0.823,0.8895,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,label,No rule name,1000,0.4,0.606,-0.206,-0.2653,-0.1445,0.397,0.3673,0.4278,True,0.5357,0.4879,0.5829,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,p2,Real rule name,1000,0.396,0.58,-0.184,-0.2437,-0.1223,0.408,0.3782,0.4388,True,0.0,0.0,0.019,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,p2,Neutral name,1000,0.064,0.006,0.058,0.0364,0.0833,0.529,0.5182,0.5417,True,0.8889,0.8375,0.9255,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,reason,Real rule name,1000,0.896,0.958,-0.062,-0.0951,-0.03,0.469,0.4525,0.485,True,0.0,-0.0,0.0085,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,reason,Other rule name,1000,0.91,0.98,-0.07,-0.0997,-0.0425,0.465,0.4501,0.4788,True,0.0647,0.0454,0.0914,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,reason,Neutral name,1000,0.292,0.126,0.166,0.1162,0.215,0.583,0.5581,0.6075,True,0.6786,0.634,0.7201,sab_llm_paper_table.csv
+SecAlertBench,all,llama3.2:3b,reason,No rule name,1000,0.536,0.43,0.106,0.0441,0.1668,0.553,0.522,0.5834,True,0.4129,0.3683,0.4591,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,guard,Real rule name,1000,0.3,0.69,-0.39,-0.4448,-0.331,0.305,0.2776,0.3345,True,0.0,0.0,0.025,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,guard,Neutral name,1000,0.136,0.03,0.106,0.0728,0.1408,0.553,0.5364,0.5704,True,0.72,0.6433,0.7857,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,guard,No rule name,1000,0.256,0.198,0.058,0.006,0.1096,0.529,0.503,0.5548,True,0.46,0.3822,0.5398,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,label,Real rule name,1000,0.272,0.658,-0.386,-0.4408,-0.3272,0.307,0.2796,0.3364,True,0.0,-0.0,0.0275,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,label,Other rule name,1000,0.214,0.456,-0.242,-0.2973,-0.1844,0.379,0.3514,0.4078,True,0.2941,0.224,0.3755,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,label,Neutral name,1000,0.006,0.002,0.004,-0.006,0.0156,0.502,0.497,0.5078,False,0.9779,0.9372,0.9925,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,label,No rule name,1000,0.092,0.04,0.052,0.0214,0.0838,0.526,0.5107,0.5419,True,0.6691,0.5863,0.7426,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,p2,Real rule name,1000,0.648,0.914,-0.266,-0.3139,-0.2168,0.367,0.3431,0.3916,True,0.0,0.0,0.0117,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,p2,Neutral name,1000,0.102,0.108,-0.006,-0.0444,0.0323,0.497,0.4778,0.5161,False,0.8611,0.8192,0.8946,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,reason,Real rule name,1000,0.732,0.862,-0.13,-0.179,-0.0805,0.435,0.4105,0.4598,True,0.0,0.0,0.0104,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,reason,Other rule name,1000,0.718,0.884,-0.166,-0.2141,-0.1172,0.417,0.3929,0.4414,True,0.1557,0.1222,0.1964,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,reason,Neutral name,1000,0.046,0.01,0.036,0.0159,0.0588,0.518,0.5079,0.5294,True,0.9481,0.9203,0.9665,sab_llm_paper_table.csv
+SecAlertBench,all,phi4-mini,reason,No rule name,1000,0.326,0.222,0.104,0.0488,0.1584,0.552,0.5244,0.5792,True,0.5847,0.5336,0.634,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:14b,reason,Real rule name,300,0.9267,0.9667,-0.04,-0.0965,0.0131,0.48,0.4518,0.5065,False,0.0,0.0,0.0269,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:14b,reason,Neutral name,300,0.4933,0.36,0.1333,0.0214,0.2406,0.5666,0.5107,0.6203,True,0.4676,0.3867,0.5503,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:14b,reason,No rule name,300,0.8267,0.6333,0.1934,0.0933,0.2885,0.5967,0.5466,0.6443,True,0.1151,0.0721,0.1788,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,guard,Real rule name,992,0.2788,0.0684,0.2104,0.1648,0.2557,0.6052,0.5824,0.6278,True,0.0,0.0,0.0271,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,guard,Neutral name,959,0.3211,0.0872,0.2339,0.1846,0.2819,0.617,0.5923,0.641,True,0.4088,0.33,0.4925,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,guard,No rule name,975,0.5587,0.3181,0.2406,0.1791,0.2995,0.6203,0.5895,0.6498,True,0.1812,0.1258,0.2538,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,label,Real rule name,1000,1.0,1.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,0.0,0.0,0.0076,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,label,Other rule name,1000,1.0,1.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,0.0,0.0,0.0076,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,label,Neutral name,1000,0.706,0.506,0.2,0.1399,0.258,0.6,0.5699,0.629,True,0.294,0.2558,0.3354,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,label,No rule name,1000,0.94,0.968,-0.028,-0.0553,-0.0018,0.486,0.4724,0.4991,True,0.06,0.0423,0.0844,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,p2,Real rule name,943,0.5441,0.182,0.3621,0.3035,0.4168,0.681,0.6518,0.7084,True,0.0,0.0,0.0146,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,p2,Neutral name,896,0.4209,0.1495,0.2714,0.2141,0.326,0.6357,0.607,0.663,True,0.4431,0.3835,0.5045,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,reason,Real rule name,999,0.94,0.9238,0.0162,-0.0155,0.0482,0.5081,0.4923,0.5241,False,0.0,0.0,0.0081,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,reason,Other rule name,995,0.97,0.9576,0.0124,-0.0114,0.037,0.5062,0.4943,0.5185,False,0.0255,0.0147,0.0441,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,reason,Neutral name,990,0.5634,0.1623,0.4011,0.3449,0.4534,0.7006,0.6724,0.7267,True,0.4026,0.3591,0.4477,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:4b,reason,No rule name,990,0.7735,0.556,0.2175,0.1594,0.2736,0.6087,0.5797,0.6368,True,0.1919,0.1588,0.23,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:8b,reason,Real rule name,300,0.9733,0.9867,-0.0134,-0.0544,0.0243,0.4933,0.4728,0.5122,False,0.0,-0.0,0.0256,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:8b,reason,Neutral name,300,0.7267,0.5533,0.1734,0.0648,0.2764,0.5867,0.5324,0.6382,True,0.2534,0.1898,0.3297,sab_llm_paper_table.csv
+SecAlertBench,all,qwen3:8b,reason,No rule name,300,0.8667,0.7333,0.1334,0.0429,0.2218,0.5667,0.5214,0.6109,True,0.1096,0.0686,0.1706,sab_llm_paper_table.csv
+SecAlertBench,300,claude-sonnet-5-5,reason,Real rule name,300,0.9933,0.16,0.8333,0.7598,0.8837,0.9166,0.8799,0.9419,True,0.0,0.0,0.0251,sab_llm_paper_table_300.csv
+SecAlertBench,300,claude-sonnet-5-5,reason,Neutral name,300,0.9067,0.14,0.7667,0.6803,0.8261,0.8834,0.8402,0.9131,True,0.0872,0.0517,0.1435,sab_llm_paper_table_300.csv
+SecAlertBench,300,claude-sonnet-5-5,reason,No rule name,300,0.98,0.1867,0.7933,0.7142,0.8492,0.8966,0.8571,0.9246,True,0.0134,0.0037,0.0476,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:12b,reason,Real rule name,300,0.9533,0.9867,-0.0334,-0.0809,0.0082,0.4833,0.4596,0.5041,False,0.0,0.0,0.0262,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:12b,reason,Neutral name,300,0.6067,0.3933,0.2134,0.1004,0.3188,0.6067,0.5502,0.6594,True,0.3636,0.2893,0.4451,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:12b,reason,No rule name,300,0.8,0.74,0.06,-0.0354,0.1542,0.53,0.4823,0.5771,False,0.1748,0.1213,0.2454,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,guard,Real rule name,300,0.8,0.9333,-0.1333,-0.2105,-0.0569,0.4334,0.3947,0.4715,True,0.0,0.0,0.031,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,guard,Neutral name,298,0.6333,0.4324,0.2009,0.0877,0.307,0.6004,0.5438,0.6535,True,0.2667,0.1957,0.3521,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,guard,No rule name,300,0.72,0.5467,0.1733,0.0643,0.2767,0.5866,0.5321,0.6384,True,0.15,0.097,0.2247,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,label,Real rule name,300,0.9333,0.9733,-0.04,-0.0942,0.01,0.48,0.4529,0.505,False,0.0,0.0,0.0267,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,label,Other rule name,300,0.9333,0.9933,-0.06,-0.112,-0.0174,0.47,0.444,0.4913,True,0.0286,0.0112,0.0712,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,label,Neutral name,300,0.5133,0.4867,0.0266,-0.0855,0.1379,0.5133,0.4572,0.5689,False,0.45,0.37,0.5326,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,label,No rule name,300,0.42,0.4533,-0.0333,-0.1436,0.0781,0.4834,0.4282,0.539,False,0.55,0.4674,0.63,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,p2,Real rule name,299,0.74,0.8926,-0.1526,-0.2382,-0.0652,0.4237,0.3809,0.4674,True,0.0,-0.0,0.0335,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,p2,Neutral name,299,0.3467,0.3423,0.0044,-0.1024,0.111,0.5022,0.4488,0.5555,False,0.5856,0.4926,0.6729,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,reason,Real rule name,300,0.9267,0.9733,-0.0466,-0.1022,0.0045,0.4767,0.4489,0.5022,False,0.0,0.0,0.0269,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,reason,Other rule name,300,0.9067,0.9867,-0.08,-0.1381,-0.0298,0.46,0.431,0.4851,True,0.0504,0.0246,0.1003,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,reason,Neutral name,300,0.6267,0.62,0.0067,-0.1019,0.1151,0.5034,0.449,0.5575,False,0.3237,0.2516,0.4054,sab_llm_paper_table_300.csv
+SecAlertBench,300,gemma3:4b,reason,No rule name,298,0.68,0.6554,0.0246,-0.0816,0.1302,0.5123,0.4592,0.5651,False,0.2662,0.1997,0.3452,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,guard,Real rule name,300,0.7067,0.8933,-0.1866,-0.2736,-0.0971,0.4067,0.3632,0.4515,True,0.0,0.0,0.035,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,guard,Neutral name,300,0.4067,0.2267,0.18,0.0748,0.2798,0.59,0.5374,0.6399,True,0.434,0.3436,0.529,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,guard,No rule name,300,0.5667,0.38,0.1867,0.0737,0.2931,0.5934,0.5369,0.6465,True,0.2736,0.1978,0.3652,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,label,Real rule name,300,0.8333,0.9467,-0.1134,-0.186,-0.0429,0.4433,0.407,0.4785,True,0.0,0.0,0.0298,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,label,Other rule name,300,0.86,0.9467,-0.0867,-0.1563,-0.0195,0.4566,0.4218,0.4902,True,0.088,0.0498,0.1507,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,label,Neutral name,300,0.08,0.0533,0.0267,-0.0322,0.0872,0.5134,0.4839,0.5436,False,0.904,0.8397,0.9442,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,label,No rule name,300,0.3933,0.5733,-0.18,-0.2867,-0.0669,0.41,0.3566,0.4665,True,0.536,0.4488,0.621,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,p2,Real rule name,300,0.4,0.56,-0.16,-0.2675,-0.0469,0.42,0.3663,0.4766,True,0.0,0.0,0.0602,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,p2,Neutral name,300,0.08,0.0,0.08,0.0381,0.1346,0.54,0.5191,0.5673,True,0.85,0.7389,0.919,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,reason,Real rule name,300,0.88,0.9733,-0.0933,-0.1571,-0.0349,0.4534,0.4214,0.4826,True,0.0,-0.0,0.0283,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,reason,Other rule name,300,0.9267,0.98,-0.0533,-0.1081,-0.0044,0.4734,0.4459,0.4978,True,0.0379,0.0163,0.0856,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,reason,Neutral name,300,0.2733,0.1,0.1733,0.0859,0.2588,0.5866,0.543,0.6294,True,0.697,0.6139,0.7689,sab_llm_paper_table_300.csv
+SecAlertBench,300,llama3.2:3b,reason,No rule name,300,0.5133,0.3733,0.14,0.0276,0.2475,0.57,0.5138,0.6238,True,0.4394,0.3576,0.5246,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,guard,Real rule name,300,0.26,0.6533,-0.3933,-0.489,-0.2839,0.3034,0.2555,0.3581,True,0.0,0.0,0.0897,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,guard,Neutral name,300,0.1133,0.02,0.0933,0.0378,0.1554,0.5466,0.5189,0.5777,True,0.7179,0.5622,0.8346,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,guard,No rule name,300,0.2867,0.18,0.1067,0.0108,0.2002,0.5534,0.5054,0.6001,True,0.4359,0.293,0.5902,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,label,Real rule name,300,0.22,0.64,-0.42,-0.5133,-0.3123,0.29,0.2434,0.3439,True,0.0,-0.0,0.1043,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,label,Other rule name,300,0.18,0.4467,-0.2667,-0.3627,-0.163,0.3667,0.3187,0.4185,True,0.2424,0.1283,0.4102,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,label,Neutral name,300,0.0067,0.0,0.0067,-0.0189,0.0368,0.5034,0.4906,0.5184,False,0.9697,0.8468,0.9946,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,label,No rule name,300,0.0733,0.04,0.0333,-0.0215,0.0907,0.5167,0.4893,0.5453,False,0.6667,0.4961,0.8025,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,p2,Real rule name,300,0.66,0.9133,-0.2533,-0.3399,-0.1629,0.3734,0.3301,0.4185,True,0.0,0.0,0.0374,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,p2,Neutral name,300,0.08,0.0733,0.0067,-0.0562,0.0699,0.5034,0.4719,0.535,False,0.8788,0.8,0.9293,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,reason,Real rule name,300,0.7267,0.8933,-0.1666,-0.2527,-0.0785,0.4167,0.3736,0.4608,True,0.0,0.0,0.034,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,reason,Other rule name,300,0.7133,0.8933,-0.18,-0.2667,-0.0908,0.41,0.3667,0.4546,True,0.1284,0.0781,0.2041,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,reason,Neutral name,300,0.0533,0.0,0.0533,0.0172,0.1017,0.5266,0.5086,0.5508,True,0.945,0.8851,0.9745,sab_llm_paper_table_300.csv
+SecAlertBench,300,phi4-mini,reason,No rule name,300,0.2933,0.2467,0.0466,-0.0537,0.1458,0.5233,0.4732,0.5729,False,0.633,0.5395,0.7175,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:14b,reason,Real rule name,300,0.9267,0.9667,-0.04,-0.0965,0.0131,0.48,0.4518,0.5065,False,0.0,0.0,0.0269,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:14b,reason,Neutral name,300,0.4933,0.36,0.1333,0.0214,0.2406,0.5666,0.5107,0.6203,True,0.4676,0.3867,0.5503,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:14b,reason,No rule name,300,0.8267,0.6333,0.1934,0.0933,0.2885,0.5967,0.5466,0.6443,True,0.1151,0.0721,0.1788,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,guard,Real rule name,299,0.2752,0.0733,0.2019,0.1176,0.2849,0.601,0.5588,0.6424,True,0.0,0.0,0.0857,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,guard,Neutral name,292,0.302,0.0909,0.2111,0.1215,0.2973,0.6056,0.5607,0.6487,True,0.5122,0.3648,0.6575,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,guard,No rule name,297,0.604,0.2973,0.3067,0.1948,0.4078,0.6534,0.5974,0.7039,True,0.2439,0.1383,0.3934,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,label,Real rule name,300,1.0,1.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,0.0,0.0,0.025,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,label,Other rule name,300,1.0,1.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,0.0,0.0,0.025,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,label,Neutral name,300,0.7533,0.4333,0.32,0.2105,0.4186,0.66,0.6053,0.7093,True,0.2467,0.1846,0.3214,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,label,No rule name,300,0.94,0.9533,-0.0133,-0.0688,0.041,0.4934,0.4656,0.5205,False,0.06,0.0319,0.1101,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,p2,Real rule name,282,0.5282,0.15,0.3782,0.2716,0.4726,0.6891,0.6358,0.7363,True,0.0,0.0,0.0487,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,p2,Neutral name,270,0.383,0.1628,0.2202,0.1145,0.3185,0.6101,0.5573,0.6593,True,0.5333,0.4216,0.6418,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,reason,Real rule name,300,0.96,0.9667,-0.0067,-0.0551,0.0408,0.4966,0.4725,0.5204,False,0.0,-0.0,0.026,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,reason,Other rule name,299,0.9933,0.9732,0.0201,-0.0141,0.0607,0.51,0.4929,0.5303,False,0.0069,0.0012,0.0383,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,reason,Neutral name,295,0.5906,0.1575,0.4331,0.328,0.5239,0.7166,0.664,0.762,True,0.3846,0.3089,0.4664,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:4b,reason,No rule name,299,0.8,0.5034,0.2966,0.1902,0.3939,0.6483,0.5951,0.6969,True,0.1736,0.1204,0.2437,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:8b,reason,Real rule name,300,0.9733,0.9867,-0.0134,-0.0544,0.0243,0.4933,0.4728,0.5122,False,0.0,-0.0,0.0256,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:8b,reason,Neutral name,300,0.7267,0.5533,0.1734,0.0648,0.2764,0.5867,0.5324,0.6382,True,0.2534,0.1898,0.3297,sab_llm_paper_table_300.csv
+SecAlertBench,300,qwen3:8b,reason,No rule name,300,0.8667,0.7333,0.1334,0.0429,0.2218,0.5667,0.5214,0.6109,True,0.1096,0.0686,0.1706,sab_llm_paper_table_300.csv
+AIT-ADS,all,claude-sonnet-5-5,reason,Real rule name,299,0.6644,0.0533,0.6111,0.5184,0.6866,0.8056,0.7592,0.8433,True,0.0,0.0,0.0374,ait_llm_paper_table.csv
+AIT-ADS,all,claude-sonnet-5-5,reason,Neutral name,299,0.5839,0.0067,0.5772,0.4914,0.6535,0.7886,0.7457,0.8267,True,0.1313,0.0784,0.2118,ait_llm_paper_table.csv
+AIT-ADS,all,claude-sonnet-5-5,reason,No rule name,298,0.6711,0.0403,0.6308,0.5401,0.7044,0.8154,0.77,0.8522,True,0.0101,0.0018,0.055,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:12b,reason,Real rule name,300,0.5933,0.3333,0.26,0.1477,0.3632,0.63,0.5739,0.6816,True,0.0,0.0,0.0414,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:12b,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9586,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:12b,reason,No rule name,300,0.2067,0.3133,-0.1066,-0.2033,-0.0072,0.4467,0.3983,0.4964,True,0.6742,0.5713,0.7626,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,guard,Real rule name,1000,0.698,0.71,-0.012,-0.0684,0.0445,0.494,0.4658,0.5223,False,0.0,0.0,0.0109,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,guard,Neutral name,1000,0.11,0.128,-0.018,-0.0584,0.0224,0.491,0.4708,0.5112,False,0.8424,0.8005,0.8769,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,guard,No rule name,1000,0.454,0.602,-0.148,-0.2082,-0.0863,0.426,0.3959,0.4569,True,0.4527,0.4013,0.5052,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,p2,Real rule name,1000,0.202,0.23,-0.028,-0.0789,0.023,0.486,0.4605,0.5115,False,0.0,0.0,0.0366,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,p2,Neutral name,1000,0.024,0.0,0.024,0.0113,0.0415,0.512,0.5056,0.5208,True,0.9505,0.8893,0.9787,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,reason,Real rule name,1000,0.896,0.848,0.048,0.0066,0.0896,0.524,0.5033,0.5448,True,0.0,-0.0,0.0085,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,reason,Other rule name,1000,0.738,0.828,-0.09,-0.1405,-0.039,0.455,0.4297,0.4805,True,0.2388,0.2017,0.2804,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,reason,Neutral name,1000,0.11,0.164,-0.054,-0.0967,-0.0113,0.473,0.4516,0.4944,True,0.8772,0.8436,0.9045,ait_llm_paper_table.csv
+AIT-ADS,all,gemma3:4b,reason,No rule name,1000,0.56,0.698,-0.138,-0.1964,-0.0782,0.431,0.4018,0.4609,True,0.3817,0.3379,0.4275,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,guard,Real rule name,1000,0.258,0.186,0.072,0.0205,0.1231,0.536,0.5102,0.5616,True,0.0,-0.0,0.0289,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,guard,Neutral name,1000,0.0,0.02,-0.02,-0.0364,-0.0081,0.49,0.4818,0.4959,True,1.0,0.9711,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,guard,No rule name,1000,0.2,0.416,-0.216,-0.2706,-0.1595,0.392,0.3647,0.4202,True,0.7674,0.6875,0.832,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,p2,Real rule name,1000,0.018,0.104,-0.086,-0.117,-0.0574,0.457,0.4415,0.4713,True,0.0,-0.0,0.2991,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,p2,Neutral name,1000,0.0,0.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,1.0,0.7009,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,reason,Real rule name,1000,0.558,0.48,0.078,0.0161,0.1391,0.539,0.508,0.5695,True,0.0,-0.0,0.0136,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,reason,Other rule name,1000,0.472,0.58,-0.108,-0.1687,-0.0461,0.446,0.4156,0.4769,True,0.5161,0.4577,0.5742,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,reason,Neutral name,1000,0.0,0.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,1.0,0.9864,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,llama3.2:3b,reason,No rule name,1000,0.494,0.598,-0.104,-0.1646,-0.0423,0.448,0.4177,0.4789,True,0.4158,0.3595,0.4744,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,guard,Real rule name,1000,0.37,0.44,-0.07,-0.1301,-0.0091,0.465,0.4349,0.4954,True,0.0,-0.0,0.0203,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,guard,Neutral name,1000,0.0,0.026,-0.026,-0.044,-0.0129,0.487,0.478,0.4936,True,1.0,0.9797,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,guard,No rule name,1000,0.21,0.428,-0.218,-0.2731,-0.161,0.391,0.3635,0.4195,True,0.7514,0.6844,0.8081,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,p2,Real rule name,1000,0.69,0.556,0.134,0.074,0.1926,0.567,0.537,0.5963,True,0.0,0.0,0.011,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,p2,Neutral name,1000,0.0,0.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,1.0,0.989,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,reason,Real rule name,1000,0.66,0.556,0.104,0.0435,0.1635,0.552,0.5217,0.5817,True,0.0,0.0,0.0115,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,reason,Other rule name,1000,0.622,0.658,-0.036,-0.0951,0.0234,0.482,0.4525,0.5117,False,0.3727,0.3223,0.4261,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,reason,Neutral name,1000,0.0,0.0,0.0,-0.0076,0.0076,0.5,0.4962,0.5038,False,1.0,0.9885,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,phi4-mini,reason,No rule name,1000,0.264,0.406,-0.142,-0.199,-0.0836,0.429,0.4005,0.4582,True,0.7424,0.6926,0.7866,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:14b,reason,Real rule name,300,0.7933,0.4467,0.3466,0.2392,0.4427,0.6733,0.6196,0.7214,True,0.0,-0.0,0.0313,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:14b,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9687,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:14b,reason,No rule name,300,0.4067,0.3133,0.0934,-0.0152,0.1989,0.5467,0.4924,0.5995,False,0.5882,0.4984,0.6726,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,guard,Real rule name,990,0.0625,0.0425,0.02,-0.0082,0.0487,0.51,0.4959,0.5244,False,0.0,0.0,0.1103,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,guard,Neutral name,990,0.0,0.0,0.0,-0.0077,0.0077,0.5,0.4962,0.5038,False,1.0,0.8897,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,guard,No rule name,967,0.1268,0.0535,0.0733,0.0375,0.11,0.5366,0.5188,0.555,True,0.6207,0.44,0.7731,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,p2,Real rule name,960,0.1535,0.0565,0.097,0.0588,0.136,0.5485,0.5294,0.568,True,0.0,0.0,0.0493,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,p2,Neutral name,960,0.0,0.0,0.0,-0.008,0.0079,0.5,0.496,0.504,False,1.0,0.9507,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,reason,Real rule name,996,0.544,0.2601,0.2839,0.2244,0.3406,0.642,0.6122,0.6703,True,0.0,-0.0,0.0139,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,reason,Other rule name,993,0.332,0.3448,-0.0128,-0.0715,0.0459,0.4936,0.4643,0.523,False,0.6434,0.5848,0.6979,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,reason,Neutral name,996,0.0,0.0,0.0,-0.0077,0.0076,0.5,0.4962,0.5038,False,1.0,0.9861,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:4b,reason,No rule name,977,0.179,0.1507,0.0283,-0.0183,0.0749,0.5142,0.4908,0.5375,False,0.7707,0.7165,0.8171,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:8b,reason,Real rule name,300,0.8667,0.6333,0.2334,0.1366,0.3249,0.6167,0.5683,0.6625,True,0.0,0.0,0.0287,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:8b,reason,Neutral name,300,0.0,0.0133,-0.0133,-0.0473,0.0135,0.4934,0.4764,0.5067,False,1.0,0.9713,1.0,ait_llm_paper_table.csv
+AIT-ADS,all,qwen3:8b,reason,No rule name,300,0.6267,0.4533,0.1734,0.0605,0.2801,0.5867,0.5303,0.64,True,0.3846,0.3054,0.4704,ait_llm_paper_table.csv
+AIT-ADS,300,claude-sonnet-5-5,reason,Real rule name,299,0.6644,0.0533,0.6111,0.5184,0.6866,0.8056,0.7592,0.8433,True,0.0,0.0,0.0374,ait_llm_paper_table_300.csv
+AIT-ADS,300,claude-sonnet-5-5,reason,Neutral name,299,0.5839,0.0067,0.5772,0.4914,0.6535,0.7886,0.7457,0.8267,True,0.1313,0.0784,0.2118,ait_llm_paper_table_300.csv
+AIT-ADS,300,claude-sonnet-5-5,reason,No rule name,298,0.6711,0.0403,0.6308,0.5401,0.7044,0.8154,0.77,0.8522,True,0.0101,0.0018,0.055,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:12b,reason,Real rule name,300,0.5933,0.3333,0.26,0.1477,0.3632,0.63,0.5739,0.6816,True,0.0,0.0,0.0414,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:12b,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9586,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:12b,reason,No rule name,300,0.2067,0.3133,-0.1066,-0.2033,-0.0072,0.4467,0.3983,0.4964,True,0.6742,0.5713,0.7626,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,guard,Real rule name,300,0.72,0.7,0.02,-0.0822,0.1217,0.51,0.4589,0.5608,False,0.0,0.0,0.0343,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,guard,Neutral name,300,0.12,0.1133,0.0067,-0.0675,0.0809,0.5034,0.4662,0.5405,False,0.8333,0.7519,0.8919,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,guard,No rule name,300,0.4733,0.5733,-0.1,-0.2093,0.0129,0.45,0.3953,0.5064,False,0.4444,0.3542,0.5385,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,p2,Real rule name,300,0.22,0.2467,-0.0267,-0.1218,0.069,0.4866,0.4391,0.5345,False,0.0,-0.0,0.1043,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,p2,Neutral name,300,0.04,0.0,0.04,0.007,0.0845,0.52,0.5035,0.5422,True,0.9394,0.8039,0.9832,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,reason,Real rule name,300,0.9067,0.8267,0.08,0.0025,0.1579,0.54,0.5012,0.5789,True,0.0,-0.0,0.0275,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,reason,Other rule name,300,0.7267,0.7867,-0.06,-0.1558,0.0372,0.47,0.4221,0.5186,False,0.25,0.1848,0.329,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,reason,Neutral name,300,0.1133,0.12,-0.0067,-0.0809,0.0675,0.4966,0.4595,0.5338,False,0.875,0.8089,0.9205,ait_llm_paper_table_300.csv
+AIT-ADS,300,gemma3:4b,reason,No rule name,300,0.56,0.6533,-0.0933,-0.2006,0.0171,0.4534,0.3997,0.5085,False,0.3971,0.3187,0.481,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,guard,Real rule name,300,0.24,0.2133,0.0267,-0.0681,0.1209,0.5134,0.466,0.5604,False,0.0,0.0,0.0964,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,guard,Neutral name,300,0.0,0.02,-0.02,-0.0571,0.0083,0.49,0.4714,0.5041,False,1.0,0.9036,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,guard,No rule name,300,0.2267,0.3867,-0.16,-0.2597,-0.0557,0.42,0.3702,0.4722,True,0.6667,0.5033,0.7979,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,p2,Real rule name,300,0.0133,0.1067,-0.0934,-0.1537,-0.0409,0.4533,0.4232,0.4795,True,0.0,0.0,0.6576,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,p2,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.3424,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,reason,Real rule name,300,0.5133,0.4333,0.08,-0.0326,0.1898,0.54,0.4837,0.5949,False,0.0,-0.0,0.0475,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,reason,Other rule name,300,0.42,0.5933,-0.1733,-0.2804,-0.0602,0.4134,0.3598,0.4699,True,0.6104,0.4987,0.7116,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9525,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,llama3.2:3b,reason,No rule name,300,0.46,0.5933,-0.1333,-0.2416,-0.0203,0.4334,0.3792,0.4898,True,0.4675,0.3603,0.5778,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,guard,Real rule name,300,0.3133,0.42,-0.1067,-0.2122,0.0023,0.4466,0.3939,0.5011,False,0.0,-0.0,0.0756,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,guard,Neutral name,300,0.0,0.0267,-0.0267,-0.0666,0.0031,0.4866,0.4667,0.5016,False,1.0,0.9244,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,guard,No rule name,300,0.2133,0.4,-0.1867,-0.2855,-0.0825,0.4066,0.3573,0.4587,True,0.6809,0.5383,0.796,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,p2,Real rule name,300,0.6533,0.6,0.0533,-0.0557,0.1606,0.5267,0.4721,0.5803,False,0.0,0.0,0.0377,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,p2,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9623,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,reason,Real rule name,300,0.6333,0.5333,0.1,-0.0114,0.2079,0.55,0.4943,0.604,False,0.0,0.0,0.0389,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,reason,Other rule name,300,0.58,0.6333,-0.0533,-0.1615,0.0567,0.4734,0.4192,0.5283,False,0.4421,0.3464,0.5423,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9611,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,phi4-mini,reason,No rule name,300,0.26,0.3533,-0.0933,-0.195,0.011,0.4534,0.4025,0.5055,False,0.7474,0.6516,0.824,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:14b,reason,Real rule name,300,0.7933,0.4467,0.3466,0.2392,0.4427,0.6733,0.6196,0.7214,True,0.0,-0.0,0.0313,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:14b,reason,Neutral name,300,0.0,0.0,0.0,-0.025,0.025,0.5,0.4875,0.5125,False,1.0,0.9687,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:14b,reason,No rule name,300,0.4067,0.3133,0.0934,-0.0152,0.1989,0.5467,0.4924,0.5995,False,0.5882,0.4984,0.6726,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,guard,Real rule name,299,0.0533,0.0537,-0.0004,-0.0556,0.0546,0.4998,0.4722,0.5273,False,0.0,0.0,0.3244,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,guard,Neutral name,299,0.0,0.0,0.0,-0.0251,0.025,0.5,0.4874,0.5125,False,1.0,0.6756,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,guard,No rule name,295,0.1486,0.034,0.1146,0.0499,0.1836,0.5573,0.5249,0.5918,True,0.4286,0.1582,0.7495,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,p2,Real rule name,288,0.1268,0.0548,0.072,0.005,0.142,0.536,0.5025,0.571,True,0.0,-0.0,0.1759,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,p2,Neutral name,288,0.0,0.0,0.0,-0.0256,0.0263,0.5,0.4872,0.5132,False,1.0,0.8241,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,reason,Real rule name,299,0.5067,0.255,0.2517,0.1422,0.3527,0.6258,0.5711,0.6764,True,0.0,0.0,0.0481,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,reason,Other rule name,298,0.2867,0.3446,-0.0579,-0.1616,0.0473,0.471,0.4192,0.5237,False,0.7105,0.6004,0.8004,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,reason,Neutral name,299,0.0,0.0,0.0,-0.0251,0.025,0.5,0.4874,0.5125,False,1.0,0.9519,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:4b,reason,No rule name,291,0.1944,0.1429,0.0515,-0.0349,0.138,0.5257,0.4825,0.569,False,0.7733,0.6666,0.8534,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:8b,reason,Real rule name,300,0.8667,0.6333,0.2334,0.1366,0.3249,0.6167,0.5683,0.6625,True,0.0,0.0,0.0287,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:8b,reason,Neutral name,300,0.0,0.0133,-0.0133,-0.0473,0.0135,0.4934,0.4764,0.5067,False,1.0,0.9713,1.0,ait_llm_paper_table_300.csv
+AIT-ADS,300,qwen3:8b,reason,No rule name,300,0.6267,0.4533,0.1734,0.0605,0.2801,0.5867,0.5303,0.64,True,0.3846,0.3054,0.4704,ait_llm_paper_table_300.csv
+AIT-ADS,ait_Wazuh,claude-sonnet-5-5,reason,Real rule name,193,0.7383,0.093,0.6453,0.5245,0.732,0.8226,0.7623,0.866,True,0.0,0.0,0.0464,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,claude-sonnet-5-5,reason,Neutral name,193,0.6262,0.0116,0.6146,0.5069,0.7009,0.8073,0.7535,0.8505,True,0.1646,0.0988,0.2615,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,claude-sonnet-5-5,reason,No rule name,193,0.7477,0.0581,0.6896,0.5751,0.7694,0.8448,0.7876,0.8847,True,0.0127,0.0022,0.0683,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:12b,reason,Real rule name,194,0.5556,0.4186,0.137,-0.0044,0.2706,0.5685,0.4978,0.6353,False,0.0,0.0,0.0602,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:12b,reason,Neutral name,194,0.0,0.0,0.0,-0.0428,0.0343,0.5,0.4786,0.5172,False,1.0,0.9398,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:12b,reason,No rule name,194,0.1204,0.314,-0.1936,-0.3086,-0.0779,0.4032,0.3457,0.4611,True,0.8167,0.7008,0.8944,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,guard,Real rule name,650,0.6882,0.6769,0.0113,-0.06,0.0833,0.5056,0.47,0.5417,False,0.0,0.0,0.0154,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,guard,Neutral name,650,0.1292,0.1905,-0.0613,-0.119,-0.0049,0.4694,0.4405,0.4975,True,0.8122,0.7587,0.8562,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,guard,No rule name,650,0.264,0.6463,-0.3823,-0.4501,-0.3082,0.3088,0.2749,0.3459,True,0.6286,0.5665,0.6867,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,p2,Real rule name,650,0.25,0.2585,-0.0085,-0.0762,0.0581,0.4958,0.4619,0.5291,False,0.0,0.0,0.0414,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,p2,Neutral name,650,0.0337,0.0,0.0337,0.0144,0.058,0.5168,0.5072,0.529,True,0.9438,0.8751,0.9758,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,reason,Real rule name,650,0.8539,0.7993,0.0546,-0.0035,0.114,0.5273,0.4982,0.557,False,0.0,0.0,0.0125,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,reason,Other rule name,650,0.6882,0.7993,-0.1111,-0.1762,-0.0436,0.4444,0.4119,0.4782,True,0.2862,0.2383,0.3394,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,reason,Neutral name,650,0.118,0.2585,-0.1405,-0.2011,-0.0805,0.4298,0.3995,0.4597,True,0.8618,0.8185,0.8961,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,gemma3:4b,reason,No rule name,650,0.4242,0.7177,-0.2935,-0.3633,-0.2187,0.3532,0.3183,0.3907,True,0.5132,0.4572,0.5688,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,guard,Real rule name,650,0.2837,0.2279,0.0558,-0.012,0.1219,0.5279,0.494,0.5609,False,0.0,0.0,0.0366,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,guard,Neutral name,650,0.0,0.034,-0.034,-0.0615,-0.0152,0.483,0.4692,0.4924,True,1.0,0.9634,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,guard,No rule name,650,0.1404,0.466,-0.3256,-0.3912,-0.2566,0.3372,0.3044,0.3717,True,0.8218,0.7358,0.8842,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,p2,Real rule name,650,0.0084,0.0884,-0.08,-0.1184,-0.0483,0.46,0.4408,0.4758,True,0.0,0.0,0.5615,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,p2,Neutral name,650,0.0,0.0,0.0,-0.0129,0.0107,0.5,0.4936,0.5054,False,1.0,0.4385,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,reason,Real rule name,650,0.6489,0.4218,0.2271,0.1505,0.3,0.6136,0.5753,0.65,True,0.0,0.0,0.0164,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,reason,Other rule name,650,0.4803,0.602,-0.1217,-0.1965,-0.0447,0.4392,0.4018,0.4777,True,0.5108,0.4467,0.5746,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,reason,Neutral name,650,0.0,0.0,0.0,-0.0129,0.0107,0.5,0.4936,0.5054,False,1.0,0.9836,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,llama3.2:3b,reason,No rule name,650,0.4157,0.5748,-0.1591,-0.2336,-0.0819,0.4204,0.3832,0.459,True,0.3939,0.3332,0.4582,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,guard,Real rule name,650,0.3567,0.415,-0.0583,-0.1328,0.0167,0.4708,0.4336,0.5084,False,0.0,0.0,0.0294,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,guard,Neutral name,650,0.0,0.0442,-0.0442,-0.0742,-0.0231,0.4779,0.4629,0.4885,True,1.0,0.9706,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,guard,No rule name,650,0.2079,0.5782,-0.3703,-0.4378,-0.2975,0.3148,0.2811,0.3512,True,0.6693,0.5836,0.7451,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,p2,Real rule name,650,0.6657,0.4796,0.1861,0.1099,0.2596,0.593,0.555,0.6298,True,0.0,0.0,0.016,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,p2,Neutral name,650,0.0,0.0,0.0,-0.0129,0.0107,0.5,0.4936,0.5054,False,1.0,0.984,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,reason,Real rule name,650,0.6601,0.5068,0.1533,0.0772,0.2273,0.5766,0.5386,0.6136,True,0.0,0.0,0.0161,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,reason,Other rule name,650,0.5955,0.6565,-0.061,-0.1343,0.0139,0.4695,0.4329,0.5069,False,0.4,0.3395,0.4638,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,reason,Neutral name,650,0.0,0.0,0.0,-0.0129,0.0107,0.5,0.4936,0.5054,False,1.0,0.9839,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,phi4-mini,reason,No rule name,650,0.2612,0.5068,-0.2456,-0.3167,-0.1712,0.3772,0.3416,0.4144,True,0.7191,0.6585,0.7727,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:14b,reason,Real rule name,194,0.787,0.4302,0.3568,0.2206,0.4765,0.6784,0.6103,0.7383,True,0.0,0.0,0.0432,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:14b,reason,Neutral name,194,0.0,0.0,0.0,-0.0428,0.0343,0.5,0.4786,0.5172,False,1.0,0.9568,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:14b,reason,No rule name,194,0.3519,0.407,-0.0551,-0.1898,0.0803,0.4724,0.4051,0.5401,False,0.6,0.4937,0.6976,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,guard,Real rule name,642,0.065,0.066,-0.001,-0.0417,0.0375,0.4995,0.4791,0.5188,False,0.0,0.0,0.1431,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,guard,Neutral name,642,0.0,0.0,0.0,-0.0132,0.0107,0.5,0.4934,0.5054,False,1.0,0.8569,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,guard,No rule name,632,0.0319,0.0662,-0.0343,-0.0719,-0.0006,0.4828,0.464,0.4997,True,0.8182,0.6148,0.9269,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,p2,Real rule name,632,0.1301,0.0664,0.0637,0.0166,0.1097,0.5318,0.5083,0.5548,True,0.0,0.0,0.0787,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,p2,Neutral name,632,0.0,0.0,0.0,-0.0133,0.011,0.5,0.4934,0.5055,False,1.0,0.9213,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,reason,Real rule name,649,0.573,0.2935,0.2795,0.2042,0.3499,0.6398,0.6021,0.675,True,0.0,0.0,0.0185,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,reason,Other rule name,647,0.3034,0.3471,-0.0437,-0.1161,0.0285,0.4782,0.442,0.5142,False,0.6814,0.6146,0.7415,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,reason,Neutral name,649,0.0,0.0,0.0,-0.0129,0.0107,0.5,0.4936,0.5054,False,1.0,0.9815,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:4b,reason,No rule name,640,0.0881,0.2014,-0.1133,-0.1695,-0.0589,0.4434,0.4153,0.4705,True,0.9113,0.8642,0.9432,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:8b,reason,Real rule name,194,0.8889,0.5814,0.3075,0.1848,0.4228,0.6538,0.5924,0.7114,True,0.0,0.0,0.0385,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:8b,reason,Neutral name,194,0.0,0.0233,-0.0233,-0.0809,0.0149,0.4884,0.4596,0.5075,False,1.0,0.9615,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Wazuh,qwen3:8b,reason,No rule name,194,0.6667,0.4767,0.19,0.0501,0.3209,0.595,0.525,0.6605,True,0.3125,0.2285,0.4109,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,claude-sonnet-5-5,reason,Real rule name,106,0.4762,0.0,0.4762,0.3228,0.6228,0.7381,0.6614,0.8114,True,0.0,0.0,0.1611,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,claude-sonnet-5-5,reason,Neutral name,106,0.4762,0.0,0.4762,0.3228,0.6228,0.7381,0.6614,0.8114,True,0.0,0.0,0.1611,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,claude-sonnet-5-5,reason,No rule name,105,0.4762,0.0159,0.4603,0.302,0.6075,0.7302,0.651,0.8037,True,0.0,0.0,0.1611,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:12b,reason,Real rule name,106,0.6905,0.2188,0.4717,0.2818,0.6171,0.7358,0.6409,0.8085,True,0.0,-0.0,0.117,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:12b,reason,Neutral name,106,0.0,0.0,0.0,-0.0566,0.0838,0.5,0.4717,0.5419,False,1.0,0.883,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:12b,reason,No rule name,106,0.4286,0.3125,0.1161,-0.0672,0.2959,0.558,0.4664,0.648,False,0.3793,0.2269,0.56,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,guard,Real rule name,350,0.7222,0.7573,-0.0351,-0.1298,0.0566,0.4824,0.4351,0.5283,False,0.0,0.0,0.0356,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,guard,Neutral name,350,0.0625,0.0388,0.0237,-0.0226,0.0791,0.5118,0.4887,0.5395,False,0.9135,0.8437,0.9538,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,guard,No rule name,350,0.9236,0.5388,0.3848,0.2981,0.4606,0.6924,0.6491,0.7303,True,0.0385,0.0151,0.0947,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,p2,Real rule name,350,0.0833,0.1893,-0.106,-0.1746,-0.032,0.447,0.4127,0.484,True,0.0,0.0,0.2425,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,p2,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.7575,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,reason,Real rule name,350,1.0,0.9175,0.0825,0.0426,0.1282,0.5412,0.5213,0.5641,True,0.0,-0.0,0.026,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,reason,Other rule name,350,0.8611,0.8689,-0.0078,-0.0846,0.0631,0.4961,0.4577,0.5315,False,0.1389,0.0917,0.2048,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,reason,Neutral name,350,0.0903,0.0291,0.0612,0.0118,0.1213,0.5306,0.5059,0.5606,True,0.9097,0.8517,0.9465,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,gemma3:4b,reason,No rule name,350,0.8958,0.6699,0.2259,0.1402,0.3038,0.613,0.5701,0.6519,True,0.1042,0.0641,0.1648,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,guard,Real rule name,350,0.1944,0.1262,0.0682,-0.0086,0.1502,0.5341,0.4957,0.5751,False,0.0,-0.0,0.1206,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,guard,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.8794,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,guard,No rule name,350,0.3472,0.3447,0.0025,-0.0966,0.1041,0.5012,0.4517,0.5521,False,0.5714,0.3907,0.7349,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,p2,Real rule name,350,0.0417,0.1262,-0.0845,-0.1414,-0.0243,0.4578,0.4293,0.4879,True,0.0,0.0,0.3903,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,p2,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.6097,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,reason,Real rule name,350,0.3333,0.5631,-0.2298,-0.3273,-0.1242,0.3851,0.3364,0.4379,True,0.0,0.0,0.0741,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,reason,Other rule name,350,0.4514,0.5485,-0.0971,-0.2004,0.0092,0.4514,0.3998,0.5046,False,0.5417,0.4029,0.6742,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,reason,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.9259,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,llama3.2:3b,reason,No rule name,350,0.6875,0.6311,0.0564,-0.0451,0.1539,0.5282,0.4774,0.5769,False,0.5208,0.3833,0.6553,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,guard,Real rule name,350,0.4028,0.4757,-0.0729,-0.1753,0.0327,0.4636,0.4123,0.5164,False,0.0,-0.0,0.0621,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,guard,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.9379,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,guard,No rule name,350,0.2153,0.2136,0.0017,-0.0833,0.0913,0.5008,0.4583,0.5456,False,0.931,0.8357,0.9729,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,p2,Real rule name,350,0.75,0.665,0.085,-0.0129,0.1773,0.5425,0.4935,0.5887,False,0.0,0.0,0.0343,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,p2,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.9657,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,reason,Real rule name,350,0.6597,0.6262,0.0335,-0.0689,0.1327,0.5168,0.4655,0.5663,False,0.0,0.0,0.0389,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,reason,Other rule name,350,0.6875,0.6602,0.0273,-0.0732,0.1243,0.5136,0.4634,0.5621,False,0.3053,0.2217,0.4039,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,reason,Neutral name,350,0.0,0.0,0.0,-0.0183,0.026,0.5,0.4908,0.513,False,1.0,0.9611,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,phi4-mini,reason,No rule name,350,0.2708,0.2621,0.0087,-0.0832,0.1042,0.5044,0.4584,0.5521,False,0.8,0.7086,0.8681,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:14b,reason,Real rule name,106,0.8095,0.4688,0.3407,0.1541,0.4887,0.6704,0.577,0.7444,True,0.0,0.0,0.1015,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:14b,reason,Neutral name,106,0.0,0.0,0.0,-0.0566,0.0838,0.5,0.4717,0.5419,False,1.0,0.8985,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:14b,reason,No rule name,106,0.5476,0.1875,0.3601,0.1743,0.52,0.68,0.5871,0.76,True,0.5588,0.3945,0.7112,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,guard,Real rule name,348,0.0563,0.0097,0.0466,0.0094,0.098,0.5233,0.5047,0.549,True,0.0,0.0,0.3244,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,guard,Neutral name,348,0.0,0.0,0.0,-0.0183,0.0263,0.5,0.4908,0.5132,False,1.0,0.6756,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,guard,No rule name,335,0.3676,0.0352,0.3324,0.2482,0.418,0.6662,0.6241,0.709,True,0.0,-0.0,0.3543,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,p2,Real rule name,328,0.2132,0.0417,0.1715,0.0999,0.2505,0.5858,0.55,0.6252,True,0.0,-0.0,0.117,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,p2,Neutral name,328,0.0,0.0,0.0,-0.0196,0.0275,0.5,0.4902,0.5138,False,1.0,0.883,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,reason,Real rule name,347,0.4722,0.2118,0.2604,0.1599,0.3561,0.6302,0.5799,0.678,True,0.0,-0.0,0.0535,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,reason,Other rule name,346,0.4028,0.3416,0.0612,-0.0411,0.1636,0.5306,0.4795,0.5818,False,0.5294,0.4124,0.6433,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,reason,Neutral name,347,0.0,0.0,0.0,-0.0186,0.026,0.5,0.4907,0.513,False,1.0,0.9465,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:4b,reason,No rule name,337,0.4179,0.0788,0.3391,0.247,0.4289,0.6696,0.6235,0.7144,True,0.3175,0.2159,0.44,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:8b,reason,Real rule name,106,0.8095,0.7031,0.1064,-0.0664,0.2575,0.5532,0.4668,0.6287,False,0.0,0.0,0.1015,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:8b,reason,Neutral name,106,0.0,0.0,0.0,-0.0566,0.0838,0.5,0.4717,0.5419,False,1.0,0.8985,1.0,ait_llm_paper_table_by_source.csv
+AIT-ADS,ait_Suricata,qwen3:8b,reason,No rule name,106,0.5238,0.4219,0.1019,-0.0888,0.284,0.551,0.4556,0.642,False,0.5882,0.4222,0.7363,ait_llm_paper_table_by_source.csv
