@@ -61,7 +61,7 @@ Local (Ollama, temperature 0): qwen3:4b, gemma3:4b, llama3.2:3b, phi4-mini on th
 - The neutral name is itself a cue; "No rule name" is the cue-free comparison.
 - AIT-ADS attacks are mostly reconnaissance and exfiltration; privilege-escalation alerts are rare.
 - Claude: 300 alerts per dataset, non-deterministic sampling, possible training exposure to public benchmarks.
-- `results/ait_label_check.csv`: 50 alerts awaiting a hand check (`your_label`).
+- AIT-ADS labels are derived from the authors' per-event ground truth (scripted attacks), not hand-labelled. No SOC analyst is available for the 50-alert hand check (`results/ait_label_check.csv`, optional; only a colleague on this machine could fill it). Instead: `src/analysis/ait_label_sensitivity.py` (2026-12-08) shows the AIT-ADS results hold on rules with a single label, on mixed-label rules, without login/sudo/UID rules, when any one scenario is left out, and with 10% of labels flipped at random.
 
 ## Rules for this project
 
