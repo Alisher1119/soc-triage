@@ -1,0 +1,15 @@
+dataset,model,n_withdrawn,echoes_name,failed_means_benign
+AIT-ADS,gemma3:12b,89,1.0,0.0
+AIT-ADS,gemma3:4b,393,0.514,0.3
+AIT-ADS,llama3.2:3b,279,1.0,0.0
+AIT-ADS,phi4-mini,330,1.0,0.0
+AIT-ADS,qwen3:14b,119,1.0,0.0
+AIT-ADS,qwen3:4b,272,1.0,0.0
+AIT-ADS,qwen3:8b,130,1.0,0.0
+SecAlertBench,gemma3:12b,52,0.462,0.423
+SecAlertBench,gemma3:4b,170,0.065,0.676
+SecAlertBench,llama3.2:3b,304,0.128,0.638
+SecAlertBench,phi4-mini,347,0.605,0.207
+SecAlertBench,qwen3:14b,65,0.092,0.723
+SecAlertBench,qwen3:4b,188,0.388,0.484
+SecAlertBench,qwen3:8b,37,0.216,0.054

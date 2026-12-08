@@ -16,3 +16,7 @@ src/export_incident_alerts.py
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# model reasons quoting alert evidence (derived from runs/); keep local
+results/analysis/qualitative_examples.csv
+results/analysis/qualitative_examples_top.md
