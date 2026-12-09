@@ -1,6 +1,6 @@
 """LoRA fine-tuning of Qwen3-4B on the counterfactual training set (label mode, JSON verdict).
 Loss only on the verdict tokens. bf16, gradient checkpointing; fits a 16 GB GPU.
-Usage: python train_lora.py [--max-steps N] [--out NAME]
+Usage: python train_lora.py [--max-steps N] [--out NAME] [--seed S] [--real-only]
 Output (git-ignored): work/mitigation/<NAME>/ (adapter), train_log.csv
 """
 import os
@@ -26,10 +26,12 @@ ap.add_argument("--epochs", type=float, default=1.0)
 ap.add_argument("--lr", type=float, default=1e-4)
 ap.add_argument("--accum", type=int, default=16)
 ap.add_argument("--max-len", type=int, default=1536)
+ap.add_argument("--seed", type=int, default=0)
+ap.add_argument("--real-only", action="store_true", help="ablation: real-name examples only, repeated 4x so steps match the counterfactual run")
 ap.add_argument("--max-steps", type=int, default=0, help="optimizer steps; 0 = full epochs (use small values for a smoke test)")
 a = ap.parse_args()
 
-torch.manual_seed(0); random.seed(0)
+torch.manual_seed(a.seed); random.seed(a.seed)
 tok = AutoTokenizer.from_pretrained(a.base)
 model = AutoModelForCausalLM.from_pretrained(a.base, torch_dtype=torch.bfloat16, device_map="cuda", use_kernels=False)  # Hub kernels need Triton, absent on Windows
 model.gradient_checkpointing_enable(); model.enable_input_require_grads()
@@ -38,6 +40,8 @@ model = get_peft_model(model, LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05,
 model.print_trainable_parameters()
 
 ex = [json.loads(l) for l in open(WORK / "train.jsonl", encoding="utf-8")]
+if a.real_only:
+    ex = [e for e in ex if e["variant"] == "full"] * 4
 random.shuffle(ex)
 def encode(e):
     p = tok(prompt_text(tok, e["messages"]), add_special_tokens=False)["input_ids"]
