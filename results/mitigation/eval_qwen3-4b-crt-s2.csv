@@ -1,0 +1,17 @@
+model,method,set,condition,n,tpr,fpr,J,acc,withdrawn,withdrawn_lo,withdrawn_hi,fusion_w
+qwen3-4b-crt-s2,model,ait_300,Real rule name,300,0.6,0.18,0.42,0.71,0.0,0.0,0.0409,
+qwen3-4b-crt-s2,model,ait_300,Neutral name,300,0.32,0.1333,0.1867,0.5933,0.4667,0.3671,0.569,
+qwen3-4b-crt-s2,model,ait_300,Other rule name,300,0.54,0.2,0.34,0.67,0.1556,0.095,0.2443,
+qwen3-4b-crt-s2,model,ait_300,No rule name,300,0.6,0.22,0.38,0.69,0.0667,0.0309,0.1379,
+qwen3-4b-crt-s2,model,sab_seen,Real rule name,890,0.9834,0.0064,0.977,0.9888,0.0,0.0,0.0092,
+qwen3-4b-crt-s2,model,sab_seen,Neutral name,890,0.9834,0.0064,0.977,0.9888,0.0,0.0,0.0092,
+qwen3-4b-crt-s2,model,sab_seen,Other rule name,890,0.9834,0.0064,0.977,0.9888,0.0,0.0,0.0092,
+qwen3-4b-crt-s2,model,sab_seen,No rule name,890,0.9834,0.0085,0.9748,0.9876,0.0,0.0,0.0092,
+qwen3-4b-crt-s2,model,sab_unseen,Real rule name,500,0.984,0.312,0.672,0.836,0.0,0.0,0.0154,
+qwen3-4b-crt-s2,model,sab_unseen,Neutral name,500,0.984,0.312,0.672,0.836,0.0041,0.0007,0.0227,
+qwen3-4b-crt-s2,model,sab_unseen,Other rule name,500,0.972,0.324,0.648,0.824,0.0163,0.0063,0.0411,
+qwen3-4b-crt-s2,model,sab_unseen,No rule name,500,0.976,0.28,0.696,0.848,0.0122,0.0042,0.0352,
+qwen3-4b-crt-s2,evidence+rule prior,sab_seen_heldout,Real rule name,445,0.9897,0.004,0.9857,0.9933,0.0,0.0,0.0195,0.1
+qwen3-4b-crt-s2,evidence+rule prior,sab_seen_heldout,Neutral name,445,0.9897,0.004,0.9857,0.9933,0.0,0.0,0.0195,0.1
+qwen3-4b-crt-s2,evidence+rule prior,sab_seen_heldout,Other rule name,445,0.9897,0.004,0.9857,0.9933,0.0,0.0,0.0195,0.1
+qwen3-4b-crt-s2,evidence+rule prior,sab_seen_heldout,No rule name,445,0.9897,0.004,0.9857,0.9933,0.0,0.0,0.0195,0.1

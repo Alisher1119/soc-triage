@@ -1,0 +1,5 @@
+dataset,condition,n_caught_by_both,withdrawn_single,withdrawn_evidence_first,diff,diff_lo,diff_hi
+sab,swap_neutral,143,0.105,0.126,0.021,-0.007,0.056
+sab,swap_wrong,143,0.084,0.035,-0.049,-0.091,-0.014
+ait,swap_neutral,92,0.402,0.283,-0.12,-0.217,-0.022
+ait,swap_wrong,92,0.228,0.152,-0.076,-0.163,0.011

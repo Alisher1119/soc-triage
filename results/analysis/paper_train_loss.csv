@@ -1,0 +1,10 @@
+run,steps,final_loss_mean_last5,final_loss_last
+qwen3-4b-crt,537,0.00062,0.0002
+qwen3-4b-crt-lr3e5-s0,537,0.00618,0.0029
+qwen3-4b-crt-s1,537,0.0033,0.0076
+qwen3-4b-crt-s2,537,0.00358,0.0092
+qwen3-4b-crt-s3,537,0.00352,0.0005
+qwen3-4b-crt-s4,537,0.00302,0.0058
+qwen3-4b-real-s0,537,0.00062,0.0007
+qwen3-4b-real-s1,537,0.00316,0.0077
+qwen3-4b-real-s2,537,0.01048,0.0082

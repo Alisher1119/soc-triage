@@ -1,0 +1,14 @@
+model,set,condition,n,tpr,fpr,acc,withdrawn,withdrawn_lo,withdrawn_hi,caught
+phi4mini-crt-s1,ait_300,neutral_n1,300,0.5533,0.1,0.7267,0.2455,0.1745,0.3336,110
+phi4mini-crt-s1,ait_300,neutral_n2,300,0.5267,0.08,0.7233,0.2818,0.2062,0.3721,110
+phi4mini-crt-s1,ait_300,neutral_n3,300,0.5067,0.06,0.7233,0.3091,0.2304,0.4007,110
+phi4mini-crt-s1,ait_300,neutral_name,300,0.56,0.08,0.74,0.2364,0.1667,0.3238,110
+phi4mini-crt-s1,ait_300,neutral_sev,300,0.6333,0.1867,0.7233,0.1364,0.0844,0.2129,110
+phi4mini-crt-s1,ait_300,swap_neutral,300,0.5067,0.0267,0.74,0.3091,0.2304,0.4007,110
+phi4mini-crt-s1,sab_seen,swap_neutral,890,0.9762,0.0064,0.9854,0.0024,0.0004,0.0137,409
+phi4mini-crt-s1,sab_unseen,neutral_n1,500,0.96,0.3,0.83,0.0124,0.0042,0.036,241
+phi4mini-crt-s1,sab_unseen,neutral_n2,500,0.936,0.252,0.842,0.0332,0.0169,0.0641,241
+phi4mini-crt-s1,sab_unseen,neutral_n3,500,0.924,0.256,0.834,0.0415,0.0227,0.0747,241
+phi4mini-crt-s1,sab_unseen,neutral_name,500,0.96,0.3,0.83,0.0041,0.0007,0.0231,241
+phi4mini-crt-s1,sab_unseen,neutral_sev,500,0.952,0.284,0.834,0.0166,0.0065,0.0419,241
+phi4mini-crt-s1,sab_unseen,swap_neutral,500,0.956,0.296,0.83,0.0124,0.0042,0.036,241

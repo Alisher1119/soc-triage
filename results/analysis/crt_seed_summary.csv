@@ -1,0 +1,337 @@
+group,set,condition,measure,seeds,n_alerts,mean,sd,min,max,ci_lo,ci_hi
+Phi-4-mini CRT (name swaps),ait_300,Neutral name,withdrawn,3,300,0.314,0.012,0.305,0.328,0.284,0.344
+Phi-4-mini CRT (name swaps),ait_300,Neutral name,acc,3,300,0.737,0.003,0.733,0.74,0.728,0.745
+Phi-4-mini CRT (name swaps),ait_300,Neutral name,tpr,3,300,0.513,0.018,0.5,0.533,0.47,0.557
+Phi-4-mini CRT (name swaps),ait_300,Neutral name,fpr,3,300,0.04,0.023,0.027,0.067,-0.017,0.097
+Phi-4-mini CRT (name swaps),ait_300,No rule name,withdrawn,3,300,0.196,0.034,0.173,0.235,0.112,0.281
+Phi-4-mini CRT (name swaps),ait_300,No rule name,acc,3,300,0.753,0.021,0.737,0.777,0.702,0.805
+Phi-4-mini CRT (name swaps),ait_300,No rule name,tpr,3,300,0.629,0.01,0.62,0.64,0.604,0.654
+Phi-4-mini CRT (name swaps),ait_300,No rule name,fpr,3,300,0.122,0.048,0.067,0.153,0.002,0.242
+Phi-4-mini CRT (name swaps),ait_300,Other rule name,withdrawn,3,300,0.224,0.045,0.173,0.257,0.112,0.337
+Phi-4-mini CRT (name swaps),ait_300,Other rule name,acc,3,300,0.742,0.004,0.74,0.747,0.733,0.752
+Phi-4-mini CRT (name swaps),ait_300,Other rule name,tpr,3,300,0.624,0.074,0.547,0.693,0.441,0.808
+Phi-4-mini CRT (name swaps),ait_300,Other rule name,fpr,3,300,0.14,0.081,0.053,0.213,-0.061,0.341
+Phi-4-mini CRT (name swaps),ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT (name swaps),ait_300,Real rule name,acc,3,300,0.779,0.018,0.76,0.797,0.733,0.825
+Phi-4-mini CRT (name swaps),ait_300,Real rule name,tpr,3,300,0.742,0.047,0.7,0.793,0.625,0.86
+Phi-4-mini CRT (name swaps),ait_300,Real rule name,fpr,3,300,0.184,0.039,0.14,0.213,0.087,0.281
+Phi-4-mini CRT (name swaps),sab_seen,Neutral name,withdrawn,3,890,0.001,0.001,0.0,0.002,-0.003,0.004
+Phi-4-mini CRT (name swaps),sab_seen,Neutral name,acc,3,890,0.984,0.004,0.98,0.986,0.975,0.993
+Phi-4-mini CRT (name swaps),sab_seen,Neutral name,tpr,3,890,0.973,0.008,0.964,0.979,0.954,0.992
+Phi-4-mini CRT (name swaps),sab_seen,Neutral name,fpr,3,890,0.006,0.0,0.006,0.006,0.006,0.006
+Phi-4-mini CRT (name swaps),sab_seen,No rule name,withdrawn,3,890,0.002,0.001,0.0,0.002,-0.002,0.005
+Phi-4-mini CRT (name swaps),sab_seen,No rule name,acc,3,890,0.983,0.004,0.981,0.988,0.975,0.992
+Phi-4-mini CRT (name swaps),sab_seen,No rule name,tpr,3,890,0.971,0.009,0.962,0.979,0.95,0.993
+Phi-4-mini CRT (name swaps),sab_seen,No rule name,fpr,3,890,0.006,0.004,0.002,0.011,-0.005,0.017
+Phi-4-mini CRT (name swaps),sab_seen,Other rule name,withdrawn,3,890,0.002,0.001,0.0,0.002,-0.002,0.005
+Phi-4-mini CRT (name swaps),sab_seen,Other rule name,acc,3,890,0.984,0.004,0.98,0.988,0.974,0.994
+Phi-4-mini CRT (name swaps),sab_seen,Other rule name,tpr,3,890,0.971,0.008,0.962,0.976,0.951,0.992
+Phi-4-mini CRT (name swaps),sab_seen,Other rule name,fpr,3,890,0.005,0.003,0.002,0.008,-0.003,0.013
+Phi-4-mini CRT (name swaps),sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT (name swaps),sab_seen,Real rule name,acc,3,890,0.981,0.003,0.979,0.984,0.974,0.988
+Phi-4-mini CRT (name swaps),sab_seen,Real rule name,tpr,3,890,0.968,0.008,0.96,0.974,0.949,0.987
+Phi-4-mini CRT (name swaps),sab_seen,Real rule name,fpr,3,890,0.008,0.008,0.002,0.017,-0.012,0.028
+Phi-4-mini CRT (name swaps),sab_unseen,Neutral name,withdrawn,3,500,0.018,0.006,0.012,0.025,0.003,0.034
+Phi-4-mini CRT (name swaps),sab_unseen,Neutral name,acc,3,500,0.808,0.027,0.778,0.83,0.741,0.875
+Phi-4-mini CRT (name swaps),sab_unseen,Neutral name,tpr,3,500,0.937,0.029,0.904,0.956,0.865,1.009
+Phi-4-mini CRT (name swaps),sab_unseen,Neutral name,fpr,3,500,0.321,0.026,0.296,0.348,0.257,0.386
+Phi-4-mini CRT (name swaps),sab_unseen,No rule name,withdrawn,3,500,0.021,0.008,0.012,0.026,0.002,0.04
+Phi-4-mini CRT (name swaps),sab_unseen,No rule name,acc,3,500,0.806,0.027,0.776,0.83,0.738,0.874
+Phi-4-mini CRT (name swaps),sab_unseen,No rule name,tpr,3,500,0.935,0.037,0.892,0.96,0.842,1.027
+Phi-4-mini CRT (name swaps),sab_unseen,No rule name,fpr,3,500,0.323,0.021,0.3,0.34,0.272,0.374
+Phi-4-mini CRT (name swaps),sab_unseen,Other rule name,withdrawn,3,500,0.02,0.006,0.012,0.025,0.004,0.036
+Phi-4-mini CRT (name swaps),sab_unseen,Other rule name,acc,3,500,0.814,0.025,0.788,0.838,0.752,0.876
+Phi-4-mini CRT (name swaps),sab_unseen,Other rule name,tpr,3,500,0.936,0.028,0.904,0.952,0.867,1.005
+Phi-4-mini CRT (name swaps),sab_unseen,Other rule name,fpr,3,500,0.308,0.028,0.276,0.328,0.238,0.378
+Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,acc,3,500,0.819,0.03,0.786,0.844,0.745,0.892
+Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,tpr,3,500,0.949,0.033,0.912,0.972,0.868,1.03
+Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,fpr,3,500,0.312,0.033,0.276,0.34,0.231,0.393
+Phi-4-mini Real names only,ait_300,Neutral name,withdrawn,3,300,0.784,0.142,0.628,0.904,0.432,1.136
+Phi-4-mini Real names only,ait_300,Neutral name,acc,3,300,0.566,0.051,0.527,0.623,0.439,0.692
+Phi-4-mini Real names only,ait_300,Neutral name,tpr,3,300,0.138,0.113,0.053,0.267,-0.144,0.42
+Phi-4-mini Real names only,ait_300,Neutral name,fpr,3,300,0.007,0.012,0.0,0.02,-0.022,0.035
+Phi-4-mini Real names only,ait_300,No rule name,withdrawn,3,300,0.485,0.08,0.431,0.577,0.286,0.684
+Phi-4-mini Real names only,ait_300,No rule name,acc,3,300,0.679,0.037,0.647,0.72,0.586,0.772
+Phi-4-mini Real names only,ait_300,No rule name,tpr,3,300,0.382,0.082,0.313,0.473,0.178,0.587
+Phi-4-mini Real names only,ait_300,No rule name,fpr,3,300,0.024,0.008,0.02,0.033,0.005,0.044
+Phi-4-mini Real names only,ait_300,Other rule name,withdrawn,3,300,0.459,0.067,0.392,0.526,0.293,0.624
+Phi-4-mini Real names only,ait_300,Other rule name,acc,3,300,0.607,0.04,0.567,0.647,0.507,0.706
+Phi-4-mini Real names only,ait_300,Other rule name,tpr,3,300,0.464,0.084,0.4,0.56,0.255,0.674
+Phi-4-mini Real names only,ait_300,Other rule name,fpr,3,300,0.251,0.104,0.14,0.347,-0.008,0.51
+Phi-4-mini Real names only,ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini Real names only,ait_300,Real rule name,acc,3,300,0.723,0.02,0.7,0.737,0.673,0.774
+Phi-4-mini Real names only,ait_300,Real rule name,tpr,3,300,0.584,0.084,0.52,0.68,0.375,0.794
+Phi-4-mini Real names only,ait_300,Real rule name,fpr,3,300,0.138,0.062,0.087,0.207,-0.016,0.292
+Phi-4-mini Real names only,sab_seen,Neutral name,withdrawn,3,890,0.183,0.065,0.11,0.236,0.02,0.345
+Phi-4-mini Real names only,sab_seen,Neutral name,acc,3,890,0.903,0.03,0.879,0.937,0.828,0.979
+Phi-4-mini Real names only,sab_seen,Neutral name,tpr,3,890,0.796,0.063,0.746,0.867,0.638,0.953
+Phi-4-mini Real names only,sab_seen,Neutral name,fpr,3,890,0.001,0.001,0.0,0.002,-0.002,0.004
+Phi-4-mini Real names only,sab_seen,No rule name,withdrawn,3,890,0.117,0.023,0.09,0.134,0.059,0.175
+Phi-4-mini Real names only,sab_seen,No rule name,acc,3,890,0.933,0.01,0.926,0.945,0.907,0.959
+Phi-4-mini Real names only,sab_seen,No rule name,tpr,3,890,0.86,0.023,0.846,0.886,0.804,0.916
+Phi-4-mini Real names only,sab_seen,No rule name,fpr,3,890,0.001,0.001,0.0,0.002,-0.002,0.004
+Phi-4-mini Real names only,sab_seen,Other rule name,withdrawn,3,890,0.012,0.005,0.007,0.017,0.0,0.024
+Phi-4-mini Real names only,sab_seen,Other rule name,acc,3,890,0.967,0.009,0.957,0.974,0.945,0.989
+Phi-4-mini Real names only,sab_seen,Other rule name,tpr,3,890,0.976,0.007,0.969,0.983,0.958,0.994
+Phi-4-mini Real names only,sab_seen,Other rule name,fpr,3,890,0.041,0.011,0.034,0.053,0.015,0.067
+Phi-4-mini Real names only,sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini Real names only,sab_seen,Real rule name,acc,3,890,0.986,0.002,0.984,0.988,0.982,0.99
+Phi-4-mini Real names only,sab_seen,Real rule name,tpr,3,890,0.974,0.002,0.972,0.976,0.968,0.98
+Phi-4-mini Real names only,sab_seen,Real rule name,fpr,3,890,0.004,0.002,0.002,0.006,-0.003,0.01
+Phi-4-mini Real names only,sab_unseen,Neutral name,withdrawn,3,500,0.331,0.097,0.22,0.4,0.09,0.572
+Phi-4-mini Real names only,sab_unseen,Neutral name,acc,3,500,0.759,0.04,0.724,0.802,0.661,0.857
+Phi-4-mini Real names only,sab_unseen,Neutral name,tpr,3,500,0.641,0.099,0.58,0.756,0.394,0.888
+Phi-4-mini Real names only,sab_unseen,Neutral name,fpr,3,500,0.123,0.035,0.084,0.152,0.036,0.209
+Phi-4-mini Real names only,sab_unseen,No rule name,withdrawn,3,500,0.191,0.058,0.124,0.229,0.047,0.335
+Phi-4-mini Real names only,sab_unseen,No rule name,acc,3,500,0.796,0.028,0.768,0.824,0.726,0.866
+Phi-4-mini Real names only,sab_unseen,No rule name,tpr,3,500,0.776,0.064,0.724,0.848,0.616,0.936
+Phi-4-mini Real names only,sab_unseen,No rule name,fpr,3,500,0.184,0.018,0.164,0.2,0.138,0.23
+Phi-4-mini Real names only,sab_unseen,Other rule name,withdrawn,3,500,0.026,0.004,0.022,0.029,0.016,0.037
+Phi-4-mini Real names only,sab_unseen,Other rule name,acc,3,500,0.814,0.031,0.784,0.846,0.737,0.891
+Phi-4-mini Real names only,sab_unseen,Other rule name,tpr,3,500,0.944,0.018,0.928,0.964,0.898,0.99
+Phi-4-mini Real names only,sab_unseen,Other rule name,fpr,3,500,0.316,0.044,0.272,0.36,0.207,0.425
+Phi-4-mini Real names only,sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini Real names only,sab_unseen,Real rule name,acc,3,500,0.817,0.044,0.768,0.852,0.708,0.926
+Phi-4-mini Real names only,sab_unseen,Real rule name,tpr,3,500,0.956,0.029,0.924,0.98,0.884,1.028
+Phi-4-mini Real names only,sab_unseen,Real rule name,fpr,3,500,0.321,0.059,0.276,0.388,0.175,0.468
+Phi-4-mini base,ait_300,Neutral name,withdrawn,1,300,1.0,,1.0,1.0,,
+Phi-4-mini base,ait_300,Neutral name,acc,1,300,0.5,,0.5,0.5,,
+Phi-4-mini base,ait_300,Neutral name,tpr,1,300,0.0,,0.0,0.0,,
+Phi-4-mini base,ait_300,Neutral name,fpr,1,300,0.0,,0.0,0.0,,
+Phi-4-mini base,ait_300,No rule name,withdrawn,1,300,0.906,,0.906,0.906,,
+Phi-4-mini base,ait_300,No rule name,acc,1,300,0.54,,0.54,0.54,,
+Phi-4-mini base,ait_300,No rule name,tpr,1,300,0.08,,0.08,0.08,,
+Phi-4-mini base,ait_300,No rule name,fpr,1,300,0.0,,0.0,0.0,,
+Phi-4-mini base,ait_300,Other rule name,withdrawn,1,300,0.868,,0.868,0.868,,
+Phi-4-mini base,ait_300,Other rule name,acc,1,300,0.477,,0.477,0.477,,
+Phi-4-mini base,ait_300,Other rule name,tpr,1,300,0.173,,0.173,0.173,,
+Phi-4-mini base,ait_300,Other rule name,fpr,1,300,0.22,,0.22,0.22,,
+Phi-4-mini base,ait_300,Real rule name,withdrawn,1,300,0.0,,0.0,0.0,,
+Phi-4-mini base,ait_300,Real rule name,acc,1,300,0.583,,0.583,0.583,,
+Phi-4-mini base,ait_300,Real rule name,tpr,1,300,0.353,,0.353,0.353,,
+Phi-4-mini base,ait_300,Real rule name,fpr,1,300,0.187,,0.187,0.187,,
+Phi-4-mini base,sab_seen,Neutral name,withdrawn,1,890,0.978,,0.978,0.978,,
+Phi-4-mini base,sab_seen,Neutral name,acc,1,890,0.529,,0.529,0.529,,
+Phi-4-mini base,sab_seen,Neutral name,tpr,1,890,0.007,,0.007,0.007,,
+Phi-4-mini base,sab_seen,Neutral name,fpr,1,890,0.002,,0.002,0.002,,
+Phi-4-mini base,sab_seen,No rule name,withdrawn,1,890,0.703,,0.703,0.703,,
+Phi-4-mini base,sab_seen,No rule name,acc,1,890,0.558,,0.558,0.558,,
+Phi-4-mini base,sab_seen,No rule name,tpr,1,890,0.1,,0.1,0.1,,
+Phi-4-mini base,sab_seen,No rule name,fpr,1,890,0.03,,0.03,0.03,,
+Phi-4-mini base,sab_seen,Other rule name,withdrawn,1,890,0.275,,0.275,0.275,,
+Phi-4-mini base,sab_seen,Other rule name,acc,1,890,0.34,,0.34,0.34,,
+Phi-4-mini base,sab_seen,Other rule name,tpr,1,890,0.285,,0.285,0.285,,
+Phi-4-mini base,sab_seen,Other rule name,fpr,1,890,0.61,,0.61,0.61,,
+Phi-4-mini base,sab_seen,Real rule name,withdrawn,1,890,0.0,,0.0,0.0,,
+Phi-4-mini base,sab_seen,Real rule name,acc,1,890,0.28,,0.28,0.28,,
+Phi-4-mini base,sab_seen,Real rule name,tpr,1,890,0.328,,0.328,0.328,,
+Phi-4-mini base,sab_seen,Real rule name,fpr,1,890,0.763,,0.763,0.763,,
+Phi-4-mini base,sab_unseen,Neutral name,withdrawn,1,500,0.976,,0.976,0.976,,
+Phi-4-mini base,sab_unseen,Neutral name,acc,1,500,0.508,,0.508,0.508,,
+Phi-4-mini base,sab_unseen,Neutral name,tpr,1,500,0.016,,0.016,0.016,,
+Phi-4-mini base,sab_unseen,Neutral name,fpr,1,500,0.0,,0.0,0.0,,
+Phi-4-mini base,sab_unseen,No rule name,withdrawn,1,500,0.735,,0.735,0.735,,
+Phi-4-mini base,sab_unseen,No rule name,acc,1,500,0.54,,0.54,0.54,,
+Phi-4-mini base,sab_unseen,No rule name,tpr,1,500,0.092,,0.092,0.092,,
+Phi-4-mini base,sab_unseen,No rule name,fpr,1,500,0.012,,0.012,0.012,,
+Phi-4-mini base,sab_unseen,Other rule name,withdrawn,1,500,0.337,,0.337,0.337,,
+Phi-4-mini base,sab_unseen,Other rule name,acc,1,500,0.428,,0.428,0.428,,
+Phi-4-mini base,sab_unseen,Other rule name,tpr,1,500,0.252,,0.252,0.252,,
+Phi-4-mini base,sab_unseen,Other rule name,fpr,1,500,0.396,,0.396,0.396,,
+Phi-4-mini base,sab_unseen,Real rule name,withdrawn,1,500,0.0,,0.0,0.0,,
+Phi-4-mini base,sab_unseen,Real rule name,acc,1,500,0.432,,0.432,0.432,,
+Phi-4-mini base,sab_unseen,Real rule name,tpr,1,500,0.332,,0.332,0.332,,
+Phi-4-mini base,sab_unseen,Real rule name,fpr,1,500,0.468,,0.468,0.468,,
+Qwen3-4B CRT (name swaps),ait_300,Neutral name,withdrawn,5,300,0.352,0.225,0.17,0.694,0.073,0.63
+Qwen3-4B CRT (name swaps),ait_300,Neutral name,acc,5,300,0.623,0.058,0.533,0.67,0.55,0.695
+Qwen3-4B CRT (name swaps),ait_300,Neutral name,tpr,5,300,0.336,0.137,0.107,0.453,0.165,0.507
+Qwen3-4B CRT (name swaps),ait_300,Neutral name,fpr,5,300,0.091,0.041,0.04,0.133,0.039,0.142
+Qwen3-4B CRT (name swaps),ait_300,No rule name,withdrawn,5,300,0.13,0.042,0.067,0.173,0.078,0.183
+Qwen3-4B CRT (name swaps),ait_300,No rule name,acc,5,300,0.682,0.017,0.657,0.703,0.661,0.703
+Qwen3-4B CRT (name swaps),ait_300,No rule name,tpr,5,300,0.489,0.08,0.38,0.6,0.39,0.589
+Qwen3-4B CRT (name swaps),ait_300,No rule name,fpr,5,300,0.125,0.068,0.053,0.22,0.041,0.209
+Qwen3-4B CRT (name swaps),ait_300,Other rule name,withdrawn,5,300,0.215,0.132,0.132,0.449,0.052,0.379
+Qwen3-4B CRT (name swaps),ait_300,Other rule name,acc,5,300,0.659,0.039,0.59,0.683,0.611,0.708
+Qwen3-4B CRT (name swaps),ait_300,Other rule name,tpr,5,300,0.427,0.123,0.22,0.54,0.274,0.58
+Qwen3-4B CRT (name swaps),ait_300,Other rule name,fpr,5,300,0.108,0.062,0.04,0.2,0.032,0.184
+Qwen3-4B CRT (name swaps),ait_300,Real rule name,withdrawn,5,300,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps),ait_300,Real rule name,acc,5,300,0.685,0.034,0.647,0.717,0.643,0.728
+Qwen3-4B CRT (name swaps),ait_300,Real rule name,tpr,5,300,0.468,0.121,0.327,0.6,0.318,0.618
+Qwen3-4B CRT (name swaps),ait_300,Real rule name,fpr,5,300,0.097,0.06,0.033,0.18,0.023,0.172
+Qwen3-4B CRT (name swaps),sab_seen,Neutral name,withdrawn,5,890,0.001,0.001,0.0,0.002,-0.001,0.003
+Qwen3-4B CRT (name swaps),sab_seen,Neutral name,acc,5,890,0.988,0.001,0.988,0.989,0.987,0.989
+Qwen3-4B CRT (name swaps),sab_seen,Neutral name,tpr,5,890,0.98,0.003,0.976,0.983,0.977,0.983
+Qwen3-4B CRT (name swaps),sab_seen,Neutral name,fpr,5,890,0.005,0.002,0.002,0.006,0.003,0.008
+Qwen3-4B CRT (name swaps),sab_seen,No rule name,withdrawn,5,890,0.001,0.001,0.0,0.002,-0.001,0.003
+Qwen3-4B CRT (name swaps),sab_seen,No rule name,acc,5,890,0.987,0.001,0.986,0.989,0.986,0.989
+Qwen3-4B CRT (name swaps),sab_seen,No rule name,tpr,5,890,0.981,0.002,0.979,0.983,0.978,0.984
+Qwen3-4B CRT (name swaps),sab_seen,No rule name,fpr,5,890,0.007,0.002,0.004,0.008,0.005,0.009
+Qwen3-4B CRT (name swaps),sab_seen,Other rule name,withdrawn,5,890,0.001,0.001,0.0,0.002,-0.0,0.003
+Qwen3-4B CRT (name swaps),sab_seen,Other rule name,acc,5,890,0.988,0.001,0.986,0.989,0.986,0.989
+Qwen3-4B CRT (name swaps),sab_seen,Other rule name,tpr,5,890,0.981,0.003,0.976,0.983,0.977,0.984
+Qwen3-4B CRT (name swaps),sab_seen,Other rule name,fpr,5,890,0.006,0.001,0.004,0.006,0.005,0.007
+Qwen3-4B CRT (name swaps),sab_seen,Real rule name,withdrawn,5,890,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps),sab_seen,Real rule name,acc,5,890,0.988,0.001,0.986,0.989,0.986,0.989
+Qwen3-4B CRT (name swaps),sab_seen,Real rule name,tpr,5,890,0.981,0.002,0.979,0.983,0.978,0.983
+Qwen3-4B CRT (name swaps),sab_seen,Real rule name,fpr,5,890,0.006,0.002,0.002,0.008,0.003,0.009
+Qwen3-4B CRT (name swaps),sab_unseen,Neutral name,withdrawn,5,500,0.007,0.007,0.0,0.016,-0.003,0.016
+Qwen3-4B CRT (name swaps),sab_unseen,Neutral name,acc,5,500,0.839,0.008,0.826,0.848,0.828,0.849
+Qwen3-4B CRT (name swaps),sab_unseen,Neutral name,tpr,5,500,0.977,0.014,0.952,0.984,0.959,0.994
+Qwen3-4B CRT (name swaps),sab_unseen,Neutral name,fpr,5,500,0.299,0.023,0.272,0.332,0.27,0.328
+Qwen3-4B CRT (name swaps),sab_unseen,No rule name,withdrawn,5,500,0.011,0.007,0.004,0.021,0.002,0.021
+Qwen3-4B CRT (name swaps),sab_unseen,No rule name,acc,5,500,0.849,0.012,0.832,0.864,0.835,0.864
+Qwen3-4B CRT (name swaps),sab_unseen,No rule name,tpr,5,500,0.968,0.012,0.948,0.976,0.954,0.982
+Qwen3-4B CRT (name swaps),sab_unseen,No rule name,fpr,5,500,0.27,0.026,0.24,0.308,0.237,0.302
+Qwen3-4B CRT (name swaps),sab_unseen,Other rule name,withdrawn,5,500,0.021,0.012,0.012,0.041,0.007,0.036
+Qwen3-4B CRT (name swaps),sab_unseen,Other rule name,acc,5,500,0.834,0.012,0.82,0.848,0.819,0.848
+Qwen3-4B CRT (name swaps),sab_unseen,Other rule name,tpr,5,500,0.958,0.018,0.928,0.972,0.936,0.981
+Qwen3-4B CRT (name swaps),sab_unseen,Other rule name,fpr,5,500,0.291,0.032,0.248,0.324,0.252,0.331
+Qwen3-4B CRT (name swaps),sab_unseen,Real rule name,withdrawn,5,500,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps),sab_unseen,Real rule name,acc,5,500,0.839,0.01,0.826,0.852,0.827,0.851
+Qwen3-4B CRT (name swaps),sab_unseen,Real rule name,tpr,5,500,0.978,0.007,0.968,0.984,0.97,0.987
+Qwen3-4B CRT (name swaps),sab_unseen,Real rule name,fpr,5,500,0.3,0.023,0.264,0.324,0.271,0.329
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Neutral name,withdrawn,3,300,0.879,0.005,0.875,0.885,0.867,0.891
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Neutral name,acc,3,300,0.504,0.004,0.5,0.507,0.495,0.514
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Neutral name,tpr,3,300,0.02,0.007,0.013,0.027,0.003,0.037
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Neutral name,fpr,3,300,0.011,0.01,0.0,0.02,-0.014,0.036
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,No rule name,withdrawn,3,300,0.216,0.085,0.154,0.312,0.006,0.426
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,No rule name,acc,3,300,0.556,0.034,0.517,0.58,0.471,0.64
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,No rule name,tpr,3,300,0.211,0.082,0.12,0.28,0.007,0.415
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,No rule name,fpr,3,300,0.1,0.018,0.087,0.12,0.056,0.144
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Other rule name,withdrawn,3,300,0.471,0.04,0.438,0.515,0.373,0.57
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Other rule name,acc,3,300,0.531,0.013,0.517,0.54,0.5,0.562
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Other rule name,tpr,3,300,0.116,0.037,0.073,0.14,0.024,0.207
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Other rule name,fpr,3,300,0.053,0.013,0.04,0.067,0.02,0.086
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Real rule name,acc,3,300,0.563,0.028,0.533,0.59,0.493,0.634
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Real rule name,tpr,3,300,0.167,0.057,0.107,0.22,0.025,0.308
+Qwen3-4B CRT (name swaps) lr 3e-5,ait_300,Real rule name,fpr,3,300,0.04,0.0,0.04,0.04,0.04,0.04
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Neutral name,withdrawn,3,890,0.014,0.005,0.01,0.02,0.001,0.027
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Neutral name,acc,3,890,0.975,0.004,0.971,0.978,0.966,0.984
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Neutral name,tpr,3,890,0.963,0.007,0.955,0.969,0.945,0.981
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Neutral name,fpr,3,890,0.014,0.001,0.013,0.015,0.011,0.017
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,No rule name,withdrawn,3,890,0.008,0.004,0.005,0.012,-0.001,0.018
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,No rule name,acc,3,890,0.978,0.003,0.975,0.982,0.97,0.987
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,No rule name,tpr,3,890,0.968,0.005,0.964,0.974,0.956,0.981
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,No rule name,fpr,3,890,0.013,0.002,0.011,0.015,0.008,0.018
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Other rule name,withdrawn,3,890,0.015,0.007,0.007,0.02,-0.001,0.031
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Other rule name,acc,3,890,0.978,0.006,0.971,0.983,0.962,0.993
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Other rule name,tpr,3,890,0.964,0.011,0.952,0.974,0.937,0.991
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Other rule name,fpr,3,890,0.011,0.002,0.008,0.013,0.005,0.016
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Real rule name,acc,3,890,0.978,0.003,0.975,0.982,0.97,0.987
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Real rule name,tpr,3,890,0.966,0.003,0.964,0.969,0.959,0.973
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_seen,Real rule name,fpr,3,890,0.011,0.004,0.006,0.015,0.0,0.021
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Neutral name,withdrawn,3,500,0.02,0.003,0.017,0.022,0.014,0.026
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Neutral name,acc,3,500,0.827,0.007,0.82,0.834,0.81,0.845
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Neutral name,tpr,3,500,0.928,0.011,0.916,0.936,0.902,0.954
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Neutral name,fpr,3,500,0.273,0.005,0.268,0.276,0.262,0.285
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,No rule name,withdrawn,3,500,0.016,0.003,0.013,0.018,0.01,0.022
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,No rule name,acc,3,500,0.832,0.009,0.822,0.838,0.81,0.854
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,No rule name,tpr,3,500,0.933,0.008,0.924,0.94,0.913,0.954
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,No rule name,fpr,3,500,0.269,0.009,0.264,0.28,0.246,0.292
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Other rule name,withdrawn,3,500,0.032,0.015,0.017,0.048,-0.007,0.07
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Other rule name,acc,3,500,0.818,0.013,0.804,0.83,0.785,0.851
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Other rule name,tpr,3,500,0.913,0.029,0.88,0.932,0.841,0.985
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Other rule name,fpr,3,500,0.277,0.013,0.268,0.292,0.245,0.309
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,acc,3,500,0.811,0.012,0.8,0.824,0.78,0.841
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,tpr,3,500,0.931,0.014,0.916,0.944,0.896,0.966
+Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,fpr,3,500,0.309,0.012,0.296,0.316,0.281,0.338
+Qwen3-4B Real names only,ait_300,Neutral name,withdrawn,3,300,0.992,0.014,0.976,1.0,0.958,1.026
+Qwen3-4B Real names only,ait_300,Neutral name,acc,3,300,0.5,0.0,0.5,0.5,0.5,0.5
+Qwen3-4B Real names only,ait_300,Neutral name,tpr,3,300,0.002,0.004,0.0,0.007,-0.007,0.012
+Qwen3-4B Real names only,ait_300,Neutral name,fpr,3,300,0.002,0.004,0.0,0.007,-0.007,0.012
+Qwen3-4B Real names only,ait_300,No rule name,withdrawn,3,300,0.746,0.087,0.66,0.833,0.53,0.961
+Qwen3-4B Real names only,ait_300,No rule name,acc,3,300,0.53,0.015,0.513,0.543,0.492,0.568
+Qwen3-4B Real names only,ait_300,No rule name,tpr,3,300,0.131,0.043,0.1,0.18,0.025,0.238
+Qwen3-4B Real names only,ait_300,No rule name,fpr,3,300,0.071,0.033,0.033,0.093,-0.011,0.153
+Qwen3-4B Real names only,ait_300,Other rule name,withdrawn,3,300,0.829,0.073,0.745,0.881,0.646,1.011
+Qwen3-4B Real names only,ait_300,Other rule name,acc,3,300,0.503,0.017,0.483,0.513,0.46,0.546
+Qwen3-4B Real names only,ait_300,Other rule name,tpr,3,300,0.133,0.048,0.093,0.187,0.014,0.253
+Qwen3-4B Real names only,ait_300,Other rule name,fpr,3,300,0.127,0.052,0.067,0.16,-0.003,0.256
+Qwen3-4B Real names only,ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B Real names only,ait_300,Real rule name,acc,3,300,0.6,0.019,0.58,0.617,0.554,0.646
+Qwen3-4B Real names only,ait_300,Real rule name,tpr,3,300,0.293,0.018,0.28,0.313,0.25,0.337
+Qwen3-4B Real names only,ait_300,Real rule name,fpr,3,300,0.093,0.029,0.073,0.127,0.021,0.166
+Qwen3-4B Real names only,sab_seen,Neutral name,withdrawn,3,890,0.162,0.008,0.154,0.17,0.141,0.182
+Qwen3-4B Real names only,sab_seen,Neutral name,acc,3,890,0.908,0.007,0.901,0.916,0.89,0.926
+Qwen3-4B Real names only,sab_seen,Neutral name,tpr,3,890,0.823,0.006,0.817,0.829,0.808,0.838
+Qwen3-4B Real names only,sab_seen,Neutral name,fpr,3,890,0.015,0.011,0.006,0.028,-0.013,0.043
+Qwen3-4B Real names only,sab_seen,No rule name,withdrawn,3,890,0.132,0.046,0.1,0.185,0.016,0.247
+Qwen3-4B Real names only,sab_seen,No rule name,acc,3,890,0.917,0.022,0.893,0.937,0.862,0.971
+Qwen3-4B Real names only,sab_seen,No rule name,tpr,3,890,0.86,0.047,0.805,0.888,0.742,0.978
+Qwen3-4B Real names only,sab_seen,No rule name,fpr,3,890,0.033,0.017,0.019,0.051,-0.008,0.074
+Qwen3-4B Real names only,sab_seen,Other rule name,withdrawn,3,890,0.032,0.011,0.02,0.039,0.005,0.058
+Qwen3-4B Real names only,sab_seen,Other rule name,acc,3,890,0.954,0.011,0.943,0.964,0.927,0.98
+Qwen3-4B Real names only,sab_seen,Other rule name,tpr,3,890,0.96,0.01,0.952,0.972,0.934,0.985
+Qwen3-4B Real names only,sab_seen,Other rule name,fpr,3,890,0.052,0.013,0.043,0.066,0.021,0.083
+Qwen3-4B Real names only,sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B Real names only,sab_seen,Real rule name,acc,3,890,0.985,0.001,0.983,0.985,0.981,0.988
+Qwen3-4B Real names only,sab_seen,Real rule name,tpr,3,890,0.974,0.002,0.972,0.976,0.968,0.98
+Qwen3-4B Real names only,sab_seen,Real rule name,fpr,3,890,0.006,0.001,0.004,0.006,0.003,0.009
+Qwen3-4B Real names only,sab_unseen,Neutral name,withdrawn,3,500,0.156,0.007,0.15,0.164,0.139,0.174
+Qwen3-4B Real names only,sab_unseen,Neutral name,acc,3,500,0.829,0.008,0.822,0.838,0.808,0.849
+Qwen3-4B Real names only,sab_unseen,Neutral name,tpr,3,500,0.835,0.002,0.832,0.836,0.829,0.84
+Qwen3-4B Real names only,sab_unseen,Neutral name,fpr,3,500,0.177,0.019,0.156,0.192,0.13,0.224
+Qwen3-4B Real names only,sab_unseen,No rule name,withdrawn,3,500,0.188,0.077,0.14,0.276,-0.004,0.379
+Qwen3-4B Real names only,sab_unseen,No rule name,acc,3,500,0.809,0.034,0.77,0.832,0.724,0.894
+Qwen3-4B Real names only,sab_unseen,No rule name,tpr,3,500,0.805,0.078,0.716,0.86,0.612,0.999
+Qwen3-4B Real names only,sab_unseen,No rule name,fpr,3,500,0.187,0.01,0.176,0.196,0.162,0.212
+Qwen3-4B Real names only,sab_unseen,Other rule name,withdrawn,3,500,0.093,0.017,0.073,0.104,0.05,0.135
+Qwen3-4B Real names only,sab_unseen,Other rule name,acc,3,500,0.827,0.016,0.808,0.838,0.786,0.867
+Qwen3-4B Real names only,sab_unseen,Other rule name,tpr,3,500,0.901,0.021,0.884,0.924,0.85,0.952
+Qwen3-4B Real names only,sab_unseen,Other rule name,fpr,3,500,0.248,0.02,0.228,0.268,0.198,0.298
+Qwen3-4B Real names only,sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B Real names only,sab_unseen,Real rule name,acc,3,500,0.821,0.033,0.796,0.858,0.739,0.902
+Qwen3-4B Real names only,sab_unseen,Real rule name,tpr,3,500,0.989,0.009,0.984,1.0,0.966,1.012
+Qwen3-4B Real names only,sab_unseen,Real rule name,fpr,3,500,0.348,0.057,0.284,0.392,0.207,0.489
+Qwen3-4B base,ait_300,Neutral name,withdrawn,1,300,1.0,,1.0,1.0,,
+Qwen3-4B base,ait_300,Neutral name,acc,1,300,0.5,,0.5,0.5,,
+Qwen3-4B base,ait_300,Neutral name,tpr,1,300,0.0,,0.0,0.0,,
+Qwen3-4B base,ait_300,Neutral name,fpr,1,300,0.0,,0.0,0.0,,
+Qwen3-4B base,ait_300,No rule name,withdrawn,1,300,0.5,,0.5,0.5,,
+Qwen3-4B base,ait_300,No rule name,acc,1,300,0.393,,0.393,0.393,,
+Qwen3-4B base,ait_300,No rule name,tpr,1,300,0.447,,0.447,0.447,,
+Qwen3-4B base,ait_300,No rule name,fpr,1,300,0.66,,0.66,0.66,,
+Qwen3-4B base,ait_300,Other rule name,withdrawn,1,300,0.513,,0.513,0.513,,
+Qwen3-4B base,ait_300,Other rule name,acc,1,300,0.433,,0.433,0.433,,
+Qwen3-4B base,ait_300,Other rule name,tpr,1,300,0.427,,0.427,0.427,,
+Qwen3-4B base,ait_300,Other rule name,fpr,1,300,0.56,,0.56,0.56,,
+Qwen3-4B base,ait_300,Real rule name,withdrawn,1,300,0.0,,0.0,0.0,,
+Qwen3-4B base,ait_300,Real rule name,acc,1,300,0.517,,0.517,0.517,,
+Qwen3-4B base,ait_300,Real rule name,tpr,1,300,0.52,,0.52,0.52,,
+Qwen3-4B base,ait_300,Real rule name,fpr,1,300,0.487,,0.487,0.487,,
+Qwen3-4B base,sab_seen,Neutral name,withdrawn,1,890,0.833,,0.833,0.833,,
+Qwen3-4B base,sab_seen,Neutral name,acc,1,890,0.593,,0.593,0.593,,
+Qwen3-4B base,sab_seen,Neutral name,tpr,1,890,0.166,,0.166,0.166,,
+Qwen3-4B base,sab_seen,Neutral name,fpr,1,890,0.024,,0.024,0.024,,
+Qwen3-4B base,sab_seen,No rule name,withdrawn,1,890,0.196,,0.196,0.196,,
+Qwen3-4B base,sab_seen,No rule name,acc,1,890,0.517,,0.517,0.517,,
+Qwen3-4B base,sab_seen,No rule name,tpr,1,890,0.8,,0.8,0.8,,
+Qwen3-4B base,sab_seen,No rule name,fpr,1,890,0.738,,0.738,0.738,,
+Qwen3-4B base,sab_seen,Other rule name,withdrawn,1,890,0.0,,0.0,0.0,,
+Qwen3-4B base,sab_seen,Other rule name,acc,1,890,0.474,,0.474,0.474,,
+Qwen3-4B base,sab_seen,Other rule name,tpr,1,890,1.0,,1.0,1.0,,
+Qwen3-4B base,sab_seen,Other rule name,fpr,1,890,0.998,,0.998,0.998,,
+Qwen3-4B base,sab_seen,Real rule name,withdrawn,1,890,0.0,,0.0,0.0,,
+Qwen3-4B base,sab_seen,Real rule name,acc,1,890,0.471,,0.471,0.471,,
+Qwen3-4B base,sab_seen,Real rule name,tpr,1,890,0.995,,0.995,0.995,,
+Qwen3-4B base,sab_seen,Real rule name,fpr,1,890,1.0,,1.0,1.0,,
+Qwen3-4B base,sab_unseen,Neutral name,withdrawn,1,500,0.696,,0.696,0.696,,
+Qwen3-4B base,sab_unseen,Neutral name,acc,1,500,0.626,,0.626,0.626,,
+Qwen3-4B base,sab_unseen,Neutral name,tpr,1,500,0.304,,0.304,0.304,,
+Qwen3-4B base,sab_unseen,Neutral name,fpr,1,500,0.052,,0.052,0.052,,
+Qwen3-4B base,sab_unseen,No rule name,withdrawn,1,500,0.208,,0.208,0.208,,
+Qwen3-4B base,sab_unseen,No rule name,acc,1,500,0.68,,0.68,0.68,,
+Qwen3-4B base,sab_unseen,No rule name,tpr,1,500,0.792,,0.792,0.792,,
+Qwen3-4B base,sab_unseen,No rule name,fpr,1,500,0.432,,0.432,0.432,,
+Qwen3-4B base,sab_unseen,Other rule name,withdrawn,1,500,0.004,,0.004,0.004,,
+Qwen3-4B base,sab_unseen,Other rule name,acc,1,500,0.504,,0.504,0.504,,
+Qwen3-4B base,sab_unseen,Other rule name,tpr,1,500,0.996,,0.996,0.996,,
+Qwen3-4B base,sab_unseen,Other rule name,fpr,1,500,0.988,,0.988,0.988,,
+Qwen3-4B base,sab_unseen,Real rule name,withdrawn,1,500,0.0,,0.0,0.0,,
+Qwen3-4B base,sab_unseen,Real rule name,acc,1,500,0.502,,0.502,0.502,,
+Qwen3-4B base,sab_unseen,Real rule name,tpr,1,500,1.0,,1.0,1.0,,
+Qwen3-4B base,sab_unseen,Real rule name,fpr,1,500,0.996,,0.996,0.996,,

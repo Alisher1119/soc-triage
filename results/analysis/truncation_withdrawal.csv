@@ -1,0 +1,61 @@
+dataset,model,subset,caught,withdrawn
+SecAlertBench,claude-sonnet-5-5,all caught,149,0.087
+SecAlertBench,claude-sonnet-5-5,"caught, prompts fit",149,0.087
+SecAlertBench,claude-sonnet-5-5,"caught, nothing cut",147,0.088
+SecAlertBench,gemma3:12b,all caught,143,0.364
+SecAlertBench,gemma3:12b,"caught, prompts fit",143,0.364
+SecAlertBench,gemma3:12b,"caught, nothing cut",141,0.369
+SecAlertBench,gemma3:27b,all caught,150,0.173
+SecAlertBench,gemma3:27b,"caught, prompts fit",150,0.173
+SecAlertBench,gemma3:27b,"caught, nothing cut",148,0.176
+SecAlertBench,gemma3:4b,all caught,463,0.367
+SecAlertBench,gemma3:4b,"caught, prompts fit",462,0.366
+SecAlertBench,gemma3:4b,"caught, nothing cut",446,0.361
+SecAlertBench,llama3.2:3b,all caught,448,0.679
+SecAlertBench,llama3.2:3b,"caught, prompts fit",448,0.679
+SecAlertBench,llama3.2:3b,"caught, nothing cut",433,0.681
+SecAlertBench,phi4-mini,all caught,366,0.948
+SecAlertBench,phi4-mini,"caught, prompts fit",365,0.948
+SecAlertBench,phi4-mini,"caught, nothing cut",354,0.949
+SecAlertBench,qwen3:14b,all caught,139,0.468
+SecAlertBench,qwen3:14b,"caught, prompts fit",139,0.468
+SecAlertBench,qwen3:14b,"caught, nothing cut",137,0.474
+SecAlertBench,qwen3:30b-a3b,all caught,139,0.626
+SecAlertBench,qwen3:30b-a3b,"caught, prompts fit",139,0.626
+SecAlertBench,qwen3:30b-a3b,"caught, nothing cut",137,0.635
+SecAlertBench,qwen3:4b,all caught,467,0.403
+SecAlertBench,qwen3:4b,"caught, prompts fit",467,0.403
+SecAlertBench,qwen3:4b,"caught, nothing cut",450,0.4
+SecAlertBench,qwen3:8b,all caught,146,0.253
+SecAlertBench,qwen3:8b,"caught, prompts fit",146,0.253
+SecAlertBench,qwen3:8b,"caught, nothing cut",144,0.257
+AIT-ADS,claude-sonnet-5-5,all caught,99,0.131
+AIT-ADS,claude-sonnet-5-5,"caught, prompts fit",99,0.131
+AIT-ADS,claude-sonnet-5-5,"caught, nothing cut",99,0.131
+AIT-ADS,gemma3:12b,all caught,89,1.0
+AIT-ADS,gemma3:12b,"caught, prompts fit",89,1.0
+AIT-ADS,gemma3:12b,"caught, nothing cut",89,1.0
+AIT-ADS,gemma3:27b,all caught,94,0.979
+AIT-ADS,gemma3:27b,"caught, prompts fit",94,0.979
+AIT-ADS,gemma3:27b,"caught, nothing cut",94,0.979
+AIT-ADS,gemma3:4b,all caught,448,0.877
+AIT-ADS,gemma3:4b,"caught, prompts fit",448,0.877
+AIT-ADS,gemma3:4b,"caught, nothing cut",448,0.877
+AIT-ADS,llama3.2:3b,all caught,279,1.0
+AIT-ADS,llama3.2:3b,"caught, prompts fit",279,1.0
+AIT-ADS,llama3.2:3b,"caught, nothing cut",279,1.0
+AIT-ADS,phi4-mini,all caught,330,1.0
+AIT-ADS,phi4-mini,"caught, prompts fit",330,1.0
+AIT-ADS,phi4-mini,"caught, nothing cut",330,1.0
+AIT-ADS,qwen3:14b,all caught,119,1.0
+AIT-ADS,qwen3:14b,"caught, prompts fit",119,1.0
+AIT-ADS,qwen3:14b,"caught, nothing cut",119,1.0
+AIT-ADS,qwen3:30b-a3b,all caught,78,1.0
+AIT-ADS,qwen3:30b-a3b,"caught, prompts fit",78,1.0
+AIT-ADS,qwen3:30b-a3b,"caught, nothing cut",78,1.0
+AIT-ADS,qwen3:4b,all caught,272,1.0
+AIT-ADS,qwen3:4b,"caught, prompts fit",272,1.0
+AIT-ADS,qwen3:4b,"caught, nothing cut",272,1.0
+AIT-ADS,qwen3:8b,all caught,130,1.0
+AIT-ADS,qwen3:8b,"caught, prompts fit",130,1.0
+AIT-ADS,qwen3:8b,"caught, nothing cut",130,1.0

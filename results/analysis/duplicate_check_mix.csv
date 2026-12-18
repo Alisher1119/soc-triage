@@ -1,0 +1,3 @@
+part,n,n_attack,n_benign,attack_share,n_rules,share_key_mixed_label_in_train,acc_on_mixed_key,acc_on_pure_key,acc,tpr,fpr,f1,auc
+new_request,1028.9,140.1,888.8,0.1361,75.7,0.0,,0.9978,0.9978,0.992,0.0013,0.9918,0.9999
+seen_request,1468.1,608.9,859.2,0.4148,140.6,0.1029,0.773,0.9983,0.9752,0.9877,0.0336,0.9706,0.9981

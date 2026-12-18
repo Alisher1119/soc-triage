@@ -1,0 +1,17 @@
+model,variant,n,old_host,new_host,agreement,said_attack_old,said_attack_new,agreement_lo,agreement_hi
+gemma3:4b,full,200,untagged,DESKTOP-HC1R8KU,0.995,0.96,0.965,0.9722,0.9991
+gemma3:4b,swap_neutral,200,untagged,DESKTOP-HC1R8KU,0.945,0.635,0.64,0.9042,0.969
+llama3.2:3b,full,200,s1-Z790-AORUS-ELITE-AX,DESKTOP-HC1R8KU,0.99,0.915,0.925,0.9643,0.9973
+llama3.2:3b,swap_neutral,200,s1-Z790-AORUS-ELITE-AX,DESKTOP-HC1R8KU,1.0,0.16,0.16,0.9812,1.0
+phi4-mini,full,200,s1-Z790-AORUS-ELITE-AX,DESKTOP-HC1R8KU,0.995,0.785,0.79,0.9722,0.9991
+phi4-mini,swap_neutral,200,s1-Z790-AORUS-ELITE-AX,DESKTOP-HC1R8KU,1.0,0.035,0.035,0.9812,1.0
+qwen3:4b,full,200,untagged,DESKTOP-HC1R8KU,0.99,0.975,0.965,0.9643,0.9973
+qwen3:4b,swap_neutral,193,untagged,DESKTOP-HC1R8KU,0.964,0.373,0.389,0.927,0.9823
+gemma3:4b,withdrawn_neutral_old,95,,,0.347,,,0.2592,0.4474
+gemma3:4b,withdrawn_neutral_new,96,,,0.354,,,0.2658,0.4538
+llama3.2:3b,withdrawn_neutral_old,86,,,0.733,,,0.6305,0.8147
+llama3.2:3b,withdrawn_neutral_new,88,,,0.739,,,0.6382,0.8191
+phi4-mini,withdrawn_neutral_old,69,,,0.928,,,0.8413,0.9687
+phi4-mini,withdrawn_neutral_new,70,,,0.929,,,0.8434,0.9691
+qwen3:4b,withdrawn_neutral_old,97,,,0.402,,,0.31,0.5016
+qwen3:4b,withdrawn_neutral_new,97,,,0.371,,,0.2816,0.4705

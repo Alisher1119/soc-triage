@@ -1,0 +1,8 @@
+dataset,stage,alerts,attacks,rules
+SecAlertBench,processed release,8322,2496,241
+SecAlertBench,LLM sample,1000,500,152
+SecAlertBench,300 subset,300,150,91
+AIT-ADS,LLM sample,1000,500,56
+AIT-ADS,300 subset,300,150,50
+AIT-ADS,labelled pool (lab),2581691,1771136,57
+AIT-ADS,labelled pool (bl),6374,1779,57

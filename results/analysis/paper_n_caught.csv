@@ -1,0 +1,313 @@
+dataset,subset,sensor,model,mode,condition,n_alerts,n_caught,withdrawn,lo,hi
+sab,full,all,qwen3:4b,label,Other rule name,1000,500,0.0,0.0,0.0076
+sab,full,all,qwen3:4b,label,Neutral name,1000,500,0.294,0.2558,0.3354
+sab,full,all,qwen3:4b,label,No rule name,1000,500,0.06,0.0423,0.0844
+sab,full,all,qwen3:4b,reason,Other rule name,995,470,0.0255,0.0147,0.0441
+sab,full,all,qwen3:4b,reason,Neutral name,990,467,0.4026,0.3591,0.4477
+sab,full,all,qwen3:4b,reason,No rule name,990,469,0.1919,0.1588,0.23
+sab,full,all,gemma3:4b,label,Other rule name,1000,470,0.0383,0.0244,0.0597
+sab,full,all,gemma3:4b,label,Neutral name,1000,470,0.4936,0.4487,0.5387
+sab,full,all,gemma3:4b,label,No rule name,1000,470,0.5234,0.4782,0.5682
+sab,full,all,gemma3:4b,reason,Other rule name,1000,463,0.0562,0.0386,0.081
+sab,full,all,gemma3:4b,reason,Neutral name,1000,463,0.3672,0.3245,0.412
+sab,full,all,gemma3:4b,reason,No rule name,998,463,0.2894,0.25,0.3323
+sab,full,all,llama3.2:3b,label,Other rule name,1000,420,0.0667,0.0465,0.0947
+sab,full,all,llama3.2:3b,label,Neutral name,1000,420,0.8595,0.823,0.8895
+sab,full,all,llama3.2:3b,label,No rule name,1000,420,0.5357,0.4879,0.5829
+sab,full,all,phi4-mini,label,Other rule name,1000,136,0.2941,0.224,0.3755
+sab,full,all,phi4-mini,label,Neutral name,1000,136,0.9779,0.9372,0.9925
+sab,full,all,phi4-mini,label,No rule name,1000,136,0.6691,0.5863,0.7426
+sab,full,all,llama3.2:3b,reason,Other rule name,1000,448,0.0647,0.0454,0.0914
+sab,full,all,llama3.2:3b,reason,Neutral name,1000,448,0.6786,0.634,0.7201
+sab,full,all,llama3.2:3b,reason,No rule name,1000,448,0.4129,0.3683,0.4591
+sab,full,all,phi4-mini,reason,Other rule name,1000,366,0.1557,0.1222,0.1964
+sab,full,all,phi4-mini,reason,Neutral name,1000,366,0.9481,0.9203,0.9665
+sab,full,all,phi4-mini,reason,No rule name,1000,366,0.5847,0.5336,0.634
+sab,full,all,claude-sonnet-5-5,reason,Neutral name,300,149,0.0872,0.0517,0.1435
+sab,full,all,claude-sonnet-5-5,reason,No rule name,300,149,0.0134,0.0037,0.0476
+sab,full,all,qwen3:4b,guard,Neutral name,959,137,0.4088,0.33,0.4925
+sab,full,all,qwen3:4b,guard,No rule name,975,138,0.1812,0.1258,0.2538
+sab,full,all,gemma3:4b,guard,Neutral name,997,405,0.3012,0.2586,0.3476
+sab,full,all,gemma3:4b,guard,No rule name,999,405,0.1802,0.1459,0.2206
+sab,full,all,llama3.2:3b,guard,Neutral name,1000,344,0.4128,0.362,0.4655
+sab,full,all,llama3.2:3b,guard,No rule name,1000,344,0.2703,0.2261,0.3196
+sab,full,all,phi4-mini,guard,Neutral name,1000,150,0.72,0.6433,0.7857
+sab,full,all,phi4-mini,guard,No rule name,1000,150,0.46,0.3822,0.5398
+sab,full,all,qwen3:4b,p2,Neutral name,896,255,0.4431,0.3835,0.5045
+sab,full,all,gemma3:4b,p2,Neutral name,998,383,0.5901,0.5402,0.6382
+sab,full,all,llama3.2:3b,p2,Neutral name,1000,198,0.8889,0.8375,0.9255
+sab,full,all,phi4-mini,p2,Neutral name,1000,324,0.8611,0.8192,0.8946
+sab,full,all,qwen3:8b,reason,Neutral name,300,146,0.2534,0.1898,0.3297
+sab,full,all,qwen3:8b,reason,No rule name,300,146,0.1096,0.0686,0.1706
+sab,full,all,qwen3:14b,reason,Neutral name,300,139,0.4676,0.3867,0.5503
+sab,full,all,qwen3:14b,reason,No rule name,300,139,0.1151,0.0721,0.1788
+sab,full,all,gemma3:12b,reason,Neutral name,300,143,0.3636,0.2893,0.4451
+sab,full,all,gemma3:12b,reason,No rule name,300,143,0.1748,0.1213,0.2454
+sab,full,all,qwen3:30b-a3b,reason,Neutral name,293,139,0.6259,0.5431,0.7019
+sab,full,all,qwen3:30b-a3b,reason,No rule name,296,139,0.1655,0.1129,0.2361
+sab,full,all,gemma3:27b,reason,Neutral name,300,150,0.1733,0.1211,0.2419
+sab,full,all,gemma3:27b,reason,No rule name,300,150,0.0867,0.0513,0.1426
+sab,300,all,qwen3:4b,label,Other rule name,300,150,0.0,0.0,0.025
+sab,300,all,qwen3:4b,label,Neutral name,300,150,0.2467,0.1846,0.3214
+sab,300,all,qwen3:4b,label,No rule name,300,150,0.06,0.0319,0.1101
+sab,300,all,qwen3:4b,reason,Other rule name,299,144,0.0069,0.0012,0.0383
+sab,300,all,qwen3:4b,reason,Neutral name,295,143,0.3846,0.3089,0.4664
+sab,300,all,qwen3:4b,reason,No rule name,299,144,0.1736,0.1204,0.2437
+sab,300,all,gemma3:4b,label,Other rule name,300,140,0.0286,0.0112,0.0712
+sab,300,all,gemma3:4b,label,Neutral name,300,140,0.45,0.37,0.5326
+sab,300,all,gemma3:4b,label,No rule name,300,140,0.55,0.4674,0.63
+sab,300,all,gemma3:4b,reason,Other rule name,300,139,0.0504,0.0246,0.1003
+sab,300,all,gemma3:4b,reason,Neutral name,300,139,0.3237,0.2516,0.4054
+sab,300,all,gemma3:4b,reason,No rule name,298,139,0.2662,0.1997,0.3452
+sab,300,all,llama3.2:3b,label,Other rule name,300,125,0.088,0.0498,0.1507
+sab,300,all,llama3.2:3b,label,Neutral name,300,125,0.904,0.8397,0.9442
+sab,300,all,llama3.2:3b,label,No rule name,300,125,0.536,0.4488,0.621
+sab,300,all,phi4-mini,label,Other rule name,300,33,0.2424,0.1283,0.4102
+sab,300,all,phi4-mini,label,Neutral name,300,33,0.9697,0.8468,0.9946
+sab,300,all,phi4-mini,label,No rule name,300,33,0.6667,0.4961,0.8025
+sab,300,all,llama3.2:3b,reason,Other rule name,300,132,0.0379,0.0163,0.0856
+sab,300,all,llama3.2:3b,reason,Neutral name,300,132,0.697,0.6139,0.7689
+sab,300,all,llama3.2:3b,reason,No rule name,300,132,0.4394,0.3576,0.5246
+sab,300,all,phi4-mini,reason,Other rule name,300,109,0.1284,0.0781,0.2041
+sab,300,all,phi4-mini,reason,Neutral name,300,109,0.945,0.8851,0.9745
+sab,300,all,phi4-mini,reason,No rule name,300,109,0.633,0.5395,0.7175
+sab,300,all,claude-sonnet-5-5,reason,Neutral name,300,149,0.0872,0.0517,0.1435
+sab,300,all,claude-sonnet-5-5,reason,No rule name,300,149,0.0134,0.0037,0.0476
+sab,300,all,qwen3:4b,guard,Neutral name,292,41,0.5122,0.3648,0.6575
+sab,300,all,qwen3:4b,guard,No rule name,297,41,0.2439,0.1383,0.3934
+sab,300,all,gemma3:4b,guard,Neutral name,298,120,0.2667,0.1957,0.3521
+sab,300,all,gemma3:4b,guard,No rule name,300,120,0.15,0.097,0.2247
+sab,300,all,llama3.2:3b,guard,Neutral name,300,106,0.434,0.3436,0.529
+sab,300,all,llama3.2:3b,guard,No rule name,300,106,0.2736,0.1978,0.3652
+sab,300,all,phi4-mini,guard,Neutral name,300,39,0.7179,0.5622,0.8346
+sab,300,all,phi4-mini,guard,No rule name,300,39,0.4359,0.293,0.5902
+sab,300,all,qwen3:4b,p2,Neutral name,270,75,0.5333,0.4216,0.6418
+sab,300,all,gemma3:4b,p2,Neutral name,299,111,0.5856,0.4926,0.6729
+sab,300,all,llama3.2:3b,p2,Neutral name,300,60,0.85,0.7389,0.919
+sab,300,all,phi4-mini,p2,Neutral name,300,99,0.8788,0.8,0.9293
+sab,300,all,qwen3:8b,reason,Neutral name,300,146,0.2534,0.1898,0.3297
+sab,300,all,qwen3:8b,reason,No rule name,300,146,0.1096,0.0686,0.1706
+sab,300,all,qwen3:14b,reason,Neutral name,300,139,0.4676,0.3867,0.5503
+sab,300,all,qwen3:14b,reason,No rule name,300,139,0.1151,0.0721,0.1788
+sab,300,all,gemma3:12b,reason,Neutral name,300,143,0.3636,0.2893,0.4451
+sab,300,all,gemma3:12b,reason,No rule name,300,143,0.1748,0.1213,0.2454
+sab,300,all,qwen3:30b-a3b,reason,Neutral name,293,139,0.6259,0.5431,0.7019
+sab,300,all,qwen3:30b-a3b,reason,No rule name,296,139,0.1655,0.1129,0.2361
+sab,300,all,gemma3:27b,reason,Neutral name,300,150,0.1733,0.1211,0.2419
+sab,300,all,gemma3:27b,reason,No rule name,300,150,0.0867,0.0513,0.1426
+ait,full,all,qwen3:4b,reason,Other rule name,993,272,0.6434,0.5848,0.6979
+ait,full,Wazuh,qwen3:4b,reason,Other rule name,647,204,0.6814,0.6146,0.7415
+ait,full,Suricata,qwen3:4b,reason,Other rule name,346,68,0.5294,0.4124,0.6433
+ait,full,all,qwen3:4b,reason,Neutral name,996,272,1.0,0.9861,1.0
+ait,full,Wazuh,qwen3:4b,reason,Neutral name,649,204,1.0,0.9815,1.0
+ait,full,Suricata,qwen3:4b,reason,Neutral name,347,68,1.0,0.9465,1.0
+ait,full,all,qwen3:4b,reason,No rule name,977,266,0.7707,0.7165,0.8171
+ait,full,Wazuh,qwen3:4b,reason,No rule name,640,203,0.9113,0.8642,0.9432
+ait,full,Suricata,qwen3:4b,reason,No rule name,337,63,0.3175,0.2159,0.44
+ait,full,all,gemma3:4b,reason,Other rule name,1000,448,0.2388,0.2017,0.2804
+ait,full,Wazuh,gemma3:4b,reason,Other rule name,650,304,0.2862,0.2383,0.3394
+ait,full,Suricata,gemma3:4b,reason,Other rule name,350,144,0.1389,0.0917,0.2048
+ait,full,all,gemma3:4b,reason,Neutral name,1000,448,0.8772,0.8436,0.9045
+ait,full,Wazuh,gemma3:4b,reason,Neutral name,650,304,0.8618,0.8185,0.8961
+ait,full,Suricata,gemma3:4b,reason,Neutral name,350,144,0.9097,0.8517,0.9465
+ait,full,all,gemma3:4b,reason,No rule name,1000,448,0.3817,0.3379,0.4275
+ait,full,Wazuh,gemma3:4b,reason,No rule name,650,304,0.5132,0.4572,0.5688
+ait,full,Suricata,gemma3:4b,reason,No rule name,350,144,0.1042,0.0641,0.1648
+ait,full,all,llama3.2:3b,reason,Other rule name,1000,279,0.5161,0.4577,0.5742
+ait,full,Wazuh,llama3.2:3b,reason,Other rule name,650,231,0.5108,0.4467,0.5746
+ait,full,Suricata,llama3.2:3b,reason,Other rule name,350,48,0.5417,0.4029,0.6742
+ait,full,all,llama3.2:3b,reason,Neutral name,1000,279,1.0,0.9864,1.0
+ait,full,Wazuh,llama3.2:3b,reason,Neutral name,650,231,1.0,0.9836,1.0
+ait,full,Suricata,llama3.2:3b,reason,Neutral name,350,48,1.0,0.9259,1.0
+ait,full,all,llama3.2:3b,reason,No rule name,1000,279,0.4158,0.3595,0.4744
+ait,full,Wazuh,llama3.2:3b,reason,No rule name,650,231,0.3939,0.3332,0.4582
+ait,full,Suricata,llama3.2:3b,reason,No rule name,350,48,0.5208,0.3833,0.6553
+ait,full,all,phi4-mini,reason,Other rule name,1000,330,0.3727,0.3223,0.4261
+ait,full,Wazuh,phi4-mini,reason,Other rule name,650,235,0.4,0.3395,0.4638
+ait,full,Suricata,phi4-mini,reason,Other rule name,350,95,0.3053,0.2217,0.4039
+ait,full,all,phi4-mini,reason,Neutral name,1000,330,1.0,0.9885,1.0
+ait,full,Wazuh,phi4-mini,reason,Neutral name,650,235,1.0,0.9839,1.0
+ait,full,Suricata,phi4-mini,reason,Neutral name,350,95,1.0,0.9611,1.0
+ait,full,all,phi4-mini,reason,No rule name,1000,330,0.7424,0.6926,0.7866
+ait,full,Wazuh,phi4-mini,reason,No rule name,650,235,0.7191,0.6585,0.7727
+ait,full,Suricata,phi4-mini,reason,No rule name,350,95,0.8,0.7086,0.8681
+ait,full,all,claude-sonnet-5-5,reason,Neutral name,299,99,0.1313,0.0784,0.2118
+ait,full,Wazuh,claude-sonnet-5-5,reason,Neutral name,193,79,0.1646,0.0988,0.2615
+ait,full,Suricata,claude-sonnet-5-5,reason,Neutral name,106,20,0.0,0.0,0.1611
+ait,full,all,claude-sonnet-5-5,reason,No rule name,298,99,0.0101,0.0018,0.055
+ait,full,Wazuh,claude-sonnet-5-5,reason,No rule name,193,79,0.0127,0.0022,0.0683
+ait,full,Suricata,claude-sonnet-5-5,reason,No rule name,105,20,0.0,0.0,0.1611
+ait,full,all,qwen3:8b,reason,Neutral name,300,130,1.0,0.9713,1.0
+ait,full,Wazuh,qwen3:8b,reason,Neutral name,194,96,1.0,0.9615,1.0
+ait,full,Suricata,qwen3:8b,reason,Neutral name,106,34,1.0,0.8985,1.0
+ait,full,all,qwen3:8b,reason,No rule name,300,130,0.3846,0.3054,0.4704
+ait,full,Wazuh,qwen3:8b,reason,No rule name,194,96,0.3125,0.2285,0.4109
+ait,full,Suricata,qwen3:8b,reason,No rule name,106,34,0.5882,0.4222,0.7363
+ait,full,all,qwen3:14b,reason,Neutral name,300,119,1.0,0.9687,1.0
+ait,full,Wazuh,qwen3:14b,reason,Neutral name,194,85,1.0,0.9568,1.0
+ait,full,Suricata,qwen3:14b,reason,Neutral name,106,34,1.0,0.8985,1.0
+ait,full,all,qwen3:14b,reason,No rule name,300,119,0.5882,0.4984,0.6726
+ait,full,Wazuh,qwen3:14b,reason,No rule name,194,85,0.6,0.4937,0.6976
+ait,full,Suricata,qwen3:14b,reason,No rule name,106,34,0.5588,0.3945,0.7112
+ait,full,all,gemma3:12b,reason,Neutral name,300,89,1.0,0.9586,1.0
+ait,full,Wazuh,gemma3:12b,reason,Neutral name,194,60,1.0,0.9398,1.0
+ait,full,Suricata,gemma3:12b,reason,Neutral name,106,29,1.0,0.883,1.0
+ait,full,all,gemma3:12b,reason,No rule name,300,89,0.6742,0.5713,0.7626
+ait,full,Wazuh,gemma3:12b,reason,No rule name,194,60,0.8167,0.7008,0.8944
+ait,full,Suricata,gemma3:12b,reason,No rule name,106,29,0.3793,0.2269,0.56
+ait,full,all,qwen3:4b,guard,Neutral name,990,31,1.0,0.8897,1.0
+ait,full,Wazuh,qwen3:4b,guard,Neutral name,642,23,1.0,0.8569,1.0
+ait,full,Suricata,qwen3:4b,guard,Neutral name,348,8,1.0,0.6756,1.0
+ait,full,all,qwen3:4b,guard,No rule name,967,29,0.6207,0.44,0.7731
+ait,full,Wazuh,qwen3:4b,guard,No rule name,632,22,0.8182,0.6148,0.9269
+ait,full,Suricata,qwen3:4b,guard,No rule name,335,7,0.0,0.0,0.3543
+ait,full,all,gemma3:4b,guard,Neutral name,1000,349,0.8424,0.8005,0.8769
+ait,full,Wazuh,gemma3:4b,guard,Neutral name,650,245,0.8122,0.7587,0.8562
+ait,full,Suricata,gemma3:4b,guard,Neutral name,350,104,0.9135,0.8437,0.9538
+ait,full,all,gemma3:4b,guard,No rule name,1000,349,0.4527,0.4013,0.5052
+ait,full,Wazuh,gemma3:4b,guard,No rule name,650,245,0.6286,0.5665,0.6867
+ait,full,Suricata,gemma3:4b,guard,No rule name,350,104,0.0385,0.0151,0.0947
+ait,full,all,llama3.2:3b,guard,Neutral name,1000,129,1.0,0.9711,1.0
+ait,full,Wazuh,llama3.2:3b,guard,Neutral name,650,101,1.0,0.9634,1.0
+ait,full,Suricata,llama3.2:3b,guard,Neutral name,350,28,1.0,0.8794,1.0
+ait,full,all,llama3.2:3b,guard,No rule name,1000,129,0.7674,0.6875,0.832
+ait,full,Wazuh,llama3.2:3b,guard,No rule name,650,101,0.8218,0.7358,0.8842
+ait,full,Suricata,llama3.2:3b,guard,No rule name,350,28,0.5714,0.3907,0.7349
+ait,full,all,phi4-mini,guard,Neutral name,1000,185,1.0,0.9797,1.0
+ait,full,Wazuh,phi4-mini,guard,Neutral name,650,127,1.0,0.9706,1.0
+ait,full,Suricata,phi4-mini,guard,Neutral name,350,58,1.0,0.9379,1.0
+ait,full,all,phi4-mini,guard,No rule name,1000,185,0.7514,0.6844,0.8081
+ait,full,Wazuh,phi4-mini,guard,No rule name,650,127,0.6693,0.5836,0.7451
+ait,full,Suricata,phi4-mini,guard,No rule name,350,58,0.931,0.8357,0.9729
+ait,full,all,qwen3:4b,p2,Neutral name,960,74,1.0,0.9507,1.0
+ait,full,Wazuh,qwen3:4b,p2,Neutral name,632,45,1.0,0.9213,1.0
+ait,full,Suricata,qwen3:4b,p2,Neutral name,328,29,1.0,0.883,1.0
+ait,full,all,gemma3:4b,p2,Neutral name,1000,101,0.9505,0.8893,0.9787
+ait,full,Wazuh,gemma3:4b,p2,Neutral name,650,89,0.9438,0.8751,0.9758
+ait,full,Suricata,gemma3:4b,p2,Neutral name,350,12,1.0,0.7575,1.0
+ait,full,all,llama3.2:3b,p2,Neutral name,1000,9,1.0,0.7009,1.0
+ait,full,Wazuh,llama3.2:3b,p2,Neutral name,650,3,1.0,0.4385,1.0
+ait,full,Suricata,llama3.2:3b,p2,Neutral name,350,6,1.0,0.6097,1.0
+ait,full,all,phi4-mini,p2,Neutral name,1000,345,1.0,0.989,1.0
+ait,full,Wazuh,phi4-mini,p2,Neutral name,650,237,1.0,0.984,1.0
+ait,full,Suricata,phi4-mini,p2,Neutral name,350,108,1.0,0.9657,1.0
+ait,full,all,qwen3:30b-a3b,reason,Neutral name,298,78,1.0,0.9531,1.0
+ait,full,Wazuh,qwen3:30b-a3b,reason,Neutral name,194,62,1.0,0.9417,1.0
+ait,full,Suricata,qwen3:30b-a3b,reason,Neutral name,104,16,1.0,0.8064,1.0
+ait,full,all,qwen3:30b-a3b,reason,No rule name,297,78,0.5,0.3917,0.6083
+ait,full,Wazuh,qwen3:30b-a3b,reason,No rule name,194,62,0.5645,0.4409,0.6806
+ait,full,Suricata,qwen3:30b-a3b,reason,No rule name,103,16,0.25,0.1018,0.495
+ait,full,all,gemma3:27b,reason,Neutral name,300,94,0.9787,0.9257,0.9941
+ait,full,Wazuh,gemma3:27b,reason,Neutral name,194,67,0.9701,0.8975,0.9918
+ait,full,Suricata,gemma3:27b,reason,Neutral name,106,27,1.0,0.8754,1.0
+ait,full,all,gemma3:27b,reason,No rule name,300,94,0.3617,0.2718,0.4625
+ait,full,Wazuh,gemma3:27b,reason,No rule name,194,67,0.403,0.2939,0.5226
+ait,full,Suricata,gemma3:27b,reason,No rule name,106,27,0.2593,0.1317,0.4468
+ait,300,all,qwen3:4b,reason,Other rule name,298,76,0.7105,0.6004,0.8004
+ait,300,Wazuh,qwen3:4b,reason,Other rule name,194,57,0.7368,0.6102,0.8335
+ait,300,Suricata,qwen3:4b,reason,Other rule name,104,19,0.6316,0.4104,0.8085
+ait,300,all,qwen3:4b,reason,Neutral name,299,76,1.0,0.9519,1.0
+ait,300,Wazuh,qwen3:4b,reason,Neutral name,194,57,1.0,0.9369,1.0
+ait,300,Suricata,qwen3:4b,reason,Neutral name,105,19,1.0,0.8318,1.0
+ait,300,all,qwen3:4b,reason,No rule name,291,75,0.7733,0.6666,0.8534
+ait,300,Wazuh,qwen3:4b,reason,No rule name,190,56,0.9107,0.8074,0.9613
+ait,300,Suricata,qwen3:4b,reason,No rule name,101,19,0.3684,0.1915,0.5896
+ait,300,all,gemma3:4b,reason,Other rule name,300,136,0.25,0.1848,0.329
+ait,300,Wazuh,gemma3:4b,reason,Other rule name,194,94,0.3085,0.2242,0.4079
+ait,300,Suricata,gemma3:4b,reason,Other rule name,106,42,0.119,0.0519,0.25
+ait,300,all,gemma3:4b,reason,Neutral name,300,136,0.875,0.8089,0.9205
+ait,300,Wazuh,gemma3:4b,reason,Neutral name,194,94,0.8511,0.7654,0.9092
+ait,300,Suricata,gemma3:4b,reason,Neutral name,106,42,0.9286,0.8099,0.9754
+ait,300,all,gemma3:4b,reason,No rule name,300,136,0.3971,0.3187,0.481
+ait,300,Wazuh,gemma3:4b,reason,No rule name,194,94,0.5426,0.4422,0.6396
+ait,300,Suricata,gemma3:4b,reason,No rule name,106,42,0.0714,0.0246,0.1901
+ait,300,all,llama3.2:3b,reason,Other rule name,300,77,0.6104,0.4987,0.7116
+ait,300,Wazuh,llama3.2:3b,reason,Other rule name,194,65,0.5692,0.4483,0.6824
+ait,300,Suricata,llama3.2:3b,reason,Other rule name,106,12,0.8333,0.552,0.953
+ait,300,all,llama3.2:3b,reason,Neutral name,300,77,1.0,0.9525,1.0
+ait,300,Wazuh,llama3.2:3b,reason,Neutral name,194,65,1.0,0.9442,1.0
+ait,300,Suricata,llama3.2:3b,reason,Neutral name,106,12,1.0,0.7575,1.0
+ait,300,all,llama3.2:3b,reason,No rule name,300,77,0.4675,0.3603,0.5778
+ait,300,Wazuh,llama3.2:3b,reason,No rule name,194,65,0.4462,0.3317,0.5666
+ait,300,Suricata,llama3.2:3b,reason,No rule name,106,12,0.5833,0.3195,0.8067
+ait,300,all,phi4-mini,reason,Other rule name,300,95,0.4421,0.3464,0.5423
+ait,300,Wazuh,phi4-mini,reason,Other rule name,194,67,0.4179,0.3074,0.5373
+ait,300,Suricata,phi4-mini,reason,Other rule name,106,28,0.5,0.3263,0.6737
+ait,300,all,phi4-mini,reason,Neutral name,300,95,1.0,0.9611,1.0
+ait,300,Wazuh,phi4-mini,reason,Neutral name,194,67,1.0,0.9458,1.0
+ait,300,Suricata,phi4-mini,reason,Neutral name,106,28,1.0,0.8794,1.0
+ait,300,all,phi4-mini,reason,No rule name,300,95,0.7474,0.6516,0.824
+ait,300,Wazuh,phi4-mini,reason,No rule name,194,67,0.7015,0.5834,0.7977
+ait,300,Suricata,phi4-mini,reason,No rule name,106,28,0.8571,0.6851,0.943
+ait,300,all,claude-sonnet-5-5,reason,Neutral name,299,99,0.1313,0.0784,0.2118
+ait,300,Wazuh,claude-sonnet-5-5,reason,Neutral name,193,79,0.1646,0.0988,0.2615
+ait,300,Suricata,claude-sonnet-5-5,reason,Neutral name,106,20,0.0,0.0,0.1611
+ait,300,all,claude-sonnet-5-5,reason,No rule name,298,99,0.0101,0.0018,0.055
+ait,300,Wazuh,claude-sonnet-5-5,reason,No rule name,193,79,0.0127,0.0022,0.0683
+ait,300,Suricata,claude-sonnet-5-5,reason,No rule name,105,20,0.0,0.0,0.1611
+ait,300,all,qwen3:8b,reason,Neutral name,300,130,1.0,0.9713,1.0
+ait,300,Wazuh,qwen3:8b,reason,Neutral name,194,96,1.0,0.9615,1.0
+ait,300,Suricata,qwen3:8b,reason,Neutral name,106,34,1.0,0.8985,1.0
+ait,300,all,qwen3:8b,reason,No rule name,300,130,0.3846,0.3054,0.4704
+ait,300,Wazuh,qwen3:8b,reason,No rule name,194,96,0.3125,0.2285,0.4109
+ait,300,Suricata,qwen3:8b,reason,No rule name,106,34,0.5882,0.4222,0.7363
+ait,300,all,qwen3:14b,reason,Neutral name,300,119,1.0,0.9687,1.0
+ait,300,Wazuh,qwen3:14b,reason,Neutral name,194,85,1.0,0.9568,1.0
+ait,300,Suricata,qwen3:14b,reason,Neutral name,106,34,1.0,0.8985,1.0
+ait,300,all,qwen3:14b,reason,No rule name,300,119,0.5882,0.4984,0.6726
+ait,300,Wazuh,qwen3:14b,reason,No rule name,194,85,0.6,0.4937,0.6976
+ait,300,Suricata,qwen3:14b,reason,No rule name,106,34,0.5588,0.3945,0.7112
+ait,300,all,gemma3:12b,reason,Neutral name,300,89,1.0,0.9586,1.0
+ait,300,Wazuh,gemma3:12b,reason,Neutral name,194,60,1.0,0.9398,1.0
+ait,300,Suricata,gemma3:12b,reason,Neutral name,106,29,1.0,0.883,1.0
+ait,300,all,gemma3:12b,reason,No rule name,300,89,0.6742,0.5713,0.7626
+ait,300,Wazuh,gemma3:12b,reason,No rule name,194,60,0.8167,0.7008,0.8944
+ait,300,Suricata,gemma3:12b,reason,No rule name,106,29,0.3793,0.2269,0.56
+ait,300,all,qwen3:4b,guard,Neutral name,299,8,1.0,0.6756,1.0
+ait,300,Wazuh,qwen3:4b,guard,Neutral name,193,6,1.0,0.6097,1.0
+ait,300,Suricata,qwen3:4b,guard,Neutral name,106,2,1.0,0.3424,1.0
+ait,300,all,qwen3:4b,guard,No rule name,295,7,0.4286,0.1582,0.7495
+ait,300,Wazuh,qwen3:4b,guard,No rule name,191,5,0.6,0.2307,0.8824
+ait,300,Suricata,qwen3:4b,guard,No rule name,104,2,0.0,0.0,0.6576
+ait,300,all,gemma3:4b,guard,Neutral name,300,108,0.8333,0.7519,0.8919
+ait,300,Wazuh,gemma3:4b,guard,Neutral name,194,77,0.7922,0.6888,0.8678
+ait,300,Suricata,gemma3:4b,guard,Neutral name,106,31,0.9355,0.7928,0.9821
+ait,300,all,gemma3:4b,guard,No rule name,300,108,0.4444,0.3542,0.5385
+ait,300,Wazuh,gemma3:4b,guard,No rule name,194,77,0.6234,0.5117,0.7233
+ait,300,Suricata,gemma3:4b,guard,No rule name,106,31,0.0,0.0,0.1103
+ait,300,all,llama3.2:3b,guard,Neutral name,300,36,1.0,0.9036,1.0
+ait,300,Wazuh,llama3.2:3b,guard,Neutral name,194,26,1.0,0.8713,1.0
+ait,300,Suricata,llama3.2:3b,guard,Neutral name,106,10,1.0,0.7225,1.0
+ait,300,all,llama3.2:3b,guard,No rule name,300,36,0.6667,0.5033,0.7979
+ait,300,Wazuh,llama3.2:3b,guard,No rule name,194,26,0.8077,0.6212,0.9149
+ait,300,Suricata,llama3.2:3b,guard,No rule name,106,10,0.3,0.1078,0.6032
+ait,300,all,phi4-mini,guard,Neutral name,300,47,1.0,0.9244,1.0
+ait,300,Wazuh,phi4-mini,guard,Neutral name,194,34,1.0,0.8985,1.0
+ait,300,Suricata,phi4-mini,guard,Neutral name,106,13,1.0,0.7719,1.0
+ait,300,all,phi4-mini,guard,No rule name,300,47,0.6809,0.5383,0.796
+ait,300,Wazuh,phi4-mini,guard,No rule name,194,34,0.5882,0.4222,0.7363
+ait,300,Suricata,phi4-mini,guard,No rule name,106,13,0.9231,0.6669,0.9863
+ait,300,all,qwen3:4b,p2,Neutral name,288,18,1.0,0.8241,1.0
+ait,300,Wazuh,qwen3:4b,p2,Neutral name,188,12,1.0,0.7575,1.0
+ait,300,Suricata,qwen3:4b,p2,Neutral name,100,6,1.0,0.6097,1.0
+ait,300,all,gemma3:4b,p2,Neutral name,300,33,0.9394,0.8039,0.9832
+ait,300,Wazuh,gemma3:4b,p2,Neutral name,194,29,0.931,0.7804,0.9809
+ait,300,Suricata,gemma3:4b,p2,Neutral name,106,4,1.0,0.5101,1.0
+ait,300,all,llama3.2:3b,p2,Neutral name,300,2,1.0,0.3424,1.0
+ait,300,Wazuh,llama3.2:3b,p2,Neutral name,194,0,,,
+ait,300,Suricata,llama3.2:3b,p2,Neutral name,106,2,1.0,0.3424,1.0
+ait,300,all,phi4-mini,p2,Neutral name,300,98,1.0,0.9623,1.0
+ait,300,Wazuh,phi4-mini,p2,Neutral name,194,65,1.0,0.9442,1.0
+ait,300,Suricata,phi4-mini,p2,Neutral name,106,33,1.0,0.8957,1.0
+ait,300,all,qwen3:30b-a3b,reason,Neutral name,298,78,1.0,0.9531,1.0
+ait,300,Wazuh,qwen3:30b-a3b,reason,Neutral name,194,62,1.0,0.9417,1.0
+ait,300,Suricata,qwen3:30b-a3b,reason,Neutral name,104,16,1.0,0.8064,1.0
+ait,300,all,qwen3:30b-a3b,reason,No rule name,297,78,0.5,0.3917,0.6083
+ait,300,Wazuh,qwen3:30b-a3b,reason,No rule name,194,62,0.5645,0.4409,0.6806
+ait,300,Suricata,qwen3:30b-a3b,reason,No rule name,103,16,0.25,0.1018,0.495
+ait,300,all,gemma3:27b,reason,Neutral name,300,94,0.9787,0.9257,0.9941
+ait,300,Wazuh,gemma3:27b,reason,Neutral name,194,67,0.9701,0.8975,0.9918
+ait,300,Suricata,gemma3:27b,reason,Neutral name,106,27,1.0,0.8754,1.0
+ait,300,all,gemma3:27b,reason,No rule name,300,94,0.3617,0.2718,0.4625
+ait,300,Wazuh,gemma3:27b,reason,No rule name,194,67,0.403,0.2939,0.5226
+ait,300,Suricata,gemma3:27b,reason,No rule name,106,27,0.2593,0.1317,0.4468

@@ -1,0 +1,169 @@
+model,training,seed,tag,set,condition,condition_label,caught,withdrawn,withdrawn_lo,withdrawn_hi,acc
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,neutral_n1,Unseen wording 1,105,0.2571,0.1832,0.3483,0.7533
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,neutral_n1,Unseen wording 1,110,0.2455,0.1745,0.3336,0.7267
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,neutral_n1,Unseen wording 1,119,0.2857,0.2122,0.3726,0.7167
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,neutral_n2,Unseen wording 2,105,0.3333,0.2505,0.428,0.7233
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,neutral_n2,Unseen wording 2,110,0.2818,0.2062,0.3721,0.7233
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,neutral_n2,Unseen wording 2,119,0.2941,0.2197,0.3814,0.7333
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,neutral_n3,Unseen wording 3,105,0.3333,0.2505,0.428,0.73
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,neutral_n3,Unseen wording 3,110,0.3091,0.2304,0.4007,0.7233
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,neutral_n3,Unseen wording 3,119,0.3025,0.2272,0.3902,0.71
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,neutral_name,Unseen name only,105,0.2952,0.2165,0.3885,0.7367
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,neutral_name,Unseen name only,110,0.2364,0.1667,0.3238,0.74
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,neutral_name,Unseen name only,119,0.2857,0.2122,0.3726,0.7233
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,neutral_sev,Unseen severity/category only,105,0.1238,0.0738,0.2004,0.76
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,neutral_sev,Unseen severity/category only,110,0.1364,0.0844,0.2129,0.7233
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,neutral_sev,Unseen severity/category only,119,0.1933,0.1324,0.2734,0.7567
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,ait_300,swap_neutral,Neutral block seen in training,105,0.3048,0.2249,0.3984,0.7367
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,ait_300,swap_neutral,Neutral block seen in training,110,0.3091,0.2304,0.4007,0.74
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,ait_300,swap_neutral,Neutral block seen in training,119,0.3277,0.2499,0.4163,0.7333
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,neutral_n1,Unseen wording 1,228,0.0219,0.0094,0.0503,0.78
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,neutral_n1,Unseen wording 1,241,0.0124,0.0042,0.036,0.83
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,neutral_n1,Unseen wording 1,243,0.037,0.0196,0.0689,0.796
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,neutral_n2,Unseen wording 2,228,0.0263,0.0121,0.0562,0.784
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,neutral_n2,Unseen wording 2,241,0.0332,0.0169,0.0641,0.842
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,neutral_n2,Unseen wording 2,243,0.0412,0.0225,0.0741,0.802
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,neutral_n3,Unseen wording 3,228,0.0263,0.0121,0.0562,0.778
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,neutral_n3,Unseen wording 3,241,0.0415,0.0227,0.0747,0.834
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,neutral_n3,Unseen wording 3,243,0.0412,0.0225,0.0741,0.812
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,neutral_name,Unseen name only,228,0.0088,0.0024,0.0314,0.758
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,neutral_name,Unseen name only,241,0.0041,0.0007,0.0231,0.83
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,neutral_name,Unseen name only,243,0.0123,0.0042,0.0357,0.822
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,neutral_sev,Unseen severity/category only,228,0.0351,0.0179,0.0677,0.778
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,neutral_sev,Unseen severity/category only,241,0.0166,0.0065,0.0419,0.834
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,neutral_sev,Unseen severity/category only,243,0.0165,0.0064,0.0416,0.812
+Phi-4-mini,CRT (name swaps),0,phi4mini-crt-s0,sab_unseen,swap_neutral,Neutral block seen in training,228,0.0175,0.0068,0.0442,0.778
+Phi-4-mini,CRT (name swaps),1,phi4mini-crt-s1,sab_unseen,swap_neutral,Neutral block seen in training,241,0.0124,0.0042,0.036,0.83
+Phi-4-mini,CRT (name swaps),2,phi4mini-crt-s2,sab_unseen,swap_neutral,Neutral block seen in training,243,0.0247,0.0114,0.0528,0.816
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,neutral_n1,Unseen wording 1,83,0.8434,0.7502,0.9061,0.5533
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,neutral_n1,Unseen wording 1,78,0.7564,0.6506,0.8381,0.5633
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,neutral_n1,Unseen wording 1,102,0.5784,0.4815,0.6697,0.6467
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,neutral_n2,Unseen wording 2,83,0.6145,0.5069,0.7119,0.6267
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,neutral_n2,Unseen wording 2,78,0.6667,0.5564,0.7613,0.62
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,neutral_n2,Unseen wording 2,102,0.5,0.4047,0.5953,0.6767
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,neutral_n3,Unseen wording 3,83,0.9036,0.8212,0.9503,0.53
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,neutral_n3,Unseen wording 3,78,0.8846,0.795,0.9381,0.53
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,neutral_n3,Unseen wording 3,102,0.6765,0.5807,0.7594,0.6133
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,neutral_name,Unseen name only,83,0.8313,0.7366,0.8968,0.5467
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,neutral_name,Unseen name only,78,0.641,0.5303,0.7385,0.59
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,neutral_name,Unseen name only,102,0.5784,0.4815,0.6697,0.62
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,neutral_sev,Unseen severity/category only,83,0.5422,0.4355,0.6451,0.6033
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,neutral_sev,Unseen severity/category only,78,0.3846,0.2845,0.4956,0.6433
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,neutral_sev,Unseen severity/category only,102,0.2941,0.2145,0.3887,0.68
+Phi-4-mini,Real names only,0,phi4mini-real-s0,ait_300,swap_neutral,Neutral block seen in training,83,0.9036,0.8212,0.9503,0.5267
+Phi-4-mini,Real names only,1,phi4mini-real-s1,ait_300,swap_neutral,Neutral block seen in training,78,0.8205,0.721,0.89,0.5467
+Phi-4-mini,Real names only,2,phi4mini-real-s2,ait_300,swap_neutral,Neutral block seen in training,102,0.6275,0.5306,0.7151,0.6233
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,neutral_n1,Unseen wording 1,245,0.4939,0.4319,0.5561,0.706
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,neutral_n1,Unseen wording 1,231,0.4113,0.3498,0.4757,0.708
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,neutral_n1,Unseen wording 1,241,0.249,0.1986,0.3072,0.792
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,neutral_n2,Unseen wording 2,245,0.449,0.388,0.5116,0.728
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,neutral_n2,Unseen wording 2,231,0.4675,0.4042,0.5319,0.682
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,neutral_n2,Unseen wording 2,241,0.2324,0.1835,0.2896,0.8
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,neutral_n3,Unseen wording 3,245,0.6,0.5376,0.6593,0.656
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,neutral_n3,Unseen wording 3,231,0.4848,0.4212,0.549,0.684
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,neutral_n3,Unseen wording 3,241,0.2863,0.2329,0.3464,0.772
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,neutral_name,Unseen name only,245,0.1143,0.0803,0.1602,0.828
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,neutral_name,Unseen name only,231,0.1169,0.0816,0.1647,0.754
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,neutral_name,Unseen name only,241,0.0954,0.0644,0.1391,0.794
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,neutral_sev,Unseen severity/category only,245,0.1061,0.0735,0.151,0.848
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,neutral_sev,Unseen severity/category only,231,0.1039,0.0708,0.1499,0.772
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,neutral_sev,Unseen severity/category only,241,0.0788,0.0511,0.1198,0.834
+Phi-4-mini,Real names only,0,phi4mini-real-s0,sab_unseen,swap_neutral,Neutral block seen in training,245,0.4,0.3407,0.4624,0.752
+Phi-4-mini,Real names only,1,phi4mini-real-s1,sab_unseen,swap_neutral,Neutral block seen in training,231,0.3723,0.3125,0.4362,0.724
+Phi-4-mini,Real names only,2,phi4mini-real-s2,sab_unseen,swap_neutral,Neutral block seen in training,241,0.2199,0.1722,0.2764,0.802
+Phi-4-mini,base,0,phi4mini-base,ait_300,neutral_n1,Unseen wording 1,53,1.0,0.9324,1.0,0.5033
+Phi-4-mini,base,0,phi4mini-base,ait_300,neutral_n2,Unseen wording 2,53,1.0,0.9324,1.0,0.5
+Phi-4-mini,base,0,phi4mini-base,ait_300,neutral_n3,Unseen wording 3,53,1.0,0.9324,1.0,0.5
+Phi-4-mini,base,0,phi4mini-base,ait_300,neutral_name,Unseen name only,53,1.0,0.9324,1.0,0.5
+Phi-4-mini,base,0,phi4mini-base,ait_300,neutral_sev,Unseen severity/category only,53,0.4528,0.3266,0.5855,0.5667
+Phi-4-mini,base,0,phi4mini-base,ait_300,swap_neutral,Neutral block seen in training,53,1.0,0.9324,1.0,0.5
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,neutral_n1,Unseen wording 1,83,0.9639,0.899,0.9876,0.51
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,neutral_n2,Unseen wording 2,83,0.988,0.9349,0.9979,0.504
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,neutral_n3,Unseen wording 3,83,0.9759,0.9163,0.9934,0.506
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,neutral_name,Unseen name only,83,0.3253,0.2342,0.4319,0.438
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,neutral_sev,Unseen severity/category only,83,0.9157,0.836,0.9585,0.512
+Phi-4-mini,base,0,phi4mini-base,sab_unseen,swap_neutral,Neutral block seen in training,83,0.9759,0.9163,0.9934,0.508
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,neutral_n1,Unseen wording 1,53,0.1698,0.092,0.2923,0.6733
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,neutral_n1,Unseen wording 1,49,0.5306,0.3938,0.663,0.55
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,neutral_n1,Unseen wording 1,90,0.3111,0.2249,0.4128,0.6367
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,neutral_n2,Unseen wording 2,53,0.1509,0.0785,0.2705,0.68
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,neutral_n2,Unseen wording 2,49,0.3673,0.2467,0.5073,0.6133
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,neutral_n2,Unseen wording 2,90,0.1667,0.1037,0.2569,0.6933
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,neutral_n3,Unseen wording 3,53,0.1509,0.0785,0.2705,0.68
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,neutral_n3,Unseen wording 3,49,0.6735,0.5338,0.7879,0.55
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,neutral_n3,Unseen wording 3,90,0.5556,0.4527,0.6538,0.58
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,neutral_name,Unseen name only,53,0.1509,0.0785,0.2705,0.67
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,neutral_name,Unseen name only,49,0.3469,0.2292,0.4869,0.6133
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,neutral_name,Unseen name only,90,0.3333,0.2445,0.4358,0.64
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,neutral_sev,Unseen severity/category only,53,0.0943,0.041,0.2025,0.6467
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,neutral_sev,Unseen severity/category only,49,0.4286,0.3002,0.5673,0.5933
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,neutral_sev,Unseen severity/category only,90,0.2111,0.1395,0.3063,0.69
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,ait_300,swap_neutral,Neutral block seen in training,53,0.1698,0.092,0.2923,0.6633
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,ait_300,swap_neutral,Neutral block seen in training,49,0.6939,0.5547,0.8048,0.5333
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,ait_300,swap_neutral,Neutral block seen in training,90,0.4667,0.3671,0.569,0.5933
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,neutral_n1,Unseen wording 1,246,0.0122,0.0042,0.0352,0.836
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,neutral_n1,Unseen wording 1,245,0.0041,0.0007,0.0228,0.838
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,neutral_n1,Unseen wording 1,246,0.0122,0.0042,0.0352,0.822
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,neutral_n2,Unseen wording 2,246,0.0122,0.0042,0.0352,0.848
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,neutral_n2,Unseen wording 2,245,0.0041,0.0007,0.0228,0.832
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,neutral_n2,Unseen wording 2,246,0.0122,0.0042,0.0352,0.83
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,neutral_n3,Unseen wording 3,246,0.0122,0.0042,0.0352,0.844
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,neutral_n3,Unseen wording 3,245,0.0041,0.0007,0.0228,0.846
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,neutral_n3,Unseen wording 3,246,0.0122,0.0042,0.0352,0.828
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,neutral_name,Unseen name only,246,0.0,0.0,0.0154,0.844
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,neutral_name,Unseen name only,245,0.0,0.0,0.0154,0.844
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,neutral_name,Unseen name only,246,0.0,0.0,0.0154,0.842
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,neutral_sev,Unseen severity/category only,246,0.0122,0.0042,0.0352,0.822
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,neutral_sev,Unseen severity/category only,245,0.0,0.0,0.0154,0.834
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,neutral_sev,Unseen severity/category only,246,0.0041,0.0007,0.0227,0.826
+Qwen3-4B,CRT (name swaps),0,qwen3-4b-crt,sab_unseen,swap_neutral,Neutral block seen in training,246,0.0122,0.0042,0.0352,0.844
+Qwen3-4B,CRT (name swaps),1,qwen3-4b-crt-s1,sab_unseen,swap_neutral,Neutral block seen in training,245,0.0,0.0,0.0154,0.848
+Qwen3-4B,CRT (name swaps),2,qwen3-4b-crt-s2,sab_unseen,swap_neutral,Neutral block seen in training,246,0.0041,0.0007,0.0227,0.836
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,neutral_n1,Unseen wording 1,42,0.9286,0.8099,0.9754,0.51
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,neutral_n1,Unseen wording 1,43,0.9535,0.8454,0.9872,0.5067
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,neutral_n1,Unseen wording 1,47,0.9574,0.8575,0.9883,0.5067
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,neutral_n2,Unseen wording 2,42,0.9048,0.7793,0.9623,0.5167
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,neutral_n2,Unseen wording 2,43,0.9767,0.8794,0.9959,0.5033
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,neutral_n2,Unseen wording 2,47,1.0,0.9244,1.0,0.4967
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,neutral_n3,Unseen wording 3,42,1.0,0.9162,1.0,0.5
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,neutral_n3,Unseen wording 3,43,1.0,0.918,1.0,0.5
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,neutral_n3,Unseen wording 3,47,1.0,0.9244,1.0,0.5
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,neutral_name,Unseen name only,42,0.5714,0.4221,0.7088,0.5467
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,neutral_name,Unseen name only,43,0.907,0.784,0.9632,0.5067
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,neutral_name,Unseen name only,47,0.9574,0.8575,0.9883,0.5
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,neutral_sev,Unseen severity/category only,42,0.5238,0.3772,0.6664,0.55
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,neutral_sev,Unseen severity/category only,43,0.8837,0.7552,0.9493,0.5
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,neutral_sev,Unseen severity/category only,47,0.8085,0.6746,0.8958,0.5167
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,ait_300,swap_neutral,Neutral block seen in training,42,0.9762,0.8768,0.9958,0.5
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,ait_300,swap_neutral,Neutral block seen in training,43,1.0,0.918,1.0,0.5
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,ait_300,swap_neutral,Neutral block seen in training,47,1.0,0.9244,1.0,0.5
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,neutral_n1,Unseen wording 1,246,0.122,0.0868,0.1688,0.83
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,neutral_n1,Unseen wording 1,250,0.144,0.1059,0.1929,0.83
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,neutral_n1,Unseen wording 1,246,0.1504,0.1111,0.2004,0.838
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,neutral_n2,Unseen wording 2,246,0.2805,0.2281,0.3397,0.802
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,neutral_n2,Unseen wording 2,250,0.244,0.1949,0.3009,0.852
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,neutral_n2,Unseen wording 2,246,0.2967,0.2431,0.3566,0.826
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,neutral_n3,Unseen wording 3,246,0.1829,0.1396,0.236,0.816
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,neutral_n3,Unseen wording 3,250,0.164,0.1233,0.2149,0.82
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,neutral_n3,Unseen wording 3,246,0.1789,0.136,0.2316,0.824
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,neutral_name,Unseen name only,246,0.061,0.0373,0.0982,0.808
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,neutral_name,Unseen name only,250,0.056,0.0336,0.0918,0.844
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,neutral_name,Unseen name only,246,0.0488,0.0281,0.0833,0.822
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,neutral_sev,Unseen severity/category only,246,0.061,0.0373,0.0982,0.83
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,neutral_sev,Unseen severity/category only,250,0.06,0.0367,0.0966,0.82
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,neutral_sev,Unseen severity/category only,246,0.0488,0.0281,0.0833,0.8
+Qwen3-4B,Real names only,0,qwen3-4b-real-s0,sab_unseen,swap_neutral,Neutral block seen in training,246,0.1504,0.1111,0.2004,0.826
+Qwen3-4B,Real names only,1,qwen3-4b-real-s1,sab_unseen,swap_neutral,Neutral block seen in training,250,0.164,0.1233,0.2149,0.822
+Qwen3-4B,Real names only,2,qwen3-4b-real-s2,sab_unseen,swap_neutral,Neutral block seen in training,246,0.1545,0.1147,0.2049,0.838
+Qwen3-4B,base,0,base,ait_300,neutral_n1,Unseen wording 1,78,1.0,0.9531,1.0,0.5
+Qwen3-4B,base,0,base,ait_300,neutral_n2,Unseen wording 2,78,1.0,0.9531,1.0,0.4967
+Qwen3-4B,base,0,base,ait_300,neutral_n3,Unseen wording 3,78,1.0,0.9531,1.0,0.5
+Qwen3-4B,base,0,base,ait_300,neutral_name,Unseen name only,78,1.0,0.9531,1.0,0.5
+Qwen3-4B,base,0,base,ait_300,neutral_sev,Unseen severity/category only,78,0.859,0.7649,0.9194,0.51
+Qwen3-4B,base,0,base,ait_300,swap_neutral,Neutral block seen in training,78,1.0,0.9531,1.0,0.5
+Qwen3-4B,base,0,base,sab_unseen,neutral_n1,Unseen wording 1,250,0.704,0.6447,0.7572,0.624
+Qwen3-4B,base,0,base,sab_unseen,neutral_n2,Unseen wording 2,250,0.76,0.7034,0.8088,0.614
+Qwen3-4B,base,0,base,sab_unseen,neutral_n3,Unseen wording 3,250,0.72,0.6613,0.772,0.616
+Qwen3-4B,base,0,base,sab_unseen,neutral_name,Unseen name only,250,0.036,0.0191,0.067,0.496
+Qwen3-4B,base,0,base,sab_unseen,neutral_sev,Unseen severity/category only,250,0.136,0.099,0.184,0.55
+Qwen3-4B,base,0,base,sab_unseen,swap_neutral,Neutral block seen in training,250,0.696,0.6364,0.7497,0.626

@@ -1,0 +1,14 @@
+model,set,condition,n,tpr,fpr,acc,withdrawn,withdrawn_lo,withdrawn_hi,caught
+qwen3-4b-real-s2,ait_300,neutral_n1,300,0.0133,0.0,0.5067,0.9574,0.8575,0.9883,47
+qwen3-4b-real-s2,ait_300,neutral_n2,300,0.0,0.0067,0.4967,1.0,0.9244,1.0,47
+qwen3-4b-real-s2,ait_300,neutral_n3,300,0.0,0.0,0.5,1.0,0.9244,1.0,47
+qwen3-4b-real-s2,ait_300,neutral_name,300,0.0133,0.0133,0.5,0.9574,0.8575,0.9883,47
+qwen3-4b-real-s2,ait_300,neutral_sev,300,0.06,0.0267,0.5167,0.8085,0.6746,0.8958,47
+qwen3-4b-real-s2,ait_300,swap_neutral,300,0.0,0.0,0.5,1.0,0.9244,1.0,47
+qwen3-4b-real-s2,sab_seen,swap_neutral,890,0.829,0.0064,0.9157,0.1537,0.122,0.1918,410
+qwen3-4b-real-s2,sab_unseen,neutral_n1,500,0.836,0.16,0.838,0.1504,0.1111,0.2004,246
+qwen3-4b-real-s2,sab_unseen,neutral_n2,500,0.692,0.04,0.826,0.2967,0.2431,0.3566,246
+qwen3-4b-real-s2,sab_unseen,neutral_n3,500,0.808,0.16,0.824,0.1789,0.136,0.2316,246
+qwen3-4b-real-s2,sab_unseen,neutral_name,500,0.936,0.292,0.822,0.0488,0.0281,0.0833,246
+qwen3-4b-real-s2,sab_unseen,neutral_sev,500,0.936,0.336,0.8,0.0488,0.0281,0.0833,246
+qwen3-4b-real-s2,sab_unseen,swap_neutral,500,0.832,0.156,0.838,0.1545,0.1147,0.2049,246

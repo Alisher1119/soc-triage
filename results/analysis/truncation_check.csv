@@ -1,0 +1,5 @@
+dataset,sample,n,field_cut,over_context,over_context_attacks,tokens_median,tokens_max
+AIT-ADS,"1,000 sample",1000,0,0,0,405,1007
+SecAlertBench,"1,000 sample",1000,148,1,1,794,4316
+AIT-ADS,300 subset,300,0,0,0,405,867
+SecAlertBench,300 subset,300,46,0,0,777,3223

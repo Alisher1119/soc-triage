@@ -1,0 +1,2 @@
+dataset,n,n_attack_label,agreement,agreement_lo,agreement_hi,kappa,kappa_lo,kappa_hi,benign_agreed,attack_agreed,label_attack_judged_benign,label_benign_judged_attack,conf1_agree,conf2_agree,conf3_agree
+AIT-ADS,50,25,0.86,0.738,0.93,0.72,0.522,0.88,24,19,6,1,6/10,23/23,14/17

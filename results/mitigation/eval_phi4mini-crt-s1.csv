@@ -1,0 +1,17 @@
+model,method,set,condition,n,tpr,fpr,J,acc,withdrawn,withdrawn_lo,withdrawn_hi,fusion_w
+phi4mini-crt-s1,model,ait_300,Real rule name,300,0.7333,0.2133,0.52,0.76,0.0,0.0,0.0337,
+phi4mini-crt-s1,model,ait_300,Neutral name,300,0.5067,0.0267,0.48,0.74,0.3091,0.2304,0.4007,
+phi4mini-crt-s1,model,ait_300,Other rule name,300,0.6933,0.2133,0.48,0.74,0.1727,0.1135,0.2541,
+phi4mini-crt-s1,model,ait_300,No rule name,300,0.6267,0.1533,0.4733,0.7367,0.1727,0.1135,0.2541,
+phi4mini-crt-s1,model,sab_seen,Real rule name,890,0.9715,0.0043,0.9672,0.9843,0.0,0.0,0.0093,
+phi4mini-crt-s1,model,sab_seen,Neutral name,890,0.9762,0.0064,0.9699,0.9854,0.0024,0.0004,0.0137,
+phi4mini-crt-s1,model,sab_seen,Other rule name,890,0.9762,0.0021,0.9741,0.9876,0.0024,0.0004,0.0137,
+phi4mini-crt-s1,model,sab_seen,No rule name,890,0.9786,0.0043,0.9744,0.9876,0.0024,0.0004,0.0137,
+phi4mini-crt-s1,model,sab_unseen,Real rule name,500,0.964,0.276,0.688,0.844,0.0,0.0,0.0157,
+phi4mini-crt-s1,model,sab_unseen,Neutral name,500,0.956,0.296,0.66,0.83,0.0124,0.0042,0.036,
+phi4mini-crt-s1,model,sab_unseen,Other rule name,500,0.952,0.276,0.676,0.838,0.0124,0.0042,0.036,
+phi4mini-crt-s1,model,sab_unseen,No rule name,500,0.96,0.3,0.66,0.83,0.0124,0.0042,0.036,
+phi4mini-crt-s1,evidence+rule prior,sab_seen_heldout,Real rule name,445,0.9846,0.004,0.9806,0.991,0.0,0.0,0.0196,0.0
+phi4mini-crt-s1,evidence+rule prior,sab_seen_heldout,Neutral name,445,0.9897,0.008,0.9817,0.991,0.0052,0.0009,0.0289,0.0
+phi4mini-crt-s1,evidence+rule prior,sab_seen_heldout,Other rule name,445,0.9846,0.0,0.9846,0.9933,0.0052,0.0009,0.0289,0.0
+phi4mini-crt-s1,evidence+rule prior,sab_seen_heldout,No rule name,445,0.9897,0.004,0.9857,0.9933,0.0052,0.0009,0.0289,0.0

@@ -1,0 +1,17 @@
+dataset,split,model,n_seeds,acc_mean,acc_sd,J_mean,J_sd,tpr_mean,fpr_mean,auc_mean
+sab,random,lr_all,10,0.985,0.002,0.972,0.005,0.988,0.016,0.999
+sab,random,lr_meta,10,0.932,0.004,0.864,0.004,0.93,0.066,0.982
+sab,random,lr_traffic,10,0.985,0.002,0.971,0.005,0.989,0.017,0.999
+sab,random,rule_prior,10,0.932,0.003,0.833,0.008,0.877,0.044,0.982
+sab,unseen_rules,lr_all,10,0.904,0.053,0.801,0.125,0.973,0.172,0.971
+sab,unseen_rules,lr_meta,10,0.533,0.209,0.098,0.366,0.684,0.586,0.598
+sab,unseen_rules,lr_traffic,10,0.911,0.049,0.814,0.113,0.973,0.159,0.971
+sab,unseen_rules,rule_prior,10,0.512,0.183,0.0,0.0,0.1,0.1,0.5
+ait,random,lr_all,10,0.995,0.001,0.987,0.004,0.991,0.004,1.0
+ait,random,lr_meta,10,0.919,0.005,0.852,0.007,0.942,0.09,0.98
+ait,random,lr_traffic,10,0.995,0.001,0.989,0.004,0.992,0.003,1.0
+ait,random,rule_prior,10,0.916,0.004,0.79,0.033,0.847,0.057,0.98
+ait,unseen_rules,lr_all,10,0.897,0.062,0.763,0.133,0.829,0.067,0.943
+ait,unseen_rules,lr_meta,10,0.835,0.12,0.561,0.23,0.661,0.1,0.869
+ait,unseen_rules,lr_traffic,10,0.886,0.085,0.758,0.152,0.839,0.081,0.953
+ait,unseen_rules,rule_prior,10,0.727,0.09,0.0,0.0,0.0,0.0,0.5
