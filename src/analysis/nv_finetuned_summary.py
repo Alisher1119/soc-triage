@@ -25,6 +25,8 @@ FAMILY = [  # (regex on tag, model, training, seed)
     (r"^qwen3-4b-crt$", "Qwen3-4B", "CRT (name swaps)", 0),
     (r"^qwen3-4b-crt-s(\d)$", "Qwen3-4B", "CRT (name swaps)", None),
     (r"^qwen3-4b-real-s(\d)$", "Qwen3-4B", "Real names only", None),
+    (r"^qwen3-4b-crtv2-s(\d)$", "Qwen3-4B", "CRT v2 (training-rule pool)", None),
+    (r"^phi4mini-crtv2-s(\d)$", "Phi-4-mini", "CRT v2 (training-rule pool)", None),
 ]
 COND = {"swap_neutral": "Neutral block seen in training", "neutral_n1": "Unseen wording 1", "neutral_n2": "Unseen wording 2",
         "neutral_n3": "Unseen wording 3", "neutral_name": "Unseen name only", "neutral_sev": "Unseen severity/category only"}

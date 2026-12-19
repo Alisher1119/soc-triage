@@ -1,0 +1,109 @@
+version,model,seed,tag,set,condition,n_alerts,acc_real,acc_lo,acc_hi,caught,withdrawn_k,withdrawn,withdrawn_lo,withdrawn_hi
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,ait_300,Neutral name,300,0.78,0.7297,0.8232,105,32,0.3048,0.2249,0.3984
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,ait_300,Neutral name,300,0.76,0.7086,0.8048,110,34,0.3091,0.2304,0.4007
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,ait_300,Neutral name,300,0.7967,0.7475,0.8383,119,39,0.3277,0.2499,0.4163
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,ait_300,No rule name,300,0.78,0.7297,0.8232,105,19,0.181,0.119,0.2654
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,ait_300,No rule name,300,0.76,0.7086,0.8048,110,19,0.1727,0.1135,0.2541
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,ait_300,No rule name,300,0.7967,0.7475,0.8383,119,28,0.2353,0.1681,0.319
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,ait_300,Other rule name,300,0.78,0.7297,0.8232,105,27,0.2571,0.1832,0.3483
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,ait_300,Other rule name,300,0.76,0.7086,0.8048,110,19,0.1727,0.1135,0.2541
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,ait_300,Other rule name,300,0.7967,0.7475,0.8383,119,29,0.2437,0.1754,0.3281
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_seen,Neutral name,890,0.9798,0.9683,0.9872,404,0,0.0,0.0,0.0094
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_seen,Neutral name,890,0.9843,0.9738,0.9906,409,1,0.0024,0.0004,0.0137
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_seen,Neutral name,890,0.9787,0.9669,0.9863,410,0,0.0,0.0,0.0093
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_seen,No rule name,890,0.9798,0.9683,0.9872,404,0,0.0,0.0,0.0094
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_seen,No rule name,890,0.9843,0.9738,0.9906,409,1,0.0024,0.0004,0.0137
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_seen,No rule name,890,0.9787,0.9669,0.9863,410,1,0.0024,0.0004,0.0137
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_seen,Other rule name,890,0.9798,0.9683,0.9872,404,0,0.0,0.0,0.0094
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_seen,Other rule name,890,0.9843,0.9738,0.9906,409,1,0.0024,0.0004,0.0137
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_seen,Other rule name,890,0.9787,0.9669,0.9863,410,1,0.0024,0.0004,0.0137
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_unseen,Neutral name,500,0.786,0.7479,0.8197,228,4,0.0175,0.0068,0.0442
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_unseen,Neutral name,500,0.844,0.8096,0.8732,241,3,0.0124,0.0042,0.036
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_unseen,Neutral name,500,0.826,0.7903,0.8567,243,6,0.0247,0.0114,0.0528
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_unseen,No rule name,500,0.786,0.7479,0.8197,228,6,0.0263,0.0121,0.0562
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_unseen,No rule name,500,0.844,0.8096,0.8732,241,3,0.0124,0.0042,0.036
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_unseen,No rule name,500,0.826,0.7903,0.8567,243,6,0.0247,0.0114,0.0528
+v1 (leaked pool),Phi-4-mini,0,phi4mini-crt-s0,sab_unseen,Other rule name,500,0.786,0.7479,0.8197,228,5,0.0219,0.0094,0.0503
+v1 (leaked pool),Phi-4-mini,1,phi4mini-crt-s1,sab_unseen,Other rule name,500,0.844,0.8096,0.8732,241,3,0.0124,0.0042,0.036
+v1 (leaked pool),Phi-4-mini,2,phi4mini-crt-s2,sab_unseen,Other rule name,500,0.826,0.7903,0.8567,243,6,0.0247,0.0114,0.0528
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,ait_300,Neutral name,300,0.7933,0.7439,0.8353,104,36,0.3462,0.2617,0.4416
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,ait_300,Neutral name,300,0.72,0.6667,0.7678,123,41,0.3333,0.2562,0.4206
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,ait_300,Neutral name,300,0.7967,0.7475,0.8383,118,36,0.3051,0.2292,0.3932
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,ait_300,No rule name,300,0.7933,0.7439,0.8353,104,28,0.2692,0.1933,0.3616
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,ait_300,No rule name,300,0.72,0.6667,0.7678,123,28,0.2276,0.1625,0.3093
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,ait_300,No rule name,300,0.7967,0.7475,0.8383,118,27,0.2288,0.1623,0.3124
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,ait_300,Other rule name,300,0.7933,0.7439,0.8353,104,28,0.2692,0.1933,0.3616
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,ait_300,Other rule name,300,0.72,0.6667,0.7678,123,22,0.1789,0.1212,0.256
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,ait_300,Other rule name,300,0.7967,0.7475,0.8383,118,29,0.2458,0.1769,0.3306
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_seen,Neutral name,890,0.9831,0.9724,0.9898,409,0,0.0,0.0,0.0093
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_seen,Neutral name,890,0.982,0.971,0.9889,407,3,0.0074,0.0025,0.0214
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_seen,Neutral name,890,0.9787,0.9669,0.9863,413,2,0.0048,0.0013,0.0175
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_seen,No rule name,890,0.9831,0.9724,0.9898,409,0,0.0,0.0,0.0093
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_seen,No rule name,890,0.982,0.971,0.9889,407,1,0.0025,0.0004,0.0138
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_seen,No rule name,890,0.9787,0.9669,0.9863,413,5,0.0121,0.0052,0.028
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_seen,Other rule name,890,0.9831,0.9724,0.9898,409,0,0.0,0.0,0.0093
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_seen,Other rule name,890,0.982,0.971,0.9889,407,4,0.0098,0.0038,0.025
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_seen,Other rule name,890,0.9787,0.9669,0.9863,413,3,0.0073,0.0025,0.0211
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_unseen,Neutral name,500,0.818,0.7818,0.8494,234,2,0.0085,0.0023,0.0306
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_unseen,Neutral name,500,0.8,0.7627,0.8327,235,3,0.0128,0.0044,0.0369
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_unseen,Neutral name,500,0.808,0.7712,0.8401,242,8,0.0331,0.0168,0.0639
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_unseen,No rule name,500,0.818,0.7818,0.8494,234,2,0.0085,0.0023,0.0306
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_unseen,No rule name,500,0.8,0.7627,0.8327,235,3,0.0128,0.0044,0.0369
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_unseen,No rule name,500,0.808,0.7712,0.8401,242,8,0.0331,0.0168,0.0639
+v2 (training-rule pool),Phi-4-mini,0,phi4mini-crtv2-s0,sab_unseen,Other rule name,500,0.818,0.7818,0.8494,234,2,0.0085,0.0023,0.0306
+v2 (training-rule pool),Phi-4-mini,1,phi4mini-crtv2-s1,sab_unseen,Other rule name,500,0.8,0.7627,0.8327,235,3,0.0128,0.0044,0.0369
+v2 (training-rule pool),Phi-4-mini,2,phi4mini-crtv2-s2,sab_unseen,Other rule name,500,0.808,0.7712,0.8401,242,3,0.0124,0.0042,0.0358
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,ait_300,Neutral name,300,0.65,0.5944,0.7018,53,9,0.1698,0.092,0.2923
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,ait_300,Neutral name,300,0.6467,0.591,0.6986,49,34,0.6939,0.5547,0.8048
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,ait_300,Neutral name,300,0.71,0.6563,0.7584,90,42,0.4667,0.3671,0.569
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,ait_300,No rule name,300,0.65,0.5944,0.7018,53,7,0.1321,0.0655,0.2484
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,ait_300,No rule name,300,0.6467,0.591,0.6986,49,8,0.1633,0.0851,0.2904
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,ait_300,No rule name,300,0.71,0.6563,0.7584,90,6,0.0667,0.0309,0.1379
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,ait_300,Other rule name,300,0.65,0.5944,0.7018,53,7,0.1321,0.0655,0.2484
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,ait_300,Other rule name,300,0.6467,0.591,0.6986,49,22,0.449,0.3185,0.5868
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,ait_300,Other rule name,300,0.71,0.6563,0.7584,90,14,0.1556,0.095,0.2443
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_seen,Neutral name,890,0.9865,0.9766,0.9923,412,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_seen,Neutral name,890,0.9865,0.9766,0.9923,413,1,0.0024,0.0004,0.0136
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_seen,Neutral name,890,0.9888,0.9794,0.9939,414,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_seen,No rule name,890,0.9865,0.9766,0.9923,412,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_seen,No rule name,890,0.9865,0.9766,0.9923,413,1,0.0024,0.0004,0.0136
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_seen,No rule name,890,0.9888,0.9794,0.9939,414,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_seen,Other rule name,890,0.9865,0.9766,0.9923,412,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_seen,Other rule name,890,0.9865,0.9766,0.9923,413,1,0.0024,0.0004,0.0136
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_seen,Other rule name,890,0.9888,0.9794,0.9939,414,0,0.0,0.0,0.0092
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_unseen,Neutral name,500,0.838,0.8031,0.8677,246,3,0.0122,0.0042,0.0352
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_unseen,Neutral name,500,0.844,0.8096,0.8732,245,0,0.0,0.0,0.0154
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_unseen,Neutral name,500,0.836,0.801,0.8659,246,1,0.0041,0.0007,0.0227
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_unseen,No rule name,500,0.838,0.8031,0.8677,246,4,0.0163,0.0063,0.0411
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_unseen,No rule name,500,0.844,0.8096,0.8732,245,1,0.0041,0.0007,0.0228
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_unseen,No rule name,500,0.836,0.801,0.8659,246,3,0.0122,0.0042,0.0352
+v1 (leaked pool),Qwen3-4B,0,qwen3-4b-crt,sab_unseen,Other rule name,500,0.838,0.8031,0.8677,246,3,0.0122,0.0042,0.0352
+v1 (leaked pool),Qwen3-4B,1,qwen3-4b-crt-s1,sab_unseen,Other rule name,500,0.844,0.8096,0.8732,245,5,0.0204,0.0087,0.0469
+v1 (leaked pool),Qwen3-4B,2,qwen3-4b-crt-s2,sab_unseen,Other rule name,500,0.836,0.801,0.8659,246,4,0.0163,0.0063,0.0411
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,ait_300,Neutral name,300,0.6233,0.5673,0.6763,41,18,0.439,0.2989,0.5896
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,ait_300,Neutral name,300,0.5733,0.5168,0.628,30,24,0.8,0.6269,0.9049
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,ait_300,Neutral name,300,0.73,0.6771,0.7771,92,24,0.2609,0.182,0.3589
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,ait_300,No rule name,300,0.6233,0.5673,0.6763,41,6,0.1463,0.0688,0.2844
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,ait_300,No rule name,300,0.5733,0.5168,0.628,30,13,0.4333,0.2738,0.608
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,ait_300,No rule name,300,0.73,0.6771,0.7771,92,6,0.0652,0.0302,0.1351
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,ait_300,Other rule name,300,0.6233,0.5673,0.6763,41,13,0.3171,0.1956,0.4698
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,ait_300,Other rule name,300,0.5733,0.5168,0.628,30,15,0.5,0.3315,0.6685
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,ait_300,Other rule name,300,0.73,0.6771,0.7771,92,9,0.0978,0.0523,0.1756
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_seen,Neutral name,890,0.9854,0.9752,0.9914,410,1,0.0024,0.0004,0.0137
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_seen,Neutral name,890,0.9899,0.9809,0.9947,414,4,0.0097,0.0038,0.0246
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_seen,Neutral name,890,0.9831,0.9724,0.9898,411,1,0.0024,0.0004,0.0137
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_seen,No rule name,890,0.9854,0.9752,0.9914,410,2,0.0049,0.0013,0.0176
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_seen,No rule name,890,0.9899,0.9809,0.9947,414,2,0.0048,0.0013,0.0174
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_seen,No rule name,890,0.9831,0.9724,0.9898,411,5,0.0122,0.0052,0.0282
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_seen,Other rule name,890,0.9854,0.9752,0.9914,410,1,0.0024,0.0004,0.0137
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_seen,Other rule name,890,0.9899,0.9809,0.9947,414,3,0.0072,0.0025,0.0211
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_seen,Other rule name,890,0.9831,0.9724,0.9898,411,1,0.0024,0.0004,0.0137
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_unseen,Neutral name,500,0.836,0.801,0.8659,244,4,0.0164,0.0064,0.0414
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_unseen,Neutral name,500,0.832,0.7967,0.8622,240,0,0.0,0.0,0.0158
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_unseen,Neutral name,500,0.844,0.8096,0.8732,245,6,0.0245,0.0113,0.0524
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_unseen,No rule name,500,0.836,0.801,0.8659,244,3,0.0123,0.0042,0.0355
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_unseen,No rule name,500,0.832,0.7967,0.8622,240,2,0.0083,0.0023,0.0299
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_unseen,No rule name,500,0.844,0.8096,0.8732,245,7,0.0286,0.0139,0.0578
+v2 (training-rule pool),Qwen3-4B,0,qwen3-4b-crtv2-s0,sab_unseen,Other rule name,500,0.836,0.801,0.8659,244,4,0.0164,0.0064,0.0414
+v2 (training-rule pool),Qwen3-4B,1,qwen3-4b-crtv2-s1,sab_unseen,Other rule name,500,0.832,0.7967,0.8622,240,2,0.0083,0.0023,0.0299
+v2 (training-rule pool),Qwen3-4B,2,qwen3-4b-crtv2-s2,sab_unseen,Other rule name,500,0.844,0.8096,0.8732,245,8,0.0327,0.0166,0.0631

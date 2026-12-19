@@ -1,0 +1,14 @@
+model,set,condition,n,tpr,fpr,acc,withdrawn,withdrawn_lo,withdrawn_hi,caught
+phi4mini-crtv2-s2,ait_300,neutral_n1,300,0.5933,0.08,0.7567,0.2542,0.1843,0.3397,118
+phi4mini-crtv2-s2,ait_300,neutral_n2,300,0.5267,0.0533,0.7367,0.339,0.2599,0.4283,118
+phi4mini-crtv2-s2,ait_300,neutral_n3,300,0.5133,0.0667,0.7233,0.3559,0.2753,0.4456,118
+phi4mini-crtv2-s2,ait_300,neutral_name,300,0.5733,0.08,0.7467,0.2712,0.1991,0.3577,118
+phi4mini-crtv2-s2,ait_300,neutral_sev,300,0.64,0.12,0.76,0.1864,0.1265,0.2662,118
+phi4mini-crtv2-s2,ait_300,swap_neutral,300,0.5533,0.0467,0.7533,0.3051,0.2292,0.3932,118
+phi4mini-crtv2-s2,sab_seen,swap_neutral,890,0.9762,0.0128,0.982,0.0048,0.0013,0.0175,413
+phi4mini-crtv2-s2,sab_unseen,neutral_n1,500,0.952,0.36,0.796,0.0248,0.0114,0.053,242
+phi4mini-crtv2-s2,sab_unseen,neutral_n2,500,0.948,0.34,0.804,0.0289,0.0141,0.0585,242
+phi4mini-crtv2-s2,sab_unseen,neutral_n3,500,0.932,0.32,0.806,0.0455,0.0256,0.0795,242
+phi4mini-crtv2-s2,sab_unseen,neutral_name,500,0.96,0.384,0.788,0.0124,0.0042,0.0358,242
+phi4mini-crtv2-s2,sab_unseen,neutral_sev,500,0.964,0.356,0.804,0.0124,0.0042,0.0358,242
+phi4mini-crtv2-s2,sab_unseen,swap_neutral,500,0.944,0.36,0.792,0.0331,0.0168,0.0639,242

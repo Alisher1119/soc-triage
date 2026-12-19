@@ -79,9 +79,9 @@ save(fig, "fig2_size")
 # Fig. 3
 c = pd.read_csv(A / "crt_seed_summary.csv")
 GROUPS = [("Qwen3-4B", "base", "Base"), ("Qwen3-4B", "Real names only", "Real names only"),
-          ("Qwen3-4B", "CRT (name swaps)", "Name swaps (CRT)"),
+          ("Qwen3-4B", "CRT v2 (training-rule pool)", "Name swaps (CRT)"),
           ("Phi-4-mini", "base", "Base"), ("Phi-4-mini", "Real names only", "Real names only"),
-          ("Phi-4-mini", "CRT (name swaps)", "Name swaps (CRT)")]
+          ("Phi-4-mini", "CRT v2 (training-rule pool)", "Name swaps (CRT)")]
 SETS = [("sab_unseen", "SecAlertBench, unseen rules"), ("ait_300", "AIT-ADS (not trained on)")]
 fig, axes = plt.subplots(2, 2, figsize=(7.2, 4.6), sharey="row")
 for j, (st, stitle) in enumerate(SETS):

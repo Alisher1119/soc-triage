@@ -11,6 +11,18 @@ Phi-4-mini,CRT (name swaps),sab_unseen,neutral_n3,Unseen wording 3,3,0.036,0.026
 Phi-4-mini,CRT (name swaps),sab_unseen,neutral_name,Unseen name only,3,0.008,0.004,0.012,237.333
 Phi-4-mini,CRT (name swaps),sab_unseen,neutral_sev,Unseen severity/category only,3,0.023,0.016,0.035,237.333
 Phi-4-mini,CRT (name swaps),sab_unseen,swap_neutral,Neutral block seen in training,3,0.018,0.012,0.025,237.333
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,neutral_n1,Unseen wording 1,3,0.287,0.254,0.317,115.0
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,neutral_n2,Unseen wording 2,3,0.331,0.317,0.339,115.0
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,neutral_n3,Unseen wording 3,3,0.342,0.325,0.356,115.0
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,neutral_name,Unseen name only,3,0.265,0.236,0.288,115.0
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,neutral_sev,Unseen severity/category only,3,0.2,0.154,0.26,115.0
+Phi-4-mini,CRT v2 (training-rule pool),ait_300,swap_neutral,Neutral block seen in training,3,0.328,0.305,0.346,115.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,neutral_n1,Unseen wording 1,3,0.018,0.004,0.026,237.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,neutral_n2,Unseen wording 2,3,0.024,0.013,0.03,237.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,neutral_n3,Unseen wording 3,3,0.028,0.008,0.046,237.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,neutral_name,Unseen name only,3,0.008,0.004,0.012,237.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,neutral_sev,Unseen severity/category only,3,0.008,0.004,0.012,237.0
+Phi-4-mini,CRT v2 (training-rule pool),sab_unseen,swap_neutral,Neutral block seen in training,3,0.018,0.008,0.033,237.0
 Phi-4-mini,Real names only,ait_300,neutral_n1,Unseen wording 1,3,0.726,0.578,0.843,87.667
 Phi-4-mini,Real names only,ait_300,neutral_n2,Unseen wording 2,3,0.594,0.5,0.667,87.667
 Phi-4-mini,Real names only,ait_300,neutral_n3,Unseen wording 3,3,0.822,0.676,0.904,87.667
@@ -47,6 +59,18 @@ Qwen3-4B,CRT (name swaps),sab_unseen,neutral_n3,Unseen wording 3,3,0.01,0.004,0.
 Qwen3-4B,CRT (name swaps),sab_unseen,neutral_name,Unseen name only,3,0.0,0.0,0.0,245.667
 Qwen3-4B,CRT (name swaps),sab_unseen,neutral_sev,Unseen severity/category only,3,0.005,0.0,0.012,245.667
 Qwen3-4B,CRT (name swaps),sab_unseen,swap_neutral,Neutral block seen in training,3,0.005,0.0,0.012,245.667
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,neutral_n1,Unseen wording 1,3,0.377,0.13,0.733,54.333
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,neutral_n2,Unseen wording 2,3,0.296,0.076,0.667,54.333
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,neutral_n3,Unseen wording 3,3,0.481,0.174,0.733,54.333
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,neutral_name,Unseen name only,3,0.303,0.13,0.533,54.333
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,neutral_sev,Unseen severity/category only,3,0.33,0.195,0.567,54.333
+Qwen3-4B,CRT v2 (training-rule pool),ait_300,swap_neutral,Neutral block seen in training,3,0.5,0.261,0.8,54.333
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,neutral_n1,Unseen wording 1,3,0.011,0.0,0.02,243.0
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,neutral_n2,Unseen wording 2,3,0.012,0.0,0.024,243.0
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,neutral_n3,Unseen wording 3,3,0.011,0.0,0.02,243.0
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,neutral_name,Unseen name only,3,0.012,0.004,0.02,243.0
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,neutral_sev,Unseen severity/category only,3,0.008,0.0,0.012,243.0
+Qwen3-4B,CRT v2 (training-rule pool),sab_unseen,swap_neutral,Neutral block seen in training,3,0.014,0.0,0.024,243.0
 Qwen3-4B,Real names only,ait_300,neutral_n1,Unseen wording 1,3,0.946,0.929,0.957,44.0
 Qwen3-4B,Real names only,ait_300,neutral_n2,Unseen wording 2,3,0.96,0.905,1.0,44.0
 Qwen3-4B,Real names only,ait_300,neutral_n3,Unseen wording 3,3,1.0,1.0,1.0,44.0

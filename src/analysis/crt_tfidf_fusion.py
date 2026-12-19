@@ -73,7 +73,7 @@ def summarise(sc, model, method, tname, w):
 
 
 res = []
-files = sorted(glob.glob(str(WORK / "scores_*.csv")))
+files = sorted(f for f in glob.glob(str(WORK / "scores_*.csv")) if not Path(f).stem.startswith("scores_nv_") and "smoke" not in Path(f).stem)
 for fpath in files:
     model = Path(fpath).stem.replace("scores_", "")
     sc = pd.read_csv(fpath, encoding="utf-8-sig")

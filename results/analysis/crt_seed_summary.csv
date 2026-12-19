@@ -47,6 +47,54 @@ Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.
 Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,acc,3,500,0.819,0.03,0.786,0.844,0.745,0.892
 Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,tpr,3,500,0.949,0.033,0.912,0.972,0.868,1.03
 Phi-4-mini CRT (name swaps),sab_unseen,Real rule name,fpr,3,500,0.312,0.033,0.276,0.34,0.231,0.393
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Neutral name,withdrawn,3,300,0.328,0.021,0.305,0.346,0.276,0.38
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Neutral name,acc,3,300,0.737,0.019,0.717,0.753,0.691,0.783
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Neutral name,tpr,3,300,0.518,0.056,0.453,0.553,0.379,0.657
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Neutral name,fpr,3,300,0.044,0.023,0.02,0.067,-0.014,0.103
+Phi-4-mini CRT v2 (training-rule pool),ait_300,No rule name,withdrawn,3,300,0.242,0.024,0.228,0.269,0.183,0.301
+Phi-4-mini CRT v2 (training-rule pool),ait_300,No rule name,acc,3,300,0.768,0.01,0.757,0.777,0.743,0.793
+Phi-4-mini CRT v2 (training-rule pool),ait_300,No rule name,tpr,3,300,0.633,0.047,0.58,0.667,0.517,0.749
+Phi-4-mini CRT v2 (training-rule pool),ait_300,No rule name,fpr,3,300,0.098,0.057,0.04,0.153,-0.043,0.239
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Other rule name,withdrawn,3,300,0.231,0.047,0.179,0.269,0.115,0.348
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Other rule name,acc,3,300,0.734,0.031,0.7,0.76,0.658,0.811
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Other rule name,tpr,3,300,0.636,0.108,0.52,0.733,0.368,0.903
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Other rule name,fpr,3,300,0.167,0.153,0.033,0.333,-0.213,0.546
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Real rule name,acc,3,300,0.77,0.043,0.72,0.797,0.662,0.878
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Real rule name,tpr,3,300,0.767,0.066,0.693,0.82,0.604,0.93
+Phi-4-mini CRT v2 (training-rule pool),ait_300,Real rule name,fpr,3,300,0.227,0.14,0.107,0.38,-0.12,0.574
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Neutral name,withdrawn,3,890,0.004,0.004,0.0,0.007,-0.005,0.013
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Neutral name,acc,3,890,0.983,0.003,0.981,0.986,0.976,0.991
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Neutral name,tpr,3,890,0.971,0.006,0.964,0.976,0.956,0.987
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Neutral name,fpr,3,890,0.006,0.006,0.002,0.013,-0.008,0.02
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,No rule name,withdrawn,3,890,0.005,0.006,0.0,0.012,-0.011,0.021
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,No rule name,acc,3,890,0.983,0.003,0.981,0.986,0.976,0.991
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,No rule name,tpr,3,890,0.972,0.004,0.969,0.976,0.963,0.981
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,No rule name,fpr,3,890,0.006,0.004,0.004,0.011,-0.003,0.016
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Other rule name,withdrawn,3,890,0.006,0.005,0.0,0.01,-0.007,0.018
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Other rule name,acc,3,890,0.982,0.003,0.98,0.985,0.975,0.989
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Other rule name,tpr,3,890,0.969,0.008,0.96,0.974,0.949,0.99
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Other rule name,fpr,3,890,0.006,0.004,0.002,0.011,-0.005,0.017
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Real rule name,acc,3,890,0.981,0.002,0.979,0.983,0.976,0.987
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Real rule name,tpr,3,890,0.973,0.007,0.967,0.981,0.955,0.991
+Phi-4-mini CRT v2 (training-rule pool),sab_seen,Real rule name,fpr,3,890,0.011,0.011,0.004,0.024,-0.015,0.038
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Neutral name,withdrawn,3,500,0.018,0.013,0.008,0.033,-0.015,0.051
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Neutral name,acc,3,500,0.803,0.015,0.792,0.82,0.767,0.84
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Neutral name,tpr,3,500,0.94,0.004,0.936,0.944,0.93,0.95
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Neutral name,fpr,3,500,0.333,0.031,0.3,0.36,0.257,0.409
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,No rule name,withdrawn,3,500,0.018,0.013,0.008,0.033,-0.015,0.051
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,No rule name,acc,3,500,0.807,0.008,0.798,0.814,0.787,0.827
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,No rule name,tpr,3,500,0.939,0.005,0.936,0.944,0.927,0.95
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,No rule name,fpr,3,500,0.325,0.021,0.308,0.348,0.274,0.376
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Other rule name,withdrawn,3,500,0.011,0.002,0.008,0.013,0.005,0.017
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Other rule name,acc,3,500,0.809,0.008,0.802,0.818,0.789,0.829
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Other rule name,tpr,3,500,0.94,0.021,0.928,0.964,0.888,0.992
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Other rule name,fpr,3,500,0.321,0.028,0.292,0.348,0.252,0.391
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Real rule name,acc,3,500,0.809,0.009,0.8,0.818,0.786,0.831
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Real rule name,tpr,3,500,0.948,0.017,0.936,0.968,0.905,0.991
+Phi-4-mini CRT v2 (training-rule pool),sab_unseen,Real rule name,fpr,3,500,0.331,0.027,0.3,0.352,0.263,0.398
 Phi-4-mini Real names only,ait_300,Neutral name,withdrawn,3,300,0.784,0.142,0.628,0.904,0.432,1.136
 Phi-4-mini Real names only,ait_300,Neutral name,acc,3,300,0.566,0.051,0.527,0.623,0.439,0.692
 Phi-4-mini Real names only,ait_300,Neutral name,tpr,3,300,0.138,0.113,0.053,0.267,-0.144,0.42
@@ -239,6 +287,54 @@ Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,withdrawn,3,500,0.0,
 Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,acc,3,500,0.811,0.012,0.8,0.824,0.78,0.841
 Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,tpr,3,500,0.931,0.014,0.916,0.944,0.896,0.966
 Qwen3-4B CRT (name swaps) lr 3e-5,sab_unseen,Real rule name,fpr,3,500,0.309,0.012,0.296,0.316,0.281,0.338
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Neutral name,withdrawn,3,300,0.5,0.275,0.261,0.8,-0.182,1.182
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Neutral name,acc,3,300,0.586,0.085,0.493,0.66,0.375,0.796
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Neutral name,tpr,3,300,0.24,0.207,0.04,0.453,-0.274,0.754
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Neutral name,fpr,3,300,0.069,0.058,0.02,0.133,-0.076,0.214
+Qwen3-4B CRT v2 (training-rule pool),ait_300,No rule name,withdrawn,3,300,0.215,0.193,0.065,0.433,-0.266,0.695
+Qwen3-4B CRT v2 (training-rule pool),ait_300,No rule name,acc,3,300,0.626,0.089,0.53,0.707,0.404,0.847
+Qwen3-4B CRT v2 (training-rule pool),ait_300,No rule name,tpr,3,300,0.364,0.242,0.14,0.62,-0.236,0.964
+Qwen3-4B CRT v2 (training-rule pool),ait_300,No rule name,fpr,3,300,0.113,0.082,0.053,0.207,-0.09,0.317
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Other rule name,withdrawn,3,300,0.305,0.201,0.098,0.5,-0.195,0.805
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Other rule name,acc,3,300,0.628,0.088,0.54,0.717,0.408,0.847
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Other rule name,tpr,3,300,0.344,0.243,0.14,0.613,-0.26,0.948
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Other rule name,fpr,3,300,0.089,0.081,0.027,0.18,-0.111,0.289
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Real rule name,withdrawn,3,300,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Real rule name,acc,3,300,0.642,0.08,0.573,0.73,0.443,0.841
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Real rule name,tpr,3,300,0.362,0.221,0.2,0.613,-0.186,0.91
+Qwen3-4B CRT v2 (training-rule pool),ait_300,Real rule name,fpr,3,300,0.078,0.067,0.027,0.153,-0.088,0.244
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Neutral name,withdrawn,3,890,0.005,0.004,0.002,0.01,-0.006,0.015
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Neutral name,acc,3,890,0.985,0.002,0.983,0.986,0.98,0.989
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Neutral name,tpr,3,890,0.973,0.001,0.972,0.974,0.97,0.977
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Neutral name,fpr,3,890,0.005,0.002,0.002,0.006,-0.001,0.011
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,No rule name,withdrawn,3,890,0.007,0.004,0.005,0.012,-0.003,0.018
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,No rule name,acc,3,890,0.984,0.004,0.981,0.989,0.973,0.995
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,No rule name,tpr,3,890,0.971,0.006,0.967,0.979,0.956,0.987
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,No rule name,fpr,3,890,0.005,0.002,0.002,0.006,-0.001,0.011
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Other rule name,withdrawn,3,890,0.004,0.003,0.002,0.007,-0.003,0.011
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Other rule name,acc,3,890,0.985,0.002,0.983,0.988,0.979,0.991
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Other rule name,tpr,3,890,0.975,0.003,0.972,0.976,0.968,0.981
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Other rule name,fpr,3,890,0.006,0.003,0.002,0.008,-0.002,0.014
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Real rule name,withdrawn,3,890,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Real rule name,acc,3,890,0.986,0.003,0.983,0.99,0.978,0.995
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Real rule name,tpr,3,890,0.978,0.005,0.974,0.983,0.966,0.99
+Qwen3-4B CRT v2 (training-rule pool),sab_seen,Real rule name,fpr,3,890,0.006,0.004,0.004,0.011,-0.003,0.016
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Neutral name,withdrawn,3,500,0.014,0.012,0.0,0.024,-0.017,0.045
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Neutral name,acc,3,500,0.836,0.021,0.814,0.856,0.784,0.888
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Neutral name,tpr,3,500,0.963,0.005,0.96,0.968,0.951,0.974
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Neutral name,fpr,3,500,0.291,0.046,0.248,0.34,0.175,0.406
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,No rule name,withdrawn,3,500,0.016,0.011,0.008,0.029,-0.01,0.043
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,No rule name,acc,3,500,0.847,0.01,0.838,0.858,0.821,0.872
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,No rule name,tpr,3,500,0.961,0.008,0.952,0.968,0.941,0.982
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,No rule name,fpr,3,500,0.268,0.028,0.236,0.288,0.198,0.338
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Other rule name,withdrawn,3,500,0.019,0.012,0.008,0.033,-0.012,0.05
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Other rule name,acc,3,500,0.829,0.003,0.826,0.832,0.822,0.837
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Other rule name,tpr,3,500,0.955,0.008,0.948,0.964,0.934,0.975
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Other rule name,fpr,3,500,0.296,0.007,0.288,0.3,0.279,0.313
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Real rule name,withdrawn,3,500,0.0,0.0,0.0,0.0,0.0,0.0
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Real rule name,acc,3,500,0.837,0.006,0.832,0.844,0.822,0.853
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Real rule name,tpr,3,500,0.972,0.011,0.96,0.98,0.946,0.998
+Qwen3-4B CRT v2 (training-rule pool),sab_unseen,Real rule name,fpr,3,500,0.297,0.006,0.292,0.304,0.282,0.313
 Qwen3-4B Real names only,ait_300,Neutral name,withdrawn,3,300,0.992,0.014,0.976,1.0,0.958,1.026
 Qwen3-4B Real names only,ait_300,Neutral name,acc,3,300,0.5,0.0,0.5,0.5,0.5,0.5
 Qwen3-4B Real names only,ait_300,Neutral name,tpr,3,300,0.002,0.004,0.0,0.007,-0.007,0.012

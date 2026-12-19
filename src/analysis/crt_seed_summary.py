@@ -14,7 +14,7 @@ d = d[d.method == "model"].copy()
 def group(m):   # model family, training data, learning rate (base models kept apart per family)
     fam = "Phi-4-mini" if m.startswith("phi4mini") else "Qwen3-4B"
     if m.endswith("base") or m == "base": return f"{fam} base"
-    kind = "CRT (name swaps)" if "crt" in m else "Real names only" if "real" in m else m
+    kind = "CRT v2 (training-rule pool)" if "crtv2" in m else "CRT (name swaps)" if "crt" in m else "Real names only" if "real" in m else m
     return f"{fam} {kind}" + (" lr 3e-5" if "lr3e5" in m else "")
 d["group"] = d.model.map(group)
 rows = []
